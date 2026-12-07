@@ -273,6 +273,136 @@ jobs:
           })();
           JS
 
+      - name: Merge sportlive18 schedule
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const SPORTLIVE_URL = 'https://raw.githubusercontent.com/sportlive18/NNN/refs/heads/main/sports.json';
+          const SOURCE_TZ = 'Asia/Dhaka';
+
+          function zonedToUtc(y, mo, d, h, mi, s, tz) {
+            const guess = Date.UTC(y, mo, d, h, mi, s);
+            const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
+              timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit',
+              hour: '2-digit', minute: '2-digit', second: '2-digit'
+            }).formatToParts(new Date(guess)).map(x => [x.type, +x.value]));
+            const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
+            return guess - (asUtc - guess);
+          }
+
+          // "🔴 TODAY · 01:30 AM"  or  "08/12/2026 · 01:00 AM"
+          function parseSportliveTime(s) {
+            if (!s) return null;
+            const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
+            const todayM = clean.match(/TODAY\s*[·:]\s*(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+            const dateM  = clean.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*[·:]\s*(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+            let y, mo, d, hh, mi, ap;
+            if (dateM) {
+              [,d,mo,y,hh,mi,ap] = dateM;
+            } else if (todayM) {
+              const now = new Date();
+              y = now.getFullYear(); mo = now.getMonth() + 1; d = now.getDate();
+              [,hh,mi,ap] = todayM;
+            } else {
+              return null;
+            }
+            hh = parseInt(hh, 10); ap = ap.toUpperCase();
+            if (ap === 'PM' && hh !== 12) hh += 12;
+            if (ap === 'AM' && hh === 12) hh = 0;
+            return zonedToUtc(+y, +mo - 1, +d, hh, +mi, 0, SOURCE_TZ);
+          }
+
+          function sportFromCategory(cat) {
+            const c = String(cat || '').toLowerCase();
+            if (c.includes('basket')) return 'basketball';
+            if (c.includes('cricket')) return 'cricket';
+            if (c.includes('hockey')) return 'hockey';
+            if (c.includes('tennis')) return 'tennis';
+            if (c.includes('motor') || c.includes('racing') || c.includes('f1')) return 'motorsport';
+            if (c.includes('mma') || c.includes('mixed martial')) return 'mma';
+            if (c.includes('box')) return 'boxing';
+            if (c.includes('wwe')) return 'fight';
+            if (c.includes('sailing')) return 'sailing';
+            if (c.includes('snooker')) return 'snooker';
+            if (c.includes('american football') || c.includes('nfl')) return 'football';
+            return 'football';
+          }
+
+          (async () => {
+            let r;
+            try { r = await fetch(SPORTLIVE_URL); } catch { return; }
+            if (!r.ok) return;
+            const sl = await r.json();
+
+            const seen = new Set((data.events||[]).map(e => e.name+'|'+new Date(e.start_time_utc).toISOString()));
+            const espnEvents = (data.events || []).slice();
+            const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
+
+            let added = 0;
+
+            for (const m of (sl.matches || [])) {
+              const title = String(m.title || '').trim();
+              if (!title) continue;
+              const start = parseSportliveTime(m.time);
+              if (!start) continue;
+              if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
+
+              const startIso = new Date(start).toISOString();
+              const key = title+'|'+startIso;
+              if (seen.has(key)) continue;
+              seen.add(key);
+
+              const sport = sportFromCategory(m.category);
+
+              // Reuse the same dedupe rules as Monirul
+              const vsParts = title.split(/\s+vs\.?\s+/i);
+              const tA = vsParts[0] ? vsParts[0].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
+              const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
+              const isSolo = !tA || !tB || tA === tB;
+              if (!isSolo) {
+                const pair = [tA, tB].sort().join('|');
+                const dupe = data.events.find(e => {
+                  if (!e.home_team || !e.away_team) return false;
+                  const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g,'');
+                  const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g,'');
+                  if (eA === eB) return false;
+                  return [eA, eB].sort().join('|') === pair &&
+                    Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
+                });
+                if (dupe) continue;
+              }
+
+              // Skip if ESPN already covers same sport within 24h (same as Monirul rule)
+              const espnCovers = espnEvents.some(e =>
+                sportKey(e.sport) === sport &&
+                Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
+              );
+              if (espnCovers) continue;
+
+              data.events.push({
+                sport,
+                league: m.category || 'Other',
+                league_logo: null,
+                start_time_utc: startIso,
+                name: title,
+                short_name: '',
+                venue: '',
+                home_team: isSolo ? null : (vsParts[0] || '').trim() || null,
+                home_logo: null,
+                away_team: isSolo ? null : (vsParts[1] || '').trim() || null,
+                away_logo: null
+              });
+              added++;
+            }
+
+            data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+            data.total_upcoming = data.events.length;
+            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+            console.log(`Added ${added} sportlive18 events`);
+          })();
+          JS
+
       - name: Connect Official Logos from all-sports.xml
         run: |
           node --input-type=commonjs - <<'JS'
