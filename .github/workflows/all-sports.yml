@@ -92,7 +92,6 @@ jobs:
                 const now = new Date();
 
                 for (const ev of events) {
-                  // Racing weekends have several sessions; use the Race session's own date and status
                   const raceComp = sport === 'racing' ? (ev.competitions || []).find(c => c.type?.abbreviation === 'Race') : null;
                   if (sport === 'racing' && !raceComp) continue;
                   const when = raceComp ? raceComp.date : ev.date;
@@ -162,7 +161,7 @@ jobs:
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const MONIRUL_URL = 'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json';
-          const SOURCE_TZ = 'Asia/Dhaka'; // Monirul times are Bangladesh local time
+          const SOURCE_TZ = 'Asia/Dhaka';
 
           function zonedToUtc(y, mo, d, h, mi, s, tz) {
             const guess = Date.UTC(y, mo, d, h, mi, s);
@@ -196,8 +195,6 @@ jobs:
             const md = await r.json();
 
             const seen = new Set((data.events||[]).map(e => e.name+'|'+new Date(e.start_time_utc).toISOString()));
-
-            // Snapshot of ESPN events taken before any Monirul events are added
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
 
@@ -208,7 +205,7 @@ jobs:
               if (String(m.status||'').toUpperCase() === 'ENDED') continue;
               const start = parseTime(info.startTime);
               if (!start) continue;
-              if (start < Date.now() - 3 * 60 * 60 * 1000) continue; // skip Monirul matches that already ended
+              if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
 
               const title = m.event_name || ((info.teamA||'')+' vs '+(info.teamB||''));
               const startIso = new Date(start).toISOString();
@@ -216,8 +213,6 @@ jobs:
               if (seen.has(key)) continue;
               seen.add(key);
 
-              // Dual events only: skip if ESPN already has the same two teams within 3 h.
-              // Solo events (F1, etc.) are never skipped here.
               const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const isSoloM = !tA || !tB || tA === tB;
@@ -243,7 +238,6 @@ jobs:
                 : cat.includes('mma') || cat.includes('box') ? 'mma'
                 : 'football';
 
-              // Skip Monirul only if ESPN has the same sport within 24 h of this match
               const espnCovers = espnEvents.some(e =>
                 sportKey(e.sport) === sport &&
                 Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
@@ -281,6 +275,26 @@ jobs:
           const SPORTLIVE_URL = 'https://raw.githubusercontent.com/sportlive18/NNN/refs/heads/main/sports.json';
           const SOURCE_TZ = 'Asia/Dhaka';
 
+          // Category → emoji icon (used as placeholder logo so cover generator can make a poster)
+          const CATEGORY_POSTER = {
+            football:            'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png',
+            basketball:          'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c0.png',
+            baseball:            'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26be.png',
+            tennis:              'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3be.png',
+            hockey:              'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3d2.png',
+            cricket:             'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3cf.png',
+            motorsport:          'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3ce.png',
+            mma:                 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f94a.png',
+            boxing:              'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f94a.png',
+            'american-football': 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c8.png',
+            rugby:               'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c9.png',
+            golf:                'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26f3.png',
+            fight:               'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png',
+            sailing:             'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26f5.png',
+            snooker:             'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3b1.png',
+            other:               'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png',
+          };
+
           function zonedToUtc(y, mo, d, h, mi, s, tz) {
             const guess = Date.UTC(y, mo, d, h, mi, s);
             const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
@@ -291,7 +305,6 @@ jobs:
             return guess - (asUtc - guess);
           }
 
-          // "🔴 TODAY · 01:30 AM"  or  "08/12/2026 · 01:00 AM"
           function parseSportliveTime(s) {
             if (!s) return null;
             const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
@@ -355,7 +368,6 @@ jobs:
 
               const sport = sportFromCategory(m.category);
 
-              // Reuse the same dedupe rules as Monirul
               const vsParts = title.split(/\s+vs\.?\s+/i);
               const tA = vsParts[0] ? vsParts[0].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
               const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
@@ -373,7 +385,6 @@ jobs:
                 if (dupe) continue;
               }
 
-              // Skip if ESPN already covers same sport within 24h (same as Monirul rule)
               const espnCovers = espnEvents.some(e =>
                 sportKey(e.sport) === sport &&
                 Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
@@ -383,7 +394,7 @@ jobs:
               data.events.push({
                 sport,
                 league: m.category || 'Other',
-                league_logo: null,
+                league_logo: CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,  // ← placeholder so cover generator picks it up
                 start_time_utc: startIso,
                 name: title,
                 short_name: '',
@@ -410,7 +421,6 @@ jobs:
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const XML_URL = 'https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/refs/heads/main/api/all-sports.xml';
 
-          // Same normalize function used in your other scripts
           function normalize(s) {
             return String(s || '')
               .toLowerCase()
@@ -429,7 +439,6 @@ jobs:
             } catch (e) { console.warn("Failed to load XML: " + e.message); }
             if (!xml) return;
 
-            // Parse the XML into a dictionary
             const teamMap = {};
             const re = /<team\s+[^>]*><name>([^<]+)<\/name><logo>([^<]+)<\/logo><\/team>/g;
             let m;
@@ -465,7 +474,7 @@ jobs:
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
-          const SOLO_SPORTS = new Set(['racing','mma','boxing','golf','tennis','cricket','rugby','lacrosse']);
+          const SOLO_SPORTS = new Set(['racing','mma','boxing','golf','tennis','cricket','rugby','lacrosse','sailing','snooker','fight']);
           const REPO = 'https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main';
           const MONIRUL_URL = 'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json';
           const DEFAULT_LOGO = 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png';
@@ -546,7 +555,6 @@ jobs:
               if (e.league && map[e.league]) e.league_logo = map[e.league];
             }
 
-            // Guarantee every event has a poster (league_logo) and team/home/away logos
             let filled = 0;
             for (const e of (data.events || [])) {
               if (!e.league_logo) { e.league_logo = DEFAULT_LOGO; filled++; }
