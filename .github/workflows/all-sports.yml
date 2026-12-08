@@ -15,16 +15,20 @@ concurrency:
 jobs:
   update-schedule:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
 
-      - name: Fetch Upcoming Games
+      # ---------------------------------------------------------------------
+      # STEP 1 — ESPN fetch (now with IDs, status, broadcasts, age/tier)
+      # ---------------------------------------------------------------------
+      - name: Fetch Upcoming Games (ESPN)
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
+          const crypto = require('crypto');
           const BASE = 'https://site.api.espn.com/apis/site/v2/sports';
 
           const LEAGUES = [
@@ -73,6 +77,44 @@ jobs:
             ['soccer', 'afc.champions'], ['soccer', 'caf.champions']
           ];
 
+          // === SHARED: stable ID hashing, age/tier parsing, status map ===
+          function stableId(parts) {
+            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
+          }
+          function parseAgeCategory(name) {
+            const s = String(name || '');
+            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'U' + u[1];
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
+            return 'senior';
+          }
+          function parseLeagueTier(leagueName) {
+            const s = String(leagueName || '');
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
+            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
+            return 'senior';
+          }
+          const STATUS_MAP = {
+            STATUS_SCHEDULED: 'SCHEDULED',
+            STATUS_IN_PROGRESS: 'LIVE',
+            STATUS_FINAL: 'FINISHED',
+            STATUS_FULL_TIME: 'FINISHED',
+            STATUS_POSTPONED: 'POSTPONED',
+            STATUS_CANCELED: 'CANCELLED',
+            STATUS_CANCELLED: 'CANCELLED',
+            STATUS_DELAYED: 'POSTPONED',
+            STATUS_SUSPENDED: 'POSTPONED',
+            STATUS_RAIN_DELAY: 'POSTPONED',
+          };
+          function mapStatus(raw) {
+            if (!raw) return null;
+            const key = String(raw).toUpperCase();
+            return STATUS_MAP[key] || null;
+          }
+
           async function getUpcoming(sport, league) {
             let allEvents = [];
             const today = new Date();
@@ -81,7 +123,6 @@ jobs:
               const d = new Date(today);
               d.setDate(d.getDate() + i);
               const dateStr = d.toISOString().split('T')[0].replace(/-/g, '');
-
               const url = `${BASE}/${sport}/${league}/scoreboard?dates=${dateStr}`;
 
               try {
@@ -95,53 +136,83 @@ jobs:
                   const raceComp = sport === 'racing' ? (ev.competitions || []).find(c => c.type?.abbreviation === 'Race') : null;
                   if (sport === 'racing' && !raceComp) continue;
                   const when = raceComp ? raceComp.date : ev.date;
-                  const state = raceComp ? raceComp.status?.type?.state : ev.status.type.state;
-                  if (state === 'post' || state === 'in') continue;
-                  if (new Date(when) <= now) continue;
+                  const stateRaw = raceComp ? raceComp.status?.type?.name : ev.status?.type?.name;
+                  const stateObj = raceComp ? raceComp.status?.type?.state : ev.status?.type?.state;
+                  if (stateObj === 'post') continue;
+                  if (stateObj !== 'in' && new Date(when) <= now) continue;
 
                   const comp = ev.competitions?.[0] || {};
                   const home = comp.competitors?.find(c => c.homeAway === 'home');
                   const away = comp.competitors?.find(c => c.homeAway === 'away');
+                  const leagueName = data.leagues?.[0]?.name || league;
                   const leagueLogo = data.leagues?.[0]?.logos?.[0]?.href || null;
 
+                  const broadcasts = (comp.broadcasts || []).flatMap(b => b.names || []);
+                  const geoBroadcasts = (comp.geoBroadcasts || []).flatMap(b => b.media?.shortName ? [b.media.shortName] : []);
+                  const allBroadcasts = Array.from(new Set([...broadcasts, ...geoBroadcasts]));
+
+                  const homeName = home?.team?.displayName || null;
+                  const awayName = away?.team?.displayName || null;
+                  const homeId = home?.team?.id || null;
+                  const awayId = away?.team?.id || null;
+
+                  // Solo detection (racing, golf, tennis tournaments, etc.)
+                  const isSolo = !homeName || !awayName || homeName === awayName;
+                  const idKey = isSolo
+                    ? ['espn-solo', ev.id || ev.uid || ev.name, when]
+                    : ['espn-dual', homeId || homeName, awayId || awayName, when];
+
+                  const rawStatus = mapStatus(stateRaw) ||
+                    (stateObj === 'in' ? 'LIVE' : new Date(when) <= now ? 'LIVE' : 'SCHEDULED');
+
                   allEvents.push({
+                    id: stableId(idKey),
                     sport,
-                    league: data.leagues?.[0]?.name || league,
+                    league: leagueName,
+                    league_tier: parseLeagueTier(leagueName),
                     league_logo: leagueLogo,
                     start_time_utc: when,
                     name: ev.name,
                     short_name: ev.shortName,
                     venue: ev.circuit?.fullName || comp.venue?.fullName || null,
-                    home_team: home?.team?.displayName || null,
-                    home_logo: home?.team?.logo || (sport === 'racing' ? leagueLogo : null),
-                    away_team: away?.team?.displayName || null,
-                    away_logo: away?.team?.logo || (sport === 'racing' ? leagueLogo : null),
+                    status: rawStatus,
+                    age_category: parseAgeCategory(homeName) !== 'senior'
+                      ? parseAgeCategory(homeName)
+                      : parseAgeCategory(awayName) !== 'senior'
+                        ? parseAgeCategory(awayName)
+                        : parseAgeCategory(ev.name),
+                    has_video: allBroadcasts.length > 0,
+                    broadcasts: allBroadcasts,
+                    home_team: isSolo ? null : homeName,
+                    home_team_id: isSolo ? null : homeId,
+                    home_logo: home?.team?.logo || (isSolo ? leagueLogo : null),
+                    away_team: isSolo ? null : awayName,
+                    away_team_id: isSolo ? null : awayId,
+                    away_logo: away?.team?.logo || (isSolo ? leagueLogo : null),
+                    source: 'espn',
+                    first_seen_utc: new Date().toISOString(),
                   });
                 }
-              } catch (e) {
-              }
+              } catch (e) { /* ignore */ }
             }
             return allEvents;
           }
 
           (async () => {
             let allUpcoming = [];
-
             for (let i = 0; i < LEAGUES.length; i += 5) {
               const chunk = LEAGUES.slice(i, i + 5);
               const results = await Promise.all(chunk.map(([sport, league]) => getUpcoming(sport, league)));
-
               results.forEach((events, index) => {
                 const [sport, league] = chunk[index];
                 if (events.length > 0) {
-                  console.log(`✅ ${sport}/${league}: ${events.length} upcoming`);
+                  console.log(`✅ ${sport}/${league}: ${events.length}`);
                   allUpcoming.push(...events);
                 }
               });
             }
 
-            const uniqueEvents = Array.from(new Map(allUpcoming.map(item => [item.name + item.start_time_utc, item])).values());
-
+            const uniqueEvents = Array.from(new Map(allUpcoming.map(item => [item.id, item])).values());
             uniqueEvents.sort((a, b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
 
             fs.mkdirSync('api', { recursive: true });
@@ -150,18 +221,86 @@ jobs:
               total_upcoming: uniqueEvents.length,
               events: uniqueEvents
             }, null, 2));
-
-            console.log(`🎉 Saved ${uniqueEvents.length} upcoming events.`);
+            console.log(`🎉 Saved ${uniqueEvents.length} upcoming ESPN events.`);
           })();
           JS
 
-      - name: Merge SofaScore schedule
+      # ---------------------------------------------------------------------
+      # STEP 1.5 — Restore recently-ended events from previous run (24h)
+      # This is #5. Reads old file BEFORE Monirul/SPL add more.
+      # ---------------------------------------------------------------------
+      - name: Preserve Recently Finished Events (24h)
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
+          if (!fs.existsSync('api/schedule.json')) process.exit(0);
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+
+          // Look for a previous snapshot committed to the repo (we save it during Commit step)
+          if (!fs.existsSync('api/_prev_schedule.json')) {
+            console.log('No previous snapshot — first run, nothing to preserve.');
+            process.exit(0);
+          }
+
+          const prev = JSON.parse(fs.readFileSync('api/_prev_schedule.json','utf8'));
+          const now = Date.now();
+          const CUTOFF = 24 * 60 * 60 * 1000;
+
+          const currentIds = new Set((data.events || []).map(e => e.id));
+          let preserved = 0;
+
+          for (const old of (prev.events || [])) {
+            if (currentIds.has(old.id)) continue;
+            const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
+            if (now - endGuess > CUTOFF) continue;        // older than 24h — drop
+            if (endGuess < now - 10 * 60 * 1000) {
+              // It should be finished — keep with FINISHED status
+              data.events.push({ ...old, status: 'FINISHED' });
+              preserved++;
+            } else {
+              // Might still be live — keep as LIVE
+              data.events.push({ ...old, status: old.status === 'SCHEDULED' ? 'LIVE' : old.status });
+              preserved++;
+            }
+          }
+
+          data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+          data.total_upcoming = data.events.length;
+          fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+          console.log(`♻️  Preserved ${preserved} recently-finished/live events from previous run.`);
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 2 — Monirul merge (now with stable IDs, age/tier, status)
+      # ---------------------------------------------------------------------
+      - name: Merge Monirul schedule
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const MONIRUL_URL = 'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json';
           const SOURCE_TZ = 'Asia/Dhaka';
+
+          function stableId(parts) {
+            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
+          }
+          function parseAgeCategory(name) {
+            const s = String(name || '');
+            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'U' + u[1];
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
+            return 'senior';
+          }
+          function parseLeagueTier(leagueName) {
+            const s = String(leagueName || '');
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
+            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
+            return 'senior';
+          }
 
           function zonedToUtc(y, mo, d, h, mi, s, tz) {
             const guess = Date.UTC(y, mo, d, h, mi, s);
@@ -172,7 +311,6 @@ jobs:
             const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
             return guess - (asUtc - guess);
           }
-
           function parseTime(s) {
             if (!s) return null;
             const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
@@ -194,10 +332,8 @@ jobs:
             if (!r.ok) return;
             const md = await r.json();
 
-            const seen = new Set((data.events||[]).map(e => e.name+'|'+new Date(e.start_time_utc).toISOString()));
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
-
             let added = 0;
 
             for (const m of (md.matches || [])) {
@@ -209,13 +345,11 @@ jobs:
 
               const title = m.event_name || ((info.teamA||'')+' vs '+(info.teamB||''));
               const startIso = new Date(start).toISOString();
-              const key = title+'|'+startIso;
-              if (seen.has(key)) continue;
-              seen.add(key);
-
               const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const isSoloM = !tA || !tB || tA === tB;
+
+              // Dedupe by team pair within ±3h
               if (!isSoloM) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -238,24 +372,44 @@ jobs:
                 : cat.includes('mma') || cat.includes('box') ? 'mma'
                 : 'football';
 
+              // Skip if ESPN has same sport within 24h (existing rule)
               const espnCovers = espnEvents.some(e =>
                 sportKey(e.sport) === sport &&
                 Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
               );
               if (espnCovers) continue;
 
+              const leagueName = info.eventName || m.Category || 'Other';
+              const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
+
               data.events.push({
+                id: stableId(isSoloM
+                  ? ['monirul-solo', title.replace(/\s+/g,' ').trim(), startIso]
+                  : ['monirul-dual', tA, tB, startIso]),
                 sport,
-                league: info.eventName || m.Category || 'Other',
+                league: leagueName,
+                league_tier: parseLeagueTier(leagueName),
                 league_logo: info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null,
                 start_time_utc: startIso,
                 name: title,
                 short_name: '',
                 venue: '',
-                home_team: info.teamA || null,
+                status,
+                age_category: parseAgeCategory(info.teamA) !== 'senior'
+                  ? parseAgeCategory(info.teamA)
+                  : parseAgeCategory(info.teamB) !== 'senior'
+                    ? parseAgeCategory(info.teamB)
+                    : parseAgeCategory(title),
+                has_video: false,
+                broadcasts: [],
+                home_team: isSoloM ? null : (info.teamA || null),
+                home_team_id: null,
                 home_logo: info.teamAFlag || null,
-                away_team: info.teamB || null,
-                away_logo: info.teamBFlag || null
+                away_team: isSoloM ? null : (info.teamB || null),
+                away_team_id: null,
+                away_logo: info.teamBFlag || null,
+                source: 'monirul',
+                first_seen_utc: new Date().toISOString(),
               });
               added++;
             }
@@ -263,19 +417,22 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} SofaScore events`);
+            console.log(`Added ${added} Monirul events.`);
           })();
           JS
 
+      # ---------------------------------------------------------------------
+      # STEP 3 — sportlive18 merge (same fields + category poster)
+      # ---------------------------------------------------------------------
       - name: Merge sportlive18 schedule
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
+          const crypto = require('crypto');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const SPORTLIVE_URL = 'https://raw.githubusercontent.com/sportlive18/NNN/refs/heads/main/sports.json';
           const SOURCE_TZ = 'Asia/Dhaka';
 
-          // Category → emoji icon (used as placeholder logo so cover generator can make a poster)
           const CATEGORY_POSTER = {
             football:            'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png',
             basketball:          'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c0.png',
@@ -295,6 +452,25 @@ jobs:
             other:               'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png',
           };
 
+          function stableId(parts) {
+            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
+          }
+          function parseAgeCategory(name) {
+            const s = String(name || '');
+            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'U' + u[1];
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
+            return 'senior';
+          }
+          function parseLeagueTier(leagueName) {
+            const s = String(leagueName || '');
+            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
+            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
+            return 'senior';
+          }
           function zonedToUtc(y, mo, d, h, mi, s, tz) {
             const guess = Date.UTC(y, mo, d, h, mi, s);
             const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
@@ -304,7 +480,6 @@ jobs:
             const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
             return guess - (asUtc - guess);
           }
-
           function parseSportliveTime(s) {
             if (!s) return null;
             const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
@@ -317,15 +492,12 @@ jobs:
               const now = new Date();
               y = now.getFullYear(); mo = now.getMonth() + 1; d = now.getDate();
               [,hh,mi,ap] = todayM;
-            } else {
-              return null;
-            }
+            } else return null;
             hh = parseInt(hh, 10); ap = ap.toUpperCase();
             if (ap === 'PM' && hh !== 12) hh += 12;
             if (ap === 'AM' && hh === 12) hh = 0;
             return zonedToUtc(+y, +mo - 1, +d, hh, +mi, 0, SOURCE_TZ);
           }
-
           function sportFromCategory(cat) {
             const c = String(cat || '').toLowerCase();
             if (c.includes('basket')) return 'basketball';
@@ -348,10 +520,8 @@ jobs:
             if (!r.ok) return;
             const sl = await r.json();
 
-            const seen = new Set((data.events||[]).map(e => e.name+'|'+new Date(e.start_time_utc).toISOString()));
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
-
             let added = 0;
 
             for (const m of (sl.matches || [])) {
@@ -362,16 +532,12 @@ jobs:
               if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
 
               const startIso = new Date(start).toISOString();
-              const key = title+'|'+startIso;
-              if (seen.has(key)) continue;
-              seen.add(key);
-
               const sport = sportFromCategory(m.category);
-
               const vsParts = title.split(/\s+vs\.?\s+/i);
               const tA = vsParts[0] ? vsParts[0].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
               const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
               const isSolo = !tA || !tB || tA === tB;
+
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -391,18 +557,35 @@ jobs:
               );
               if (espnCovers) continue;
 
+              const leagueName = m.category || 'Other';
+              const status = start <= Date.now() ? 'LIVE' : 'SCHEDULED';
+
               data.events.push({
+                id: stableId(isSolo
+                  ? ['sportlive18-solo', title.replace(/\s+/g,' ').trim(), startIso]
+                  : ['sportlive18-dual', tA, tB, startIso]),
                 sport,
-                league: m.category || 'Other',
-                league_logo: CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,  // ← placeholder so cover generator picks it up
+                league: leagueName,
+                league_tier: parseLeagueTier(leagueName),
+                league_logo: CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,
                 start_time_utc: startIso,
                 name: title,
                 short_name: '',
                 venue: '',
+                status,
+                age_category: parseAgeCategory(isSolo ? title : (vsParts[0] || '')) !== 'senior'
+                  ? parseAgeCategory(vsParts[0] || '')
+                  : parseAgeCategory(vsParts[1] || ''),
+                has_video: false,
+                broadcasts: [],
                 home_team: isSolo ? null : (vsParts[0] || '').trim() || null,
+                home_team_id: null,
                 home_logo: null,
                 away_team: isSolo ? null : (vsParts[1] || '').trim() || null,
-                away_logo: null
+                away_team_id: null,
+                away_logo: null,
+                source: 'sportlive18',
+                first_seen_utc: new Date().toISOString(),
               });
               added++;
             }
@@ -410,10 +593,50 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} sportlive18 events`);
+            console.log(`Added ${added} sportlive18 events.`);
           })();
           JS
 
+      # ---------------------------------------------------------------------
+      # STEP 4 — Team alias accumulator (for future #7)
+      # ---------------------------------------------------------------------
+      - name: Accumulate Team Aliases
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          if (!fs.existsSync('api/schedule.json')) process.exit(0);
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+
+          let aliases = {};
+          if (fs.existsSync('api/team_aliases.json')) {
+            aliases = JSON.parse(fs.readFileSync('api/team_aliases.json','utf8'));
+          }
+
+          let newEntries = 0;
+          for (const e of (data.events || [])) {
+            if (e.home_team_id && e.home_team) {
+              aliases[e.home_team_id] = aliases[e.home_team_id] || { names: [] };
+              if (!aliases[e.home_team_id].names.includes(e.home_team)) {
+                aliases[e.home_team_id].names.push(e.home_team);
+                newEntries++;
+              }
+            }
+            if (e.away_team_id && e.away_team) {
+              aliases[e.away_team_id] = aliases[e.away_team_id] || { names: [] };
+              if (!aliases[e.away_team_id].names.includes(e.away_team)) {
+                aliases[e.away_team_id].names.push(e.away_team);
+                newEntries++;
+              }
+            }
+          }
+
+          fs.writeFileSync('api/team_aliases.json', JSON.stringify(aliases, null, 2));
+          console.log(`📚 Team aliases: ${Object.keys(aliases).length} teams, ${newEntries} new alias(es).`);
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 5 — XML logos (unchanged logic, now honours new fields)
+      # ---------------------------------------------------------------------
       - name: Connect Official Logos from all-sports.xml
         run: |
           node --input-type=commonjs - <<'JS'
@@ -469,6 +692,9 @@ jobs:
           })();
           JS
 
+      # ---------------------------------------------------------------------
+      # STEP 6 — Cover images (unchanged)
+      # ---------------------------------------------------------------------
       - name: Generate league cover images
         run: |
           node --input-type=commonjs - <<'JS'
@@ -524,10 +750,7 @@ jobs:
                   if (!league || meta[league]) continue;
                   const logo = info.event_logo;
                   if (!logo) continue;
-                  meta[league] = {
-                    logo: logo.replace(/^http:\/\//,'https://'),
-                    solo: false
-                  };
+                  meta[league] = { logo: logo.replace(/^http:\/\//,'https://'), solo: false };
                 }
               }
             } catch (e) { console.warn('Monirul fetch failed: ' + e.message); }
@@ -535,7 +758,6 @@ jobs:
             const map = {};
             for (const [name, m] of Object.entries(meta)) {
               const embedded = await toDataUri(m.logo);
-
               let a = randColor();
               let b = randColor();
               while (b === a) b = randColor();
@@ -563,17 +785,21 @@ jobs:
             }
 
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`✅ Wrote ${Object.keys(map).length} league covers. Filled ${filled} missing posters.`);
+            console.log(`✅ Wrote ${Object.keys(map).length} covers. Filled ${filled} missing posters.`);
           })();
           JS
 
-      - name: Commit
+      # ---------------------------------------------------------------------
+      # STEP 7 — Save snapshot for next run's "preserve" step, then commit
+      # ---------------------------------------------------------------------
+      - name: Save snapshot + Commit
         run: |
+          cp api/schedule.json api/_prev_schedule.json || true
           git config user.name "GitHub Action"
           git config user.email "action@github.com"
-          git add api/schedule.json api/covers
+          git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: update greedy schedule + covers" &&
+            git commit -m "auto: schedule + covers + aliases (stable IDs, status, age/tier)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
