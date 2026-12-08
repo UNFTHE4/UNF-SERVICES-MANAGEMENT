@@ -1,0 +1,3535 @@
+{
+  "1": {
+    "names": [
+      "Atlanta Hawks",
+      "Boston Bruins",
+      "Alaska Anchorage Seawolves",
+      "Atlanta Falcons"
+    ]
+  },
+  "2": {
+    "names": [
+      "Boston Celtics",
+      "Buffalo Sabres",
+      "Buffalo Bills"
+    ]
+  },
+  "3": {
+    "names": [
+      "Calgary Flames",
+      "New Orleans Pelicans",
+      "Chicago Bears"
+    ]
+  },
+  "4": {
+    "names": [
+      "Chicago Blackhawks",
+      "Chicago Bulls",
+      "Cincinnati Bengals"
+    ]
+  },
+  "5": {
+    "names": [
+      "Detroit Red Wings",
+      "Cleveland Cavaliers",
+      "Cleveland Browns"
+    ]
+  },
+  "6": {
+    "names": [
+      "Edmonton Oilers",
+      "Dallas Mavericks"
+    ]
+  },
+  "7": {
+    "names": [
+      "Carolina Hurricanes",
+      "Denver Nuggets",
+      "Denver Broncos"
+    ]
+  },
+  "8": {
+    "names": [
+      "Los Angeles Kings",
+      "Detroit Pistons",
+      "Detroit Lions"
+    ]
+  },
+  "9": {
+    "names": [
+      "Dallas Stars",
+      "Golden State Warriors",
+      "Arizona State Sun Devils",
+      "Green Bay Packers"
+    ]
+  },
+  "10": {
+    "names": [
+      "Montreal Canadiens",
+      "Houston Rockets",
+      "Tennessee Titans"
+    ]
+  },
+  "11": {
+    "names": [
+      "New Jersey Devils",
+      "Indiana Pacers",
+      "Indianapolis Colts"
+    ]
+  },
+  "12": {
+    "names": [
+      "New York Islanders",
+      "LA Clippers",
+      "Arizona Wildcats",
+      "Kansas City Chiefs"
+    ]
+  },
+  "13": {
+    "names": [
+      "New York Rangers",
+      "Los Angeles Lakers",
+      "Las Vegas Raiders"
+    ]
+  },
+  "14": {
+    "names": [
+      "Ottawa Senators",
+      "Miami Heat",
+      "Los Angeles Rams"
+    ]
+  },
+  "15": {
+    "names": [
+      "Philadelphia Flyers",
+      "Milwaukee Bucks",
+      "Miami Dolphins"
+    ]
+  },
+  "16": {
+    "names": [
+      "Pittsburgh Penguins",
+      "Minnesota Vikings",
+      "Minnesota Timberwolves",
+      "River Plate"
+    ]
+  },
+  "17": {
+    "names": [
+      "Colorado Avalanche",
+      "Brooklyn Nets",
+      "New England Patriots",
+      "Rosario Central"
+    ]
+  },
+  "18": {
+    "names": [
+      "San Jose Sharks",
+      "New York Knicks",
+      "New Orleans Saints"
+    ]
+  },
+  "19": {
+    "names": [
+      "St. Louis Blues",
+      "Orlando Magic",
+      "New York Giants"
+    ]
+  },
+  "20": {
+    "names": [
+      "Philadelphia 76ers",
+      "Tampa Bay Lightning",
+      "New York Jets"
+    ]
+  },
+  "21": {
+    "names": [
+      "Toronto Maple Leafs",
+      "Phoenix Suns",
+      "Philadelphia Eagles"
+    ]
+  },
+  "22": {
+    "names": [
+      "Portland Trail Blazers",
+      "Vancouver Canucks"
+    ]
+  },
+  "23": {
+    "names": [
+      "Washington Capitals",
+      "Sacramento Kings",
+      "Pittsburgh Steelers"
+    ]
+  },
+  "24": {
+    "names": [
+      "San Antonio Spurs",
+      "Los Angeles Chargers",
+      "Stanford Cardinal"
+    ]
+  },
+  "25": {
+    "names": [
+      "Anaheim Ducks",
+      "Oklahoma City Thunder",
+      "California Golden Bears",
+      "San Francisco 49ers"
+    ]
+  },
+  "26": {
+    "names": [
+      "Florida Panthers",
+      "Utah Jazz",
+      "UCLA Bruins",
+      "Seattle Seahawks"
+    ]
+  },
+  "27": {
+    "names": [
+      "Nashville Predators",
+      "Washington Wizards",
+      "Tampa Bay Buccaneers"
+    ]
+  },
+  "28": {
+    "names": [
+      "Winnipeg Jets",
+      "Toronto Raptors",
+      "Washington Commanders",
+      "UC San Diego Tritons"
+    ]
+  },
+  "29": {
+    "names": [
+      "Memphis Grizzlies",
+      "Columbus Blue Jackets",
+      "Carolina Panthers"
+    ]
+  },
+  "30": {
+    "names": [
+      "Minnesota Wild",
+      "USC Trojans",
+      "Charlotte Hornets",
+      "Jacksonville Jaguars"
+    ]
+  },
+  "33": {
+    "names": [
+      "Baltimore Ravens"
+    ]
+  },
+  "34": {
+    "names": [
+      "Houston Texans"
+    ]
+  },
+  "37": {
+    "names": [
+      "Vegas Golden Knights"
+    ]
+  },
+  "41": {
+    "names": [
+      "UConn Huskies"
+    ]
+  },
+  "47": {
+    "names": [
+      "Howard Bison"
+    ]
+  },
+  "48": {
+    "names": [
+      "Delaware Blue Hens"
+    ]
+  },
+  "50": {
+    "names": [
+      "Florida A&M Rattlers"
+    ]
+  },
+  "56": {
+    "names": [
+      "Stetson Hatters"
+    ]
+  },
+  "57": {
+    "names": [
+      "Florida Gators"
+    ]
+  },
+  "59": {
+    "names": [
+      "Georgia Tech Yellow Jackets"
+    ]
+  },
+  "61": {
+    "names": [
+      "Georgia Bulldogs",
+      "Georgia Lady Bulldogs"
+    ]
+  },
+  "63": {
+    "names": [
+      "Buena Vista Beavers"
+    ]
+  },
+  "66": {
+    "names": [
+      "Iowa State Cyclones"
+    ]
+  },
+  "79": {
+    "names": [
+      "Southern Illinois Salukis"
+    ]
+  },
+  "83": {
+    "names": [
+      "Barcelona"
+    ]
+  },
+  "84": {
+    "names": [
+      "Mallorca",
+      "Indiana Hoosiers"
+    ]
+  },
+  "85": {
+    "names": [
+      "Celta Vigo"
+    ]
+  },
+  "86": {
+    "names": [
+      "Real Madrid"
+    ]
+  },
+  "87": {
+    "names": [
+      "Notre Dame Fighting Irish",
+      "Racing Santander"
+    ]
+  },
+  "88": {
+    "names": [
+      "Espanyol"
+    ]
+  },
+  "89": {
+    "names": [
+      "Real Sociedad"
+    ]
+  },
+  "90": {
+    "names": [
+      "Deportivo"
+    ]
+  },
+  "91": {
+    "names": [
+      "Bellarmine Knights"
+    ]
+  },
+  "92": {
+    "names": [
+      "Real Oviedo"
+    ]
+  },
+  "93": {
+    "names": [
+      "Athletic Club"
+    ]
+  },
+  "94": {
+    "names": [
+      "Valencia"
+    ]
+  },
+  "95": {
+    "names": [
+      "Real Valladolid"
+    ]
+  },
+  "96": {
+    "names": [
+      "Kentucky Wildcats",
+      "Alavés"
+    ]
+  },
+  "97": {
+    "names": [
+      "Louisville Cardinals",
+      "Osasuna"
+    ]
+  },
+  "98": {
+    "names": [
+      "Las Palmas"
+    ]
+  },
+  "99": {
+    "names": [
+      "Málaga",
+      "LSU Tigers"
+    ]
+  },
+  "101": {
+    "names": [
+      "Rayo Vallecano"
+    ]
+  },
+  "102": {
+    "names": [
+      "Villarreal"
+    ]
+  },
+  "103": {
+    "names": [
+      "AC Milan"
+    ]
+  },
+  "104": {
+    "names": [
+      "AS Roma",
+      "Boston University Terriers"
+    ]
+  },
+  "105": {
+    "names": [
+      "Atalanta"
+    ]
+  },
+  "107": {
+    "names": [
+      "Holy Cross Crusaders",
+      "Bologna"
+    ]
+  },
+  "109": {
+    "names": [
+      "Fiorentina"
+    ]
+  },
+  "110": {
+    "names": [
+      "Internazionale"
+    ]
+  },
+  "111": {
+    "names": [
+      "Juventus",
+      "Northeastern Huskies"
+    ]
+  },
+  "112": {
+    "names": [
+      "Lazio"
+    ]
+  },
+  "113": {
+    "names": [
+      "Massachusetts Minutemen",
+      "Lecce"
+    ]
+  },
+  "114": {
+    "names": [
+      "Napoli"
+    ]
+  },
+  "115": {
+    "names": [
+      "Parma"
+    ]
+  },
+  "116": {
+    "names": [
+      "Mount St. Mary's Mountaineers"
+    ]
+  },
+  "118": {
+    "names": [
+      "Udinese"
+    ]
+  },
+  "119": {
+    "names": [
+      "Hellas Verona",
+      "Towson Tigers"
+    ]
+  },
+  "120": {
+    "names": [
+      "Maryland Terrapins",
+      "Vicenza"
+    ]
+  },
+  "121": {
+    "names": [
+      "VfL Bochum"
+    ]
+  },
+  "122": {
+    "names": [
+      "FC Cologne"
+    ]
+  },
+  "123": {
+    "names": [
+      "Energie Cottbus"
+    ]
+  },
+  "124": {
+    "names": [
+      "Borussia Dortmund"
+    ]
+  },
+  "125": {
+    "names": [
+      "Grand Valley State Lakers",
+      "Eintracht Frankfurt"
+    ]
+  },
+  "126": {
+    "names": [
+      "SC Freiburg"
+    ]
+  },
+  "127": {
+    "names": [
+      "Michigan State Spartans",
+      "Hamburg SV"
+    ]
+  },
+  "128": {
+    "names": [
+      "Northern Michigan Wildcats"
+    ]
+  },
+  "129": {
+    "names": [
+      "Hertha Berlin"
+    ]
+  },
+  "130": {
+    "names": [
+      "Kaiserslautern",
+      "Michigan Wolverines"
+    ]
+  },
+  "131": {
+    "names": [
+      "Bayer Leverkusen"
+    ]
+  },
+  "132": {
+    "names": [
+      "Bayern Munich",
+      "Bemidji State Beavers"
+    ]
+  },
+  "133": {
+    "names": [
+      "Schalke 04"
+    ]
+  },
+  "134": {
+    "names": [
+      "VfB Stuttgart",
+      "Minnesota Duluth Bulldogs"
+    ]
+  },
+  "135": {
+    "names": [
+      "Minnesota Golden Gophers"
+    ]
+  },
+  "137": {
+    "names": [
+      "Werder Bremen"
+    ]
+  },
+  "138": {
+    "names": [
+      "VfL Wolfsburg"
+    ]
+  },
+  "139": {
+    "names": [
+      "Ajax Amsterdam"
+    ]
+  },
+  "140": {
+    "names": [
+      "AZ Alkmaar",
+      "Kansas City Roos"
+    ]
+  },
+  "142": {
+    "names": [
+      "Feyenoord Rotterdam",
+      "Missouri Tigers"
+    ]
+  },
+  "143": {
+    "names": [
+      "Fortuna Sittard"
+    ]
+  },
+  "145": {
+    "names": [
+      "Ole Miss Rebels",
+      "FC Groningen"
+    ]
+  },
+  "146": {
+    "names": [
+      "Heerenveen"
+    ]
+  },
+  "147": {
+    "names": [
+      "NEC Nijmegen"
+    ]
+  },
+  "148": {
+    "names": [
+      "PSV Eindhoven"
+    ]
+  },
+  "150": {
+    "names": [
+      "Duke Blue Devils"
+    ]
+  },
+  "152": {
+    "names": [
+      "FC Twente"
+    ]
+  },
+  "153": {
+    "names": [
+      "FC Utrecht"
+    ]
+  },
+  "155": {
+    "names": [
+      "North Dakota Fighting Hawks"
+    ]
+  },
+  "156": {
+    "names": [
+      "Willem II"
+    ]
+  },
+  "158": {
+    "names": [
+      "Nebraska Cornhuskers"
+    ]
+  },
+  "159": {
+    "names": [
+      "Dartmouth Big Green"
+    ]
+  },
+  "160": {
+    "names": [
+      "Paris Saint-Germain",
+      "New Hampshire Wildcats"
+    ]
+  },
+  "165": {
+    "names": [
+      "Nantes"
+    ]
+  },
+  "166": {
+    "names": [
+      "Lille",
+      "New Mexico State Aggies"
+    ]
+  },
+  "167": {
+    "names": [
+      "Lyon"
+    ]
+  },
+  "169": {
+    "names": [
+      "Stade Rennais"
+    ]
+  },
+  "170": {
+    "names": [
+      "Troyes"
+    ]
+  },
+  "171": {
+    "names": [
+      "Guingamp"
+    ]
+  },
+  "172": {
+    "names": [
+      "Cornell Big Red",
+      "AJ Auxerre"
+    ]
+  },
+  "174": {
+    "names": [
+      "AS Monaco"
+    ]
+  },
+  "175": {
+    "names": [
+      "Lens"
+    ]
+  },
+  "176": {
+    "names": [
+      "Marseille"
+    ]
+  },
+  "177": {
+    "names": [
+      "Metz"
+    ]
+  },
+  "178": {
+    "names": [
+      "Saint-Étienne",
+      "RIT Tigers"
+    ]
+  },
+  "179": {
+    "names": [
+      "Toulouse"
+    ]
+  },
+  "180": {
+    "names": [
+      "Strasbourg"
+    ]
+  },
+  "189": {
+    "names": [
+      "Bowling Green Falcons",
+      "New England Revolution"
+    ]
+  },
+  "194": {
+    "names": [
+      "Ohio State Buckeyes"
+    ]
+  },
+  "195": {
+    "names": [
+      "Ohio Bobcats"
+    ]
+  },
+  "197": {
+    "names": [
+      "Oklahoma State Cowgirls"
+    ]
+  },
+  "201": {
+    "names": [
+      "Oklahoma Sooners"
+    ]
+  },
+  "204": {
+    "names": [
+      "Oregon State Beavers"
+    ]
+  },
+  "213": {
+    "names": [
+      "Penn State Nittany Lions",
+      "Penn State Lady Lions"
+    ]
+  },
+  "218": {
+    "names": [
+      "Cruz Azul"
+    ]
+  },
+  "219": {
+    "names": [
+      "Guadalajara"
+    ]
+  },
+  "221": {
+    "names": [
+      "Pittsburgh Panthers"
+    ]
+  },
+  "222": {
+    "names": [
+      "Villanova Wildcats"
+    ]
+  },
+  "232": {
+    "names": [
+      "Charleston Cougars"
+    ]
+  },
+  "238": {
+    "names": [
+      "Vanderbilt Commodores"
+    ]
+  },
+  "239": {
+    "names": [
+      "Baylor Bears",
+      "Torino"
+    ]
+  },
+  "242": {
+    "names": [
+      "Rice Owls"
+    ]
+  },
+  "243": {
+    "names": [
+      "Sevilla"
+    ]
+  },
+  "244": {
+    "names": [
+      "Real Betis"
+    ]
+  },
+  "245": {
+    "names": [
+      "Tenerife",
+      "Texas A&M Aggies"
+    ]
+  },
+  "248": {
+    "names": [
+      "Houston Cougars"
+    ]
+  },
+  "249": {
+    "names": [
+      "North Texas Mean Green"
+    ]
+  },
+  "250": {
+    "names": [
+      "St Mirren"
+    ]
+  },
+  "251": {
+    "names": [
+      "Texas Longhorns"
+    ]
+  },
+  "252": {
+    "names": [
+      "BYU Cougars"
+    ]
+  },
+  "254": {
+    "names": [
+      "Falkirk"
+    ]
+  },
+  "256": {
+    "names": [
+      "Celtic"
+    ]
+  },
+  "258": {
+    "names": [
+      "Virginia Cavaliers"
+    ]
+  },
+  "259": {
+    "names": [
+      "Virginia Tech Hokies"
+    ]
+  },
+  "260": {
+    "names": [
+      "Kilmarnock"
+    ]
+  },
+  "261": {
+    "names": [
+      "Vermont Catamounts",
+      "Dundee"
+    ]
+  },
+  "262": {
+    "names": [
+      "Heart of Midlothian"
+    ]
+  },
+  "263": {
+    "names": [
+      "Aberdeen"
+    ]
+  },
+  "264": {
+    "names": [
+      "Washington Huskies",
+      "Dundee United"
+    ]
+  },
+  "266": {
+    "names": [
+      "Motherwell"
+    ]
+  },
+  "268": {
+    "names": [
+      "Borussia Mönchengladbach"
+    ]
+  },
+  "269": {
+    "names": [
+      "1. FC Nürnberg"
+    ]
+  },
+  "270": {
+    "names": [
+      "St. Pauli"
+    ]
+  },
+  "272": {
+    "names": [
+      "Sochaux"
+    ]
+  },
+  "273": {
+    "names": [
+      "Lorient"
+    ]
+  },
+  "274": {
+    "names": [
+      "Montpellier"
+    ]
+  },
+  "275": {
+    "names": [
+      "Wisconsin Badgers"
+    ]
+  },
+  "277": {
+    "names": [
+      "West Virginia Mountaineers"
+    ]
+  },
+  "279": {
+    "names": [
+      "Pacific Tigers"
+    ]
+  },
+  "284": {
+    "names": [
+      "Stonehill Stonehill"
+    ]
+  },
+  "285": {
+    "names": [
+      "Lake Superior State Lakers"
+    ]
+  },
+  "288": {
+    "names": [
+      "Lipscomb Bisons"
+    ]
+  },
+  "292": {
+    "names": [
+      "UT Rio Grande Valley Vaqueros"
+    ]
+  },
+  "298": {
+    "names": [
+      "Alaska Bulldogs"
+    ]
+  },
+  "299": {
+    "names": [
+      "Long Beach State Beach"
+    ]
+  },
+  "300": {
+    "names": [
+      "UC Irvine Anteaters"
+    ]
+  },
+  "301": {
+    "names": [
+      "San Diego Toreros"
+    ]
+  },
+  "302": {
+    "names": [
+      "UC Davis Aggies"
+    ]
+  },
+  "304": {
+    "names": [
+      "Idaho State Bengals"
+    ]
+  },
+  "306": {
+    "names": [
+      "Hull City"
+    ]
+  },
+  "311": {
+    "names": [
+      "Maine Black Bears"
+    ]
+  },
+  "314": {
+    "names": [
+      "Lincoln City"
+    ]
+  },
+  "315": {
+    "names": [
+      "Niagara Purple Eagles"
+    ]
+  },
+  "318": {
+    "names": [
+      "Swansea City"
+    ]
+  },
+  "325": {
+    "names": [
+      "Cleveland State Vikings"
+    ]
+  },
+  "328": {
+    "names": [
+      "Utah State Aggies"
+    ]
+  },
+  "331": {
+    "names": [
+      "Brighton & Hove Albion"
+    ]
+  },
+  "333": {
+    "names": [
+      "Alabama Crimson Tide",
+      "Bristol City"
+    ]
+  },
+  "334": {
+    "names": [
+      "Queens Park Rangers"
+    ]
+  },
+  "336": {
+    "names": [
+      "Stoke City"
+    ]
+  },
+  "337": {
+    "names": [
+      "Brentford"
+    ]
+  },
+  "339": {
+    "names": [
+      "Evansville Purple Aces"
+    ]
+  },
+  "347": {
+    "names": [
+      "Cardiff City"
+    ]
+  },
+  "349": {
+    "names": [
+      "AFC Bournemouth",
+      "Army Black Knights"
+    ]
+  },
+  "352": {
+    "names": [
+      "Wrexham"
+    ]
+  },
+  "356": {
+    "names": [
+      "Illinois Fighting Illini"
+    ]
+  },
+  "357": {
+    "names": [
+      "Leeds United"
+    ]
+  },
+  "358": {
+    "names": [
+      "Bolton Wanderers"
+    ]
+  },
+  "359": {
+    "names": [
+      "Arsenal"
+    ]
+  },
+  "360": {
+    "names": [
+      "Manchester United"
+    ]
+  },
+  "361": {
+    "names": [
+      "Newcastle United"
+    ]
+  },
+  "362": {
+    "names": [
+      "Aston Villa"
+    ]
+  },
+  "363": {
+    "names": [
+      "Chelsea"
+    ]
+  },
+  "364": {
+    "names": [
+      "Liverpool"
+    ]
+  },
+  "365": {
+    "names": [
+      "Blackburn Rovers"
+    ]
+  },
+  "366": {
+    "names": [
+      "Sunderland"
+    ]
+  },
+  "367": {
+    "names": [
+      "Tottenham Hotspur"
+    ]
+  },
+  "368": {
+    "names": [
+      "Everton"
+    ]
+  },
+  "369": {
+    "names": [
+      "Middlesbrough"
+    ]
+  },
+  "370": {
+    "names": [
+      "Fulham"
+    ]
+  },
+  "371": {
+    "names": [
+      "West Ham United"
+    ]
+  },
+  "372": {
+    "names": [
+      "Charlton Athletic"
+    ]
+  },
+  "373": {
+    "names": [
+      "Ipswich Town"
+    ]
+  },
+  "374": {
+    "names": [
+      "Derby County"
+    ]
+  },
+  "376": {
+    "names": [
+      "Southampton"
+    ]
+  },
+  "379": {
+    "names": [
+      "Burnley"
+    ]
+  },
+  "380": {
+    "names": [
+      "Wolverhampton Wanderers"
+    ]
+  },
+  "381": {
+    "names": [
+      "Norwich City"
+    ]
+  },
+  "382": {
+    "names": [
+      "Manchester City"
+    ]
+  },
+  "383": {
+    "names": [
+      "West Bromwich Albion"
+    ]
+  },
+  "384": {
+    "names": [
+      "Crystal Palace"
+    ]
+  },
+  "385": {
+    "names": [
+      "Portsmouth"
+    ]
+  },
+  "388": {
+    "names": [
+      "Coventry City"
+    ]
+  },
+  "391": {
+    "names": [
+      "Millwall"
+    ]
+  },
+  "392": {
+    "names": [
+      "Birmingham City"
+    ]
+  },
+  "393": {
+    "names": [
+      "Nottingham Forest"
+    ]
+  },
+  "394": {
+    "names": [
+      "Preston North End"
+    ]
+  },
+  "395": {
+    "names": [
+      "Watford"
+    ]
+  },
+  "398": {
+    "names": [
+      "Sheffield United"
+    ]
+  },
+  "432": {
+    "names": [
+      "Galatasaray"
+    ]
+  },
+  "433": {
+    "names": [
+      "Sparta Prague"
+    ]
+  },
+  "435": {
+    "names": [
+      "Olympiacos"
+    ]
+  },
+  "436": {
+    "names": [
+      "Fenerbahce"
+    ]
+  },
+  "437": {
+    "names": [
+      "FC Porto"
+    ]
+  },
+  "438": {
+    "names": [
+      "Rosenborg"
+    ]
+  },
+  "441": {
+    "names": [
+      "Anderlecht"
+    ]
+  },
+  "443": {
+    "names": [
+      "Panathinaikos"
+    ]
+  },
+  "489": {
+    "names": [
+      "Hajduk Split"
+    ]
+  },
+  "490": {
+    "names": [
+      "Levski Sofia"
+    ]
+  },
+  "493": {
+    "names": [
+      "Shakhtar Donetsk"
+    ]
+  },
+  "494": {
+    "names": [
+      "Slavia Prague"
+    ]
+  },
+  "495": {
+    "names": [
+      "Bluefield Ramblin' Rams"
+    ]
+  },
+  "510": {
+    "names": [
+      "Viking FK"
+    ]
+  },
+  "519": {
+    "names": [
+      "Rapid Vienna"
+    ]
+  },
+  "521": {
+    "names": [
+      "Slovan Bratislava"
+    ]
+  },
+  "552": {
+    "names": [
+      "Maritimo"
+    ]
+  },
+  "559": {
+    "names": [
+      "Standard Liege"
+    ]
+  },
+  "570": {
+    "names": [
+      "Club Brugge"
+    ]
+  },
+  "572": {
+    "names": [
+      "FC Midtjylland"
+    ]
+  },
+  "597": {
+    "names": [
+      "Dinamo Zagreb"
+    ]
+  },
+  "598": {
+    "names": [
+      "1. FC Union Berlin"
+    ]
+  },
+  "605": {
+    "names": [
+      "PAOK"
+    ]
+  },
+  "606": {
+    "names": [
+      "KVC Westerlo"
+    ]
+  },
+  "617": {
+    "names": [
+      "Omonia Nicosia"
+    ]
+  },
+  "620": {
+    "names": [
+      "SK Brann"
+    ]
+  },
+  "622": {
+    "names": [
+      "Ferencvaros"
+    ]
+  },
+  "789": {
+    "names": [
+      "Goztepe"
+    ]
+  },
+  "790": {
+    "names": [
+      "Shabab Al Ahli"
+    ]
+  },
+  "793": {
+    "names": [
+      "Al Shabab"
+    ]
+  },
+  "817": {
+    "names": [
+      "Al Nassr"
+    ]
+  },
+  "858": {
+    "names": [
+      "Saprissa"
+    ]
+  },
+  "884": {
+    "names": [
+      "Club Deportivo Olimpia"
+    ]
+  },
+  "887": {
+    "names": [
+      "AEK Athens"
+    ]
+  },
+  "909": {
+    "names": [
+      "F.C. København"
+    ]
+  },
+  "929": {
+    "names": [
+      "Al Hilal"
+    ]
+  },
+  "936": {
+    "names": [
+      "Sint-Truidense"
+    ]
+  },
+  "938": {
+    "names": [
+      "Racing Genk"
+    ]
+  },
+  "987": {
+    "names": [
+      "Lillestrom"
+    ]
+  },
+  "995": {
+    "names": [
+      "Kocaelispor"
+    ]
+  },
+  "996": {
+    "names": [
+      "Genclerbirligi"
+    ]
+  },
+  "997": {
+    "names": [
+      "Trabzonspor"
+    ]
+  },
+  "1010": {
+    "names": [
+      "OFI Crete"
+    ]
+  },
+  "1011": {
+    "names": [
+      "Delfín"
+    ]
+  },
+  "1068": {
+    "names": [
+      "Atlético Madrid"
+    ]
+  },
+  "1382": {
+    "names": [
+      "Austria Vienna"
+    ]
+  },
+  "1538": {
+    "names": [
+      "Levante"
+    ]
+  },
+  "1895": {
+    "names": [
+      "Besiktas"
+    ]
+  },
+  "1929": {
+    "names": [
+      "Benfica"
+    ]
+  },
+  "2000": {
+    "names": [
+      "Abilene Christian Wildcats"
+    ]
+  },
+  "2005": {
+    "names": [
+      "Air Force Falcons"
+    ]
+  },
+  "2006": {
+    "names": [
+      "Akron Zips"
+    ]
+  },
+  "2011": {
+    "names": [
+      "Alabama State Lady Hornets"
+    ]
+  },
+  "2026": {
+    "names": [
+      "App State Mountaineers"
+    ]
+  },
+  "2032": {
+    "names": [
+      "Arkansas State Red Wolves"
+    ]
+  },
+  "2043": {
+    "names": [
+      "Augustana (SD) Vikings"
+    ]
+  },
+  "2046": {
+    "names": [
+      "Austin Peay Governors"
+    ]
+  },
+  "2057": {
+    "names": [
+      "Alajuelense",
+      "Belmont Bruins"
+    ]
+  },
+  "2065": {
+    "names": [
+      "Bethune-Cookman Wildcats"
+    ]
+  },
+  "2096": {
+    "names": [
+      "Cameron Aggies"
+    ]
+  },
+  "2097": {
+    "names": [
+      "Campbell Fighting Camels"
+    ]
+  },
+  "2099": {
+    "names": [
+      "Canisius Golden Griffins"
+    ]
+  },
+  "2116": {
+    "names": [
+      "UCF Knights"
+    ]
+  },
+  "2132": {
+    "names": [
+      "Cincinnati Bearcats"
+    ]
+  },
+  "2144": {
+    "names": [
+      "Colorado College Tigers"
+    ]
+  },
+  "2154": {
+    "names": [
+      "Coppin State Eagles"
+    ]
+  },
+  "2166": {
+    "names": [
+      "Davidson Wildcats"
+    ]
+  },
+  "2172": {
+    "names": [
+      "Denver Pioneers"
+    ]
+  },
+  "2222": {
+    "names": [
+      "Ferris State Bulldogs"
+    ]
+  },
+  "2230": {
+    "names": [
+      "Fordham Rams"
+    ]
+  },
+  "2239": {
+    "names": [
+      "Cal State Fullerton Titans"
+    ]
+  },
+  "2250": {
+    "names": [
+      "Sporting CP"
+    ]
+  },
+  "2261": {
+    "names": [
+      "Hampton Lady Pirates"
+    ]
+  },
+  "2276": {
+    "names": [
+      "Al Ittihad"
+    ]
+  },
+  "2287": {
+    "names": [
+      "Illinois State Redbirds"
+    ]
+  },
+  "2290": {
+    "names": [
+      "Red Star Belgrade"
+    ]
+  },
+  "2294": {
+    "names": [
+      "Iowa Hawkeyes"
+    ]
+  },
+  "2296": {
+    "names": [
+      "Jackson State Tigers"
+    ]
+  },
+  "2305": {
+    "names": [
+      "Kansas Jayhawks"
+    ]
+  },
+  "2320": {
+    "names": [
+      "Lamar Cardinals"
+    ]
+  },
+  "2330": {
+    "names": [
+      "Le Moyne Dolphins"
+    ]
+  },
+  "2349": {
+    "names": [
+      "UMass Lowell  River Hawks"
+    ]
+  },
+  "2350": {
+    "names": [
+      "Loyola Chicago Ramblers"
+    ]
+  },
+  "2364": {
+    "names": [
+      "Minnesota State Mavericks"
+    ]
+  },
+  "2377": {
+    "names": [
+      "McNeese Cowboys"
+    ]
+  },
+  "2379": {
+    "names": [
+      "Maryland Eastern Shore Hawks"
+    ]
+  },
+  "2385": {
+    "names": [
+      "Mercyhurst Lakers"
+    ]
+  },
+  "2390": {
+    "names": [
+      "Miami Hurricanes"
+    ]
+  },
+  "2392": {
+    "names": [
+      "Michigan Tech Huskies"
+    ]
+  },
+  "2400": {
+    "names": [
+      "Mississippi Valley State Delta Devils",
+      "Mississippi Valley State Devilettes"
+    ]
+  },
+  "2426": {
+    "names": [
+      "Navy Midshipmen"
+    ]
+  },
+  "2427": {
+    "names": [
+      "UNC Asheville Bulldogs"
+    ]
+  },
+  "2428": {
+    "names": [
+      "Hannover 96"
+    ]
+  },
+  "2433": {
+    "names": [
+      "UL Monroe Warhawks"
+    ]
+  },
+  "2437": {
+    "names": [
+      "Omaha Mavericks"
+    ]
+  },
+  "2447": {
+    "names": [
+      "Nicholls Colonels"
+    ]
+  },
+  "2458": {
+    "names": [
+      "Northern Colorado Bears"
+    ]
+  },
+  "2460": {
+    "names": [
+      "Northern Iowa Panthers"
+    ]
+  },
+  "2464": {
+    "names": [
+      "Northern Arizona Lumberjacks"
+    ]
+  },
+  "2466": {
+    "names": [
+      "Northwestern State Demons"
+    ]
+  },
+  "2501": {
+    "names": [
+      "Portland Pilots"
+    ]
+  },
+  "2502": {
+    "names": [
+      "Nice"
+    ]
+  },
+  "2506": {
+    "names": [
+      "Arminia Bielefeld"
+    ]
+  },
+  "2507": {
+    "names": [
+      "Providence Friars"
+    ]
+  },
+  "2509": {
+    "names": [
+      "Purdue Boilermakers"
+    ]
+  },
+  "2511": {
+    "names": [
+      "Queens University Royals"
+    ]
+  },
+  "2514": {
+    "names": [
+      "Quinnipiac Bobcats"
+    ]
+  },
+  "2528": {
+    "names": [
+      "Kairat Almaty"
+    ]
+  },
+  "2529": {
+    "names": [
+      "Sacred Heart Pioneers"
+    ]
+  },
+  "2535": {
+    "names": [
+      "Samford Bulldogs"
+    ]
+  },
+  "2541": {
+    "names": [
+      "Santa Clara Broncos"
+    ]
+  },
+  "2545": {
+    "names": [
+      "SE Louisiana Lions",
+      "SE Louisiana Lady Lions"
+    ]
+  },
+  "2565": {
+    "names": [
+      "SIU Edwardsville Cougars",
+      "PEC Zwolle"
+    ]
+  },
+  "2566": {
+    "names": [
+      "Excelsior"
+    ]
+  },
+  "2569": {
+    "names": [
+      "South Carolina State Lady Bulldogs"
+    ]
+  },
+  "2571": {
+    "names": [
+      "South Dakota State Jackrabbits"
+    ]
+  },
+  "2572": {
+    "names": [
+      "Como",
+      "Southern Miss Golden Eagles"
+    ]
+  },
+  "2573": {
+    "names": [
+      "Modena"
+    ]
+  },
+  "2574": {
+    "names": [
+      "Empoli"
+    ]
+  },
+  "2575": {
+    "names": [
+      "Iraklis"
+    ]
+  },
+  "2579": {
+    "names": [
+      "South Carolina Gamecocks"
+    ]
+  },
+  "2582": {
+    "names": [
+      "Southern Jaguars"
+    ]
+  },
+  "2589": {
+    "names": [
+      "Spalding Pelicans"
+    ]
+  },
+  "2594": {
+    "names": [
+      "St. Cloud State Huskies"
+    ]
+  },
+  "2598": {
+    "names": [
+      "Saint Francis Red Wolves"
+    ]
+  },
+  "2599": {
+    "names": [
+      "St. John's Red Storm"
+    ]
+  },
+  "2619": {
+    "names": [
+      "Stony Brook Seawolves"
+    ]
+  },
+  "2628": {
+    "names": [
+      "TCU Horned Frogs"
+    ]
+  },
+  "2630": {
+    "names": [
+      "UT Martin Skyhawks"
+    ]
+  },
+  "2633": {
+    "names": [
+      "Tennessee Volunteers",
+      "Tennessee Lady Volunteers"
+    ]
+  },
+  "2635": {
+    "names": [
+      "Tennessee Tech Golden Eagles"
+    ]
+  },
+  "2636": {
+    "names": [
+      "UTSA Roadrunners"
+    ]
+  },
+  "2638": {
+    "names": [
+      "UTEP Miners"
+    ]
+  },
+  "2640": {
+    "names": [
+      "Texas Southern Tigers"
+    ]
+  },
+  "2641": {
+    "names": [
+      "Texas Tech Red Raiders"
+    ]
+  },
+  "2657": {
+    "names": [
+      "Tuskegee Golden Tigers"
+    ]
+  },
+  "2672": {
+    "names": [
+      "Deportivo Cali"
+    ]
+  },
+  "2678": {
+    "names": [
+      "VMI Keydets"
+    ]
+  },
+  "2680": {
+    "names": [
+      "Alianza Lima"
+    ]
+  },
+  "2681": {
+    "names": [
+      "Wagner Seahawks",
+      "Bolívar"
+    ]
+  },
+  "2682": {
+    "names": [
+      "Oriente Petrolero"
+    ]
+  },
+  "2685": {
+    "names": [
+      "Universitario"
+    ]
+  },
+  "2686": {
+    "names": [
+      "Barcelona SC"
+    ]
+  },
+  "2687": {
+    "names": [
+      "The Strongest"
+    ]
+  },
+  "2690": {
+    "names": [
+      "Independiente Medellín"
+    ]
+  },
+  "2697": {
+    "names": [
+      "Le Mans"
+    ]
+  },
+  "2698": {
+    "names": [
+      "West Georgia Wolves"
+    ]
+  },
+  "2711": {
+    "names": [
+      "Western Michigan Broncos"
+    ]
+  },
+  "2715": {
+    "names": [
+      "Molde"
+    ]
+  },
+  "2717": {
+    "names": [
+      "Western Carolina Catamounts"
+    ]
+  },
+  "2724": {
+    "names": [
+      "Wichita State Shockers"
+    ]
+  },
+  "2726": {
+    "names": [
+      "ADO Den Haag"
+    ]
+  },
+  "2729": {
+    "names": [
+      "William & Mary Tribe"
+    ]
+  },
+  "2734": {
+    "names": [
+      "Sampdoria"
+    ]
+  },
+  "2737": {
+    "names": [
+      "Albacete",
+      "Winthrop Eagles"
+    ]
+  },
+  "2747": {
+    "names": [
+      "Wofford Terriers"
+    ]
+  },
+  "2751": {
+    "names": [
+      "Wyoming Cowboys"
+    ]
+  },
+  "2754": {
+    "names": [
+      "Youngstown State Penguins"
+    ]
+  },
+  "2755": {
+    "names": [
+      "Grambling Lady Tigers"
+    ]
+  },
+  "2771": {
+    "names": [
+      "Merrimack Warriors"
+    ]
+  },
+  "2779": {
+    "names": [
+      "St. Lawrence Saints"
+    ]
+  },
+  "2785": {
+    "names": [
+      "Union Dutchmen"
+    ]
+  },
+  "2790": {
+    "names": [
+      "RB Salzburg"
+    ]
+  },
+  "2791": {
+    "names": [
+      "Vålerenga"
+    ]
+  },
+  "2803": {
+    "names": [
+      "Bryant Bulldogs"
+    ]
+  },
+  "2815": {
+    "names": [
+      "Lindenwood Lions"
+    ]
+  },
+  "2837": {
+    "names": [
+      "East Texas A&M Lions"
+    ]
+  },
+  "2856": {
+    "names": [
+      "California Baptist Lancers"
+    ]
+  },
+  "2880": {
+    "names": [
+      "Missouri Baptist Spartans"
+    ]
+  },
+  "2900": {
+    "names": [
+      "St. Thomas Tommies"
+    ]
+  },
+  "2919": {
+    "names": [
+      "Once Caldas"
+    ]
+  },
+  "2920": {
+    "names": [
+      "Mobile Rams"
+    ]
+  },
+  "2922": {
+    "names": [
+      "Getafe"
+    ]
+  },
+  "2923": {
+    "names": [
+      "Palermo"
+    ]
+  },
+  "2925": {
+    "names": [
+      "Cagliari"
+    ]
+  },
+  "2934": {
+    "names": [
+      "Cal State Bakersfield Roadrunners"
+    ]
+  },
+  "2950": {
+    "names": [
+      "Mainz"
+    ]
+  },
+  "2980": {
+    "names": [
+      "Bodo/Glimt"
+    ]
+  },
+  "2990": {
+    "names": [
+      "Lech Poznan"
+    ]
+  },
+  "2994": {
+    "names": [
+      "Braga"
+    ]
+  },
+  "3024": {
+    "names": [
+      "FC Thun"
+    ]
+  },
+  "3039": {
+    "names": [
+      "Fredrikstad"
+    ]
+  },
+  "3067": {
+    "names": [
+      "TSV Eintracht Braunschweig"
+    ]
+  },
+  "3070": {
+    "names": [
+      "SpVgg Greuther Fürth"
+    ]
+  },
+  "3101": {
+    "names": [
+      "FC Nordsjælland",
+      "Utah Tech Trailblazers"
+    ]
+  },
+  "3170": {
+    "names": [
+      "Dijon FCO"
+    ]
+  },
+  "3171": {
+    "names": [
+      "Clermont Foot"
+    ]
+  },
+  "3236": {
+    "names": [
+      "Le Havre AC"
+    ]
+  },
+  "3243": {
+    "names": [
+      "Stade de Reims"
+    ]
+  },
+  "3257": {
+    "names": [
+      "Catanzaro"
+    ]
+  },
+  "3263": {
+    "names": [
+      "Genoa"
+    ]
+  },
+  "3266": {
+    "names": [
+      "Stade Laval"
+    ]
+  },
+  "3267": {
+    "names": [
+      "AS Nancy Lorraine"
+    ]
+  },
+  "3278": {
+    "names": [
+      "Aalesund"
+    ]
+  },
+  "3279": {
+    "names": [
+      "Sandefjord"
+    ]
+  },
+  "3307": {
+    "names": [
+      "SC Paderborn 07"
+    ]
+  },
+  "3337": {
+    "names": [
+      "Cesena"
+    ]
+  },
+  "3345": {
+    "names": [
+      "Arezzo"
+    ]
+  },
+  "3346": {
+    "names": [
+      "Ascoli"
+    ]
+  },
+  "3362": {
+    "names": [
+      "NK Celje"
+    ]
+  },
+  "3384": {
+    "names": [
+      "FC Tokyo"
+    ]
+  },
+  "3385": {
+    "names": [
+      "Urawa Red Diamonds"
+    ]
+  },
+  "3393": {
+    "names": [
+      "Tokyo Verdy 1969"
+    ]
+  },
+  "3472": {
+    "names": [
+      "C.D. Nacional"
+    ]
+  },
+  "3610": {
+    "names": [
+      "Cercle Brugge KSV"
+    ]
+  },
+  "3611": {
+    "names": [
+      "KAA Gent"
+    ]
+  },
+  "3616": {
+    "names": [
+      "Royal Charleroi SC"
+    ]
+  },
+  "3696": {
+    "names": [
+      "Moreirense"
+    ]
+  },
+  "3699": {
+    "names": [
+      "Gil Vicente"
+    ]
+  },
+  "3706": {
+    "names": [
+      "Go Ahead Eagles"
+    ]
+  },
+  "3735": {
+    "names": [
+      "Telstar"
+    ]
+  },
+  "3736": {
+    "names": [
+      "SC Cambuur"
+    ]
+  },
+  "3746": {
+    "names": [
+      "SK Sturm Graz"
+    ]
+  },
+  "3747": {
+    "names": [
+      "Granada"
+    ]
+  },
+  "3751": {
+    "names": [
+      "Elche"
+    ]
+  },
+  "3752": {
+    "names": [
+      "Eibar"
+    ]
+  },
+  "3759": {
+    "names": [
+      "SV Josko Ried"
+    ]
+  },
+  "3788": {
+    "names": [
+      "Sporting Gijón"
+    ]
+  },
+  "3812": {
+    "names": [
+      "SV Darmstadt 98"
+    ]
+  },
+  "3822": {
+    "names": [
+      "Rio Ave"
+    ]
+  },
+  "3841": {
+    "names": [
+      "FC Augsburg"
+    ]
+  },
+  "3842": {
+    "names": [
+      "Cádiz"
+    ]
+  },
+  "3952": {
+    "names": [
+      "Padova"
+    ]
+  },
+  "3956": {
+    "names": [
+      "Pisa"
+    ]
+  },
+  "3975": {
+    "names": [
+      "Juve Stabia"
+    ]
+  },
+  "3988": {
+    "names": [
+      "Carrarese"
+    ]
+  },
+  "3991": {
+    "names": [
+      "Mantova"
+    ]
+  },
+  "3997": {
+    "names": [
+      "Sassuolo"
+    ]
+  },
+  "4007": {
+    "names": [
+      "Monza"
+    ]
+  },
+  "4050": {
+    "names": [
+      "Cremonese"
+    ]
+  },
+  "4055": {
+    "names": [
+      "US Avellino"
+    ]
+  },
+  "4057": {
+    "names": [
+      "Frosinone"
+    ]
+  },
+  "4059": {
+    "names": [
+      "Benevento"
+    ]
+  },
+  "4405": {
+    "names": [
+      "SC Rheindorf Altach"
+    ]
+  },
+  "4411": {
+    "names": [
+      "LASK Linz"
+    ]
+  },
+  "4438": {
+    "names": [
+      "Castellón"
+    ]
+  },
+  "4471": {
+    "names": [
+      "Karlsruher SC"
+    ]
+  },
+  "4691": {
+    "names": [
+      "Zulte-Waregem"
+    ]
+  },
+  "4812": {
+    "names": [
+      "Deportivo Cuenca"
+    ]
+  },
+  "4816": {
+    "names": [
+      "Liga de Quito"
+    ]
+  },
+  "4818": {
+    "names": [
+      "Deportivo Táchira"
+    ]
+  },
+  "5002": {
+    "names": [
+      "Sarpsborg FK"
+    ]
+  },
+  "5264": {
+    "names": [
+      "Atlético Nacional"
+    ]
+  },
+  "5270": {
+    "names": [
+      "Tromso"
+    ]
+  },
+  "5276": {
+    "names": [
+      "Levadiakos"
+    ]
+  },
+  "5309": {
+    "names": [
+      "Vitória de Guimaraes"
+    ]
+  },
+  "5321": {
+    "names": [
+      "Adelaide United FC"
+    ]
+  },
+  "5322": {
+    "names": [
+      "Perth Glory FC"
+    ]
+  },
+  "5323": {
+    "names": [
+      "Newcastle Jets"
+    ]
+  },
+  "5325": {
+    "names": [
+      "Central Coast Mariners FC"
+    ]
+  },
+  "5326": {
+    "names": [
+      "Brisbane Roar FC"
+    ]
+  },
+  "5327": {
+    "names": [
+      "Sydney FC"
+    ]
+  },
+  "5328": {
+    "names": [
+      "Melbourne Victory"
+    ]
+  },
+  "5404": {
+    "names": [
+      "Ceuta"
+    ]
+  },
+  "5484": {
+    "names": [
+      "Millonarios"
+    ]
+  },
+  "5488": {
+    "names": [
+      "Independiente Santa Fe"
+    ]
+  },
+  "5579": {
+    "names": [
+      "OH Leuven"
+    ]
+  },
+  "5786": {
+    "names": [
+      "KV Kortrijk"
+    ]
+  },
+  "5807": {
+    "names": [
+      "Union St.-Gilloise"
+    ]
+  },
+  "6017": {
+    "names": [
+      "Aucas"
+    ]
+  },
+  "6037": {
+    "names": [
+      "Carabobo"
+    ]
+  },
+  "6046": {
+    "names": [
+      "Aurora"
+    ]
+  },
+  "6047": {
+    "names": [
+      "Blooming"
+    ]
+  },
+  "6051": {
+    "names": [
+      "Real Potosí"
+    ]
+  },
+  "6137": {
+    "names": [
+      "Atlético Bucaramanga"
+    ]
+  },
+  "6418": {
+    "names": [
+      "1. FC Heidenheim 1846"
+    ]
+  },
+  "6672": {
+    "names": [
+      "Kristiansund BK"
+    ]
+  },
+  "6750": {
+    "names": [
+      "IK Start"
+    ]
+  },
+  "6790": {
+    "names": [
+      "Atromitos"
+    ]
+  },
+  "6832": {
+    "names": [
+      "Almería"
+    ]
+  },
+  "6851": {
+    "names": [
+      "Paris FC"
+    ]
+  },
+  "6870": {
+    "names": [
+      "Kasimpasa"
+    ]
+  },
+  "6907": {
+    "names": [
+      "TSV Hartberg"
+    ]
+  },
+  "6994": {
+    "names": [
+      "Grenoble"
+    ]
+  },
+  "6997": {
+    "names": [
+      "Brest"
+    ]
+  },
+  "7013": {
+    "names": [
+      "VfL Osnabruck"
+    ]
+  },
+  "7017": {
+    "names": [
+      "Dynamo Dresden"
+    ]
+  },
+  "7102": {
+    "names": [
+      "Gamba Osaka"
+    ]
+  },
+  "7104": {
+    "names": [
+      "Shimizu S-Pulse"
+    ]
+  },
+  "7107": {
+    "names": [
+      "Avispa Fukuoka"
+    ]
+  },
+  "7108": {
+    "names": [
+      "Nagoya Grampus"
+    ]
+  },
+  "7109": {
+    "names": [
+      "Cerezo Osaka"
+    ]
+  },
+  "7111": {
+    "names": [
+      "JEF United Ichihara-Chiba"
+    ]
+  },
+  "7112": {
+    "names": [
+      "Kawasaki Frontale"
+    ]
+  },
+  "7114": {
+    "names": [
+      "Sanfrecce Hiroshima"
+    ]
+  },
+  "7115": {
+    "names": [
+      "Kashima Antlers"
+    ]
+  },
+  "7116": {
+    "names": [
+      "Yokohama F. Marinos"
+    ]
+  },
+  "7224": {
+    "names": [
+      "Isidro Metapán"
+    ]
+  },
+  "7229": {
+    "names": [
+      "CD FAS"
+    ]
+  },
+  "7232": {
+    "names": [
+      "Luis Ángel Firpo"
+    ]
+  },
+  "7239": {
+    "names": [
+      "Cartaginés"
+    ]
+  },
+  "7242": {
+    "names": [
+      "FC Motagua"
+    ]
+  },
+  "7245": {
+    "names": [
+      "Real España"
+    ]
+  },
+  "7249": {
+    "names": [
+      "Club Deportivo Marathón"
+    ]
+  },
+  "7253": {
+    "names": [
+      "Antigua GFC"
+    ]
+  },
+  "7258": {
+    "names": [
+      "Municipal"
+    ]
+  },
+  "7259": {
+    "names": [
+      "Xelajú MC"
+    ]
+  },
+  "7320": {
+    "names": [
+      "Eldense"
+    ]
+  },
+  "7476": {
+    "names": [
+      "Kashiwa Reysol"
+    ]
+  },
+  "7477": {
+    "names": [
+      "Vissel Kobe"
+    ]
+  },
+  "7648": {
+    "names": [
+      "Konyaspor"
+    ]
+  },
+  "7656": {
+    "names": [
+      "Caykur Rizespor"
+    ]
+  },
+  "7672": {
+    "names": [
+      "FC Lugano"
+    ]
+  },
+  "7719": {
+    "names": [
+      "Rodez Aveyron"
+    ]
+  },
+  "7732": {
+    "names": [
+      "Dunkerque"
+    ]
+  },
+  "7853": {
+    "names": [
+      "AGF"
+    ]
+  },
+  "7868": {
+    "names": [
+      "Angers"
+    ]
+  },
+  "7869": {
+    "names": [
+      "Boulogne"
+    ]
+  },
+  "7879": {
+    "names": [
+      "KV Mechelen"
+    ]
+  },
+  "7884": {
+    "names": [
+      "Holstein Kiel"
+    ]
+  },
+  "7911": {
+    "names": [
+      "TSG Hoffenheim"
+    ]
+  },
+  "7914": {
+    "names": [
+      "Istanbul Basaksehir"
+    ]
+  },
+  "7922": {
+    "names": [
+      "Jablonec"
+    ]
+  },
+  "8089": {
+    "names": [
+      "Universitatea Craiova"
+    ]
+  },
+  "8109": {
+    "names": [
+      "América de Cali"
+    ]
+  },
+  "8169": {
+    "names": [
+      "KuPS Kuopio"
+    ]
+  },
+  "8346": {
+    "names": [
+      "Al Ahli"
+    ]
+  },
+  "8352": {
+    "names": [
+      "Wellington Phoenix"
+    ]
+  },
+  "8354": {
+    "names": [
+      "Asteras Tripoli"
+    ]
+  },
+  "8363": {
+    "names": [
+      "Al Ettifaq"
+    ]
+  },
+  "8447": {
+    "names": [
+      "Córdoba"
+    ]
+  },
+  "8896": {
+    "names": [
+      "Churchill Brothers"
+    ]
+  },
+  "8897": {
+    "names": [
+      "East Bengal FC"
+    ]
+  },
+  "9078": {
+    "names": [
+      "Alanyaspor"
+    ]
+  },
+  "9283": {
+    "names": [
+      "Universidad Católica (Quito)"
+    ]
+  },
+  "9292": {
+    "names": [
+      "Técnico Universitario"
+    ]
+  },
+  "9497": {
+    "names": [
+      "Guabirá"
+    ]
+  },
+  "9727": {
+    "names": [
+      "Vancouver Whitecaps"
+    ]
+  },
+  "9812": {
+    "names": [
+      "Girona"
+    ]
+  },
+  "10307": {
+    "names": [
+      "Manta F.C."
+    ]
+  },
+  "10311": {
+    "names": [
+      "Nacional Potosí"
+    ]
+  },
+  "10382": {
+    "names": [
+      "1. FC Magdeburg"
+    ]
+  },
+  "10388": {
+    "names": [
+      "SV Elversberg"
+    ]
+  },
+  "10678": {
+    "names": [
+      "Pau"
+    ]
+  },
+  "10834": {
+    "names": [
+      "CSKA Sofia"
+    ]
+  },
+  "11137": {
+    "names": [
+      "Virtus Entella"
+    ]
+  },
+  "11139": {
+    "names": [
+      "Sudtirol"
+    ]
+  },
+  "11143": {
+    "names": [
+      "Melbourne City FC"
+    ]
+  },
+  "11420": {
+    "names": [
+      "RB Leipzig"
+    ]
+  },
+  "11429": {
+    "names": [
+      "Samsunspor"
+    ]
+  },
+  "11431": {
+    "names": [
+      "Panetolikos"
+    ]
+  },
+  "11487": {
+    "names": [
+      "CD Sabadell"
+    ]
+  },
+  "11505": {
+    "names": [
+      "Jagiellonia Bialystok"
+    ]
+  },
+  "11553": {
+    "names": [
+      "Aris"
+    ]
+  },
+  "11706": {
+    "names": [
+      "Viktoria Plzen"
+    ]
+  },
+  "11884": {
+    "names": [
+      "Red Star FC 93"
+    ]
+  },
+  "12215": {
+    "names": [
+      "Santa Clara"
+    ]
+  },
+  "12216": {
+    "names": [
+      "Estoril"
+    ]
+  },
+  "12597": {
+    "names": [
+      "Burgos"
+    ]
+  },
+  "12698": {
+    "names": [
+      "FC Famalicao"
+    ]
+  },
+  "13033": {
+    "names": [
+      "Al Fateh"
+    ]
+  },
+  "13083": {
+    "names": [
+      "Hapoel Be'er"
+    ]
+  },
+  "13294": {
+    "names": [
+      "Wolfsberger"
+    ]
+  },
+  "13450": {
+    "names": [
+      "Waasland-Beveren"
+    ]
+  },
+  "13696": {
+    "names": [
+      "Western Sydney Wanderers FC"
+    ]
+  },
+  "15784": {
+    "names": [
+      "Arouca"
+    ]
+  },
+  "17086": {
+    "names": [
+      "Independiente del Valle"
+    ]
+  },
+  "17176": {
+    "names": [
+      "Mushuc Runa"
+    ]
+  },
+  "17530": {
+    "names": [
+      "Venezia"
+    ]
+  },
+  "17534": {
+    "names": [
+      "Leganés"
+    ]
+  },
+  "17544": {
+    "names": [
+      "Antwerp"
+    ]
+  },
+  "17856": {
+    "names": [
+      "Lincoln Red Imps"
+    ]
+  },
+  "17997": {
+    "names": [
+      "Kerala Blasters FC"
+    ]
+  },
+  "17998": {
+    "names": [
+      "Odisha FC"
+    ]
+  },
+  "18000": {
+    "names": [
+      "Chennaiyin FC"
+    ]
+  },
+  "18002": {
+    "names": [
+      "Mumbai City FC"
+    ]
+  },
+  "18003": {
+    "names": [
+      "FC GOA"
+    ]
+  },
+  "18004": {
+    "names": [
+      "NorthEast United FC"
+    ]
+  },
+  "18066": {
+    "names": [
+      "Annecy"
+    ]
+  },
+  "18439": {
+    "names": [
+      "Macará"
+    ]
+  },
+  "18459": {
+    "names": [
+      "Al Taawoun"
+    ]
+  },
+  "18794": {
+    "names": [
+      "WSG Swarovski Tirol"
+    ]
+  },
+  "18851": {
+    "names": [
+      "Bengaluru FC"
+    ]
+  },
+  "18894": {
+    "names": [
+      "Punjab FC"
+    ]
+  },
+  "19001": {
+    "names": [
+      "V-Varen Nagasaki"
+    ]
+  },
+  "19246": {
+    "names": [
+      "Riga FC"
+    ]
+  },
+  "19267": {
+    "names": [
+      "Erzurum BB"
+    ]
+  },
+  "19340": {
+    "names": [
+      "Macarthur FC"
+    ]
+  },
+  "19425": {
+    "names": [
+      "Always Ready"
+    ]
+  },
+  "20024": {
+    "names": [
+      "Ararat-Armenia"
+    ]
+  },
+  "20025": {
+    "names": [
+      "Iberia 1999"
+    ]
+  },
+  "20028": {
+    "names": [
+      "Kauno Zalgiris"
+    ]
+  },
+  "20036": {
+    "names": [
+      "Deportivo Mixco"
+    ]
+  },
+  "20043": {
+    "names": [
+      "Volos NFC"
+    ]
+  },
+  "20070": {
+    "names": [
+      "Gaziantep FK"
+    ]
+  },
+  "20179": {
+    "names": [
+      "FC Andorra"
+    ]
+  },
+  "20301": {
+    "names": [
+      "Mjällby AIF"
+    ]
+  },
+  "20695": {
+    "names": [
+      "Orense"
+    ]
+  },
+  "20703": {
+    "names": [
+      "Inter D'Escaldes"
+    ]
+  },
+  "20705": {
+    "names": [
+      "Sporting San José"
+    ]
+  },
+  "20710": {
+    "names": [
+      "Borac Banja Luka"
+    ]
+  },
+  "20729": {
+    "names": [
+      "Eyupspor"
+    ]
+  },
+  "20774": {
+    "names": [
+      "Mohun Bagan Super Giant"
+    ]
+  },
+  "20889": {
+    "names": [
+      "Independiente Petrolero"
+    ]
+  },
+  "20890": {
+    "names": [
+      "Real Tomayapo"
+    ]
+  },
+  "20983": {
+    "names": [
+      "Real Sociedad II"
+    ]
+  },
+  "21300": {
+    "names": [
+      "Charlotte FC"
+    ]
+  },
+  "21361": {
+    "names": [
+      "Kyoto Sanga"
+    ]
+  },
+  "21379": {
+    "names": [
+      "Universitario de Vinto"
+    ]
+  },
+  "21380": {
+    "names": [
+      "Hamarkameratene"
+    ]
+  },
+  "21446": {
+    "names": [
+      "Al Faisaly"
+    ]
+  },
+  "21540": {
+    "names": [
+      "Austria Lustenau"
+    ]
+  },
+  "21581": {
+    "names": [
+      "Casa Pia"
+    ]
+  },
+  "21607": {
+    "names": [
+      "Académico de Viseu"
+    ]
+  },
+  "21610": {
+    "names": [
+      "Estrela"
+    ]
+  },
+  "21613": {
+    "names": [
+      "Alverca"
+    ]
+  },
+  "21615": {
+    "names": [
+      "Torreense"
+    ]
+  },
+  "21812": {
+    "names": [
+      "St. Louis CITY SC"
+    ]
+  },
+  "21827": {
+    "names": [
+      "Al Fayha"
+    ]
+  },
+  "21829": {
+    "names": [
+      "Al Khaleej"
+    ]
+  },
+  "21833": {
+    "names": [
+      "Abha"
+    ]
+  },
+  "21846": {
+    "names": [
+      "Grazer AK"
+    ]
+  },
+  "21922": {
+    "names": [
+      "Sabah FK"
+    ]
+  },
+  "21943": {
+    "names": [
+      "Egnatia"
+    ]
+  },
+  "21964": {
+    "names": [
+      "Al Hazem"
+    ]
+  },
+  "21965": {
+    "names": [
+      "Al Riyadh"
+    ]
+  },
+  "21969": {
+    "names": [
+      "Kifisia"
+    ]
+  },
+  "22022": {
+    "names": [
+      "Al Qadsiah"
+    ]
+  },
+  "22028": {
+    "names": [
+      "Al Kholood"
+    ]
+  },
+  "22069": {
+    "names": [
+      "Inter Kashi"
+    ]
+  },
+  "22137": {
+    "names": [
+      "San Antonio Bulo Bulo"
+    ]
+  },
+  "22165": {
+    "names": [
+      "KFUM Oslo"
+    ]
+  },
+  "22167": {
+    "names": [
+      "Machida Zelvia"
+    ]
+  },
+  "22174": {
+    "names": [
+      "GV San José"
+    ]
+  },
+  "22269": {
+    "names": [
+      "Lommel SK"
+    ]
+  },
+  "22281": {
+    "names": [
+      "Pafos"
+    ]
+  },
+  "22344": {
+    "names": [
+      "Auckland FC"
+    ]
+  },
+  "22348": {
+    "names": [
+      "Durban City"
+    ]
+  },
+  "22522": {
+    "names": [
+      "Fagiano Okayama"
+    ]
+  },
+  "22523": {
+    "names": [
+      "Real Oruro"
+    ]
+  },
+  "110133": {
+    "names": [
+      "Long Island University Long Island University"
+    ]
+  },
+  "110419": {
+    "names": [
+      "Georgian Court Lions"
+    ]
+  },
+  "111943": {
+    "names": [
+      "Mount Aloysius Mounties"
+    ]
+  },
+  "123546": {
+    "names": [
+      "UNT Dallas Trailblazers"
+    ]
+  },
+  "124292": {
+    "names": [
+      "Seattle Kraken"
+    ]
+  },
+  "129764": {
+    "names": [
+      "Utah Mammoth"
+    ]
+  },
+  "130183": {
+    "names": [
+      "Justice Lions"
+    ]
+  },
+  "130875": {
+    "names": [
+      "ABB"
+    ]
+  },
+  "130899": {
+    "names": [
+      "Neom SC"
+    ]
+  },
+  "131235": {
+    "names": [
+      "RAAL La Louvière"
+    ]
+  },
+  "131295": {
+    "names": [
+      "Internacional Santa Tecla"
+    ]
+  },
+  "131361": {
+    "names": [
+      "Siwelele"
+    ]
+  },
+  "131646": {
+    "names": [
+      "Nelson American Indian Warriors"
+    ]
+  },
+  "131701": {
+    "names": [
+      "Mito Hollyhock"
+    ]
+  },
+  "131703": {
+    "names": [
+      "Sporting Club Delhi"
+    ]
+  },
+  "131746": {
+    "names": [
+      "Al Diriyah"
+    ]
+  },
+  "131858": {
+    "names": [
+      "RC Celta Fortuna"
+    ]
+  },
+  "132334": {
+    "names": [
+      "Çorum FK"
+    ]
+  },
+  "132335": {
+    "names": [
+      "Amed SFK"
+    ]
+  },
+  "132429": {
+    "names": [
+      "Kalamata"
+    ]
+  },
+  "135063": {
+    "names": [
+      "USA United States (M)"
+    ]
+  },
+  "135064": {
+    "names": [
+      "CAN Canada (M)"
+    ]
+  },
+  "135065": {
+    "names": [
+      "HAU Haudenosaunee (M)"
+    ]
+  },
+  "135066": {
+    "names": [
+      "AUS Australia (M)"
+    ]
+  },
+  "135091": {
+    "names": [
+      "USA United States (W)"
+    ]
+  },
+  "135092": {
+    "names": [
+      "CAN Canada (W)"
+    ]
+  },
+  "135093": {
+    "names": [
+      "AUS Australia (W)"
+    ]
+  },
+  "135094": {
+    "names": [
+      "HAU Haudenosaunee (W)"
+    ]
+  }
+}
