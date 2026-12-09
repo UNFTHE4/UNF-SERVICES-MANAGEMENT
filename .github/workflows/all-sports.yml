@@ -372,12 +372,18 @@ jobs:
                 : cat.includes('mma') || cat.includes('box') ? 'mma'
                 : 'football';
 
-              // Skip if ESPN has same sport within 24h (existing rule)
-              const espnCovers = espnEvents.some(e =>
-                sportKey(e.sport) === sport &&
-                Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
-              );
-              if (espnCovers) continue;
+              // Skip ESPN-coverage only for REAL solo sports (racing, MMA, golf, etc.).
+              // Placeholder-solo events (ILT20 Vs ILT20, WWE RAW vs WWE RAW, etc.)
+              // are treated as dual — they appear even if ESPN has same sport today.
+              const REAL_SOLO = new Set(['motorsport', 'mma', 'boxing', 'golf', 'tennis', 'darts', 'fight', 'sailing', 'snooker']);
+              const isRealSolo = isSoloM && REAL_SOLO.has(sport);
+              if (isRealSolo) {
+                const espnCovers = espnEvents.some(e =>
+                  sportKey(e.sport) === sport &&
+                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
+                );
+                if (espnCovers) continue;
+              }
 
               const leagueName = info.eventName || m.Category || 'Other';
               const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
