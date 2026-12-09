@@ -741,6 +741,11 @@
       "Oklahoma Sooners"
     ]
   },
+  "202": {
+    "names": [
+      "Tulsa Golden Hurricane"
+    ]
+  },
   "204": {
     "names": [
       "Oregon State Beavers"
@@ -933,7 +938,8 @@
   },
   "284": {
     "names": [
-      "Stonehill Stonehill"
+      "Stonehill Stonehill",
+      "Stonehill Skyhawks"
     ]
   },
   "285": {
@@ -1040,6 +1046,11 @@
   "337": {
     "names": [
       "Brentford"
+    ]
+  },
+  "338": {
+    "names": [
+      "Kennesaw State Owls"
     ]
   },
   "339": {
@@ -1529,6 +1540,11 @@
       "Bethune-Cookman Wildcats"
     ]
   },
+  "2084": {
+    "names": [
+      "Buffalo Bulls"
+    ]
+  },
   "2096": {
     "names": [
       "Cameron Aggies"
@@ -1569,9 +1585,19 @@
       "Davidson Wildcats"
     ]
   },
+  "2169": {
+    "names": [
+      "Delaware State Hornets"
+    ]
+  },
   "2172": {
     "names": [
       "Denver Pioneers"
+    ]
+  },
+  "2182": {
+    "names": [
+      "Drexel Dragons"
     ]
   },
   "2222": {
@@ -1715,6 +1741,11 @@
       "Nicholls Colonels"
     ]
   },
+  "2450": {
+    "names": [
+      "Norfolk State Spartans"
+    ]
+  },
   "2458": {
     "names": [
       "Northern Colorado Bears"
@@ -1768,6 +1799,11 @@
   "2514": {
     "names": [
       "Quinnipiac Bobcats"
+    ]
+  },
+  "2523": {
+    "names": [
+      "Robert Morris Colonials"
     ]
   },
   "2528": {
@@ -1965,6 +2001,11 @@
       "Independiente Medellín"
     ]
   },
+  "2692": {
+    "names": [
+      "Weber State Wildcats"
+    ]
+  },
   "2697": {
     "names": [
       "Le Mans"
@@ -2089,6 +2130,11 @@
   "2900": {
     "names": [
       "St. Thomas Tommies"
+    ]
+  },
+  "2916": {
+    "names": [
+      "Incarnate Word Cardinals"
     ]
   },
   "2919": {
@@ -2627,6 +2673,16 @@
       "Dynamo Dresden"
     ]
   },
+  "7079": {
+    "names": [
+      "AmaZulu"
+    ]
+  },
+  "7081": {
+    "names": [
+      "Kaizer Chiefs"
+    ]
+  },
   "7102": {
     "names": [
       "Gamba Osaka"
@@ -2972,6 +3028,11 @@
       "Red Star FC 93"
     ]
   },
+  "11913": {
+    "names": [
+      "Chippa United"
+    ]
+  },
   "12215": {
     "names": [
       "Santa Clara"
@@ -3005,6 +3066,11 @@
   "13294": {
     "names": [
       "Wolfsberger"
+    ]
+  },
+  "13317": {
+    "names": [
+      "Marumo Gallants"
     ]
   },
   "13450": {
@@ -3097,6 +3163,11 @@
       "Al Taawoun"
     ]
   },
+  "18615": {
+    "names": [
+      "Stellenbosch"
+    ]
+  },
   "18794": {
     "names": [
       "WSG Swarovski Tirol"
@@ -3125,6 +3196,11 @@
   "19267": {
     "names": [
       "Erzurum BB"
+    ]
+  },
+  "19298": {
+    "names": [
+      "TS Galaxy FC"
     ]
   },
   "19340": {
@@ -3327,6 +3403,11 @@
       "Kifisia"
     ]
   },
+  "21990": {
+    "names": [
+      "Milford FC"
+    ]
+  },
   "22022": {
     "names": [
       "Al Qadsiah"
@@ -3380,6 +3461,11 @@
   "22348": {
     "names": [
       "Durban City"
+    ]
+  },
+  "22350": {
+    "names": [
+      "Kruger United"
     ]
   },
   "22522": {
