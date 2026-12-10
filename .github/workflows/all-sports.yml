@@ -224,7 +224,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 1.5 — Preserve recently finished
+      # STEP 1.5 — Preserve recently finished (source-allowlisted)
       # ---------------------------------------------------------------------
       - name: Preserve Recently Finished Events (24h)
         run: |
@@ -242,10 +242,16 @@ jobs:
           const now = Date.now();
           const CUTOFF = 24 * 60 * 60 * 1000;
 
+          // Only sources that are still active in this workflow.
+          // 'monirul' is intentionally excluded so ghost events never come back.
+          const ACTIVE_SOURCES = new Set(['espn', 'sportlive18']);
+
           const currentIds = new Set((data.events || []).map(e => e.id));
           let preserved = 0;
+          let ghostsKilled = 0;
 
           for (const old of (prev.events || [])) {
+            if (!ACTIVE_SOURCES.has(old.source)) { ghostsKilled++; continue; }
             if (currentIds.has(old.id)) continue;
             const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
             if (now - endGuess > CUTOFF) continue;
@@ -261,11 +267,11 @@ jobs:
           data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
           data.total_upcoming = data.events.length;
           fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-          console.log(`♻️  Preserved ${preserved} events.`);
+          console.log(`♻️  Preserved ${preserved} events. Dropped ${ghostsKilled} ghosts from removed sources.`);
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — sportlive18 merge (Monirul removed)
+      # STEP 2 — sportlive18 merge
       # ---------------------------------------------------------------------
       - name: Merge sportlive18 schedule
         run: |
@@ -443,7 +449,7 @@ jobs:
               added++;
             }
 
-            // ---- Status refresh for ALL sportlive18 events (fixes stale LIVE/SCHEDULED) ----
+            // ---- Status refresh for ALL sportlive18 events ----
             const nowMs = Date.now();
             for (const e of data.events) {
               if (e.source !== 'sportlive18') continue;
@@ -651,7 +657,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: schedule + covers (ESPN + NNN, no Monirul)" &&
+            git commit -m "auto: schedule + covers (ESPN + NNN, no Monirul ghosts)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
