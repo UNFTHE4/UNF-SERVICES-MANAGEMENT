@@ -38,7 +38,8 @@
   "6": {
     "names": [
       "Edmonton Oilers",
-      "Dallas Mavericks"
+      "Dallas Mavericks",
+      "South Alabama Jaguars"
     ]
   },
   "7": {
@@ -623,7 +624,8 @@
   },
   "156": {
     "names": [
-      "Willem II"
+      "Willem II",
+      "Creighton Bluejays"
     ]
   },
   "158": {
@@ -721,6 +723,11 @@
       "New England Revolution"
     ]
   },
+  "193": {
+    "names": [
+      "Miami (OH) RedHawks"
+    ]
+  },
   "194": {
     "names": [
       "Ohio State Buckeyes"
@@ -780,6 +787,11 @@
   "232": {
     "names": [
       "Charleston Cougars"
+    ]
+  },
+  "235": {
+    "names": [
+      "Memphis Tigers"
     ]
   },
   "238": {
@@ -929,6 +941,11 @@
   "277": {
     "names": [
       "West Virginia Mountaineers"
+    ]
+  },
+  "278": {
+    "names": [
+      "Fresno State Bulldogs"
     ]
   },
   "279": {
@@ -1244,6 +1261,11 @@
       "Sheffield United"
     ]
   },
+  "399": {
+    "names": [
+      "UAlbany Great Danes"
+    ]
+  },
   "432": {
     "names": [
       "Galatasaray"
@@ -1509,9 +1531,19 @@
       "Alabama State Lady Hornets"
     ]
   },
+  "2016": {
+    "names": [
+      "Alcorn State Braves"
+    ]
+  },
   "2026": {
     "names": [
       "App State Mountaineers"
+    ]
+  },
+  "2031": {
+    "names": [
+      "Little Rock Trojans"
     ]
   },
   "2032": {
@@ -1709,6 +1741,11 @@
     "names": [
       "Mississippi Valley State Delta Devils",
       "Mississippi Valley State Devilettes"
+    ]
+  },
+  "2413": {
+    "names": [
+      "Morehead State Eagles"
     ]
   },
   "2426": {
@@ -2673,6 +2710,11 @@
       "Dynamo Dresden"
     ]
   },
+  "7077": {
+    "names": [
+      "Golden Arrows"
+    ]
+  },
   "7079": {
     "names": [
       "AmaZulu"
@@ -2681,6 +2723,16 @@
   "7081": {
     "names": [
       "Kaizer Chiefs"
+    ]
+  },
+  "7085": {
+    "names": [
+      "Orlando Pirates"
+    ]
+  },
+  "7099": {
+    "names": [
+      "Polokwane City FC"
     ]
   },
   "7102": {
@@ -3173,6 +3225,11 @@
       "WSG Swarovski Tirol"
     ]
   },
+  "18825": {
+    "names": [
+      "Richards Bay FC"
+    ]
+  },
   "18851": {
     "names": [
       "Bengaluru FC"
@@ -3491,6 +3548,11 @@
   "111943": {
     "names": [
       "Mount Aloysius Mounties"
+    ]
+  },
+  "112358": {
+    "names": [
+      "Long Island University Sharks"
     ]
   },
   "123546": {
