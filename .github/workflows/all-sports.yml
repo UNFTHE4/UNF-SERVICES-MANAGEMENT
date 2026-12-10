@@ -22,7 +22,7 @@ jobs:
         with: { node-version: '20' }
 
       # ---------------------------------------------------------------------
-      # STEP 1 — ESPN fetch (now with IDs, status, broadcasts, age/tier)
+      # STEP 1 — ESPN fetch
       # ---------------------------------------------------------------------
       - name: Fetch Upcoming Games (ESPN)
         run: |
@@ -77,7 +77,6 @@ jobs:
             ['soccer', 'afc.champions'], ['soccer', 'caf.champions']
           ];
 
-          // === SHARED: stable ID hashing, age/tier parsing, status map ===
           function stableId(parts) {
             return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
           }
@@ -156,7 +155,6 @@ jobs:
                   const homeId = home?.team?.id || null;
                   const awayId = away?.team?.id || null;
 
-                  // Solo detection (racing, golf, tennis tournaments, etc.)
                   const isSolo = !homeName || !awayName || homeName === awayName;
                   const idKey = isSolo
                     ? ['espn-solo', ev.id || ev.uid || ev.name, when]
@@ -226,7 +224,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 1.5 — Restore recently-ended events from previous run (24h)
+      # STEP 1.5 — Preserve recently finished
       # ---------------------------------------------------------------------
       - name: Preserve Recently Finished Events (24h)
         run: |
@@ -236,7 +234,7 @@ jobs:
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
 
           if (!fs.existsSync('api/_prev_schedule.json')) {
-            console.log('No previous snapshot — first run, nothing to preserve.');
+            console.log('No previous snapshot — first run.');
             process.exit(0);
           }
 
@@ -263,187 +261,11 @@ jobs:
           data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
           data.total_upcoming = data.events.length;
           fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-          console.log(`♻️  Preserved ${preserved} recently-finished/live events from previous run.`);
+          console.log(`♻️  Preserved ${preserved} events.`);
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — Monirul merge
-      # ---------------------------------------------------------------------
-      - name: Merge Monirul schedule
-        run: |
-          node --input-type=commonjs - <<'JS'
-          const fs = require('fs');
-          const crypto = require('crypto');
-          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
-          const SOURCE_TZ = 'Asia/Dhaka';
-
-          function stableId(parts) {
-            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
-          }
-          function parseAgeCategory(name) {
-            const s = String(name || '');
-            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
-            if (u) return 'U' + u[1];
-            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
-            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
-            return 'senior';
-          }
-          function parseLeagueTier(leagueName) {
-            const s = String(leagueName || '');
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
-            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
-            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
-            return 'senior';
-          }
-
-          function zonedToUtc(y, mo, d, h, mi, s, tz) {
-            const guess = Date.UTC(y, mo, d, h, mi, s);
-            const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
-              timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit',
-              hour: '2-digit', minute: '2-digit', second: '2-digit'
-            }).formatToParts(new Date(guess)).map(x => [x.type, +x.value]));
-            const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
-            return guess - (asUtc - guess);
-          }
-          function parseTime(s) {
-            if (!s) return null;
-            const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
-            const m = clean.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)$/i);
-            if (m) {
-              let [,dd,mm,yyyy,hh,min,ss,ap] = m;
-              hh = parseInt(hh,10); ap = ap.toUpperCase();
-              if (ap==='PM' && hh!==12) hh+=12;
-              if (ap==='AM' && hh===12) hh=0;
-              return zonedToUtc(+yyyy,+mm-1,+dd,hh,+min,+(ss||0),SOURCE_TZ);
-            }
-            const t = Date.parse(clean);
-            return isNaN(t) ? null : t;
-          }
-
-          (async () => {
-            let r;
-            try { r = await fetch(MONIRUL_URL); } catch { return; }
-            if (!r.ok) return;
-            const md = await r.json();
-
-            const espnEvents = (data.events || []).slice();
-            const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
-            let added = 0;
-
-            for (const m of (md.matches || [])) {
-              const info = m.eventInfo || {};
-              if (String(m.status||'').toUpperCase() === 'ENDED') continue;
-              const start = parseTime(info.startTime);
-              if (!start) continue;
-              if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
-
-              const title = m.event_name || ((info.teamA||'')+' vs '+(info.teamB||''));
-              const startIso = new Date(start).toISOString();
-              const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-              const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-              const isSoloM = !tA || !tB || tA === tB;
-
-              if (!isSoloM) {
-                const pair = [tA, tB].sort().join('|');
-                const dupe = data.events.find(e => {
-                  if (!e.home_team || !e.away_team) return false;
-                  const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                  const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                  if (eA === eB) return false;
-                  return [eA, eB].sort().join('|') === pair &&
-                    Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
-                });
-                if (dupe) continue;
-              }
-
-              const cat = String(m.Category||'').toLowerCase();
-              const sport = cat.includes('basket') ? 'basketball'
-                : cat.includes('cricket') ? 'cricket'
-                : cat.includes('hockey') ? 'hockey'
-                : cat.includes('tennis') ? 'tennis'
-                : cat.includes('motor') || cat.includes('racing') ? 'motorsport'
-                : cat.includes('mma') || cat.includes('box') ? 'mma'
-                : 'football';
-
-              const REAL_SOLO = new Set(['motorsport', 'mma', 'boxing', 'golf', 'tennis', 'darts', 'fight', 'sailing', 'snooker']);
-              const isRealSolo = isSoloM && REAL_SOLO.has(sport);
-              if (isRealSolo) {
-                const espnCovers = espnEvents.some(e =>
-                  sportKey(e.sport) === sport &&
-                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
-                );
-                if (espnCovers) continue;
-              }
-
-              const leagueName = info.eventName || m.Category || 'Other';
-              const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
-
-              data.events.push({
-                id: stableId(isSoloM
-                  ? ['monirul-solo', title.replace(/\s+/g,' ').trim(), startIso]
-                  : ['monirul-dual', tA, tB, startIso]),
-                sport,
-                league: leagueName,
-                league_tier: parseLeagueTier(leagueName),
-                league_logo: info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null,
-                start_time_utc: startIso,
-                name: title,
-                short_name: '',
-                venue: '',
-                status,
-                age_category: parseAgeCategory(info.teamA) !== 'senior'
-                  ? parseAgeCategory(info.teamA)
-                  : parseAgeCategory(info.teamB) !== 'senior'
-                    ? parseAgeCategory(info.teamB)
-                    : parseAgeCategory(title),
-                has_video: false,
-                broadcasts: [],
-                home_team: isSoloM ? null : (info.teamA || null),
-                home_team_id: null,
-                home_logo: info.teamAFlag || null,
-                away_team: isSoloM ? null : (info.teamB || null),
-                away_team_id: null,
-                away_logo: info.teamBFlag || null,
-                source: 'monirul',
-                first_seen_utc: new Date().toISOString(),
-              });
-              added++;
-            }
-
-            // ---- Status sync: if Monirul says LIVE, flip the merged event to LIVE ----
-            for (const m of (md.matches || [])) {
-              if (String(m.status||'').toUpperCase() !== 'LIVE') continue;
-              const info = m.eventInfo || {};
-              const start = parseTime(info.startTime);
-              if (!start) continue;
-              const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-              const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-              if (!tA || !tB || tA === tB) continue;
-              const pair = [tA, tB].sort().join('|');
-              const hit = data.events.find(e => {
-                if (!e.home_team || !e.away_team) return false;
-                const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                if (eA === eB) return false;
-                return [eA, eB].sort().join('|') === pair &&
-                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
-              });
-              if (hit && hit.status !== 'LIVE') {
-                hit.status = 'LIVE';
-                console.log(`🔴 Status upgraded to LIVE (Monirul): ${hit.name}`);
-              }
-            }
-
-            data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
-            data.total_upcoming = data.events.length;
-            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} Monirul events.`);
-          })();
-          JS
-
-      # ---------------------------------------------------------------------
-      # STEP 3 — sportlive18 merge
+      # STEP 2 — sportlive18 merge (Monirul removed)
       # ---------------------------------------------------------------------
       - name: Merge sportlive18 schedule
         run: |
@@ -500,7 +322,8 @@ jobs:
             }).formatToParts(new Date(guess)).map(x => [x.type, +x.value]));
             const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
             return guess - (asUtc - guess);
-          // Get today's date in Asia/Dhaka (YYYY-MM-DD numbers)
+          }
+
           function dhakaToday() {
             const parts = Object.fromEntries(
               new Intl.DateTimeFormat('en-CA', {
@@ -519,7 +342,7 @@ jobs:
             if (dateM) {
               [,d,mo,y,hh,mi,ap] = dateM;
             } else if (todayM) {
-              const t = dhakaToday();   // ← today in Dhaka, not server time
+              const t = dhakaToday();
               y = t.y; mo = t.mo; d = t.d;
               [,hh,mi,ap] = todayM;
             } else return null;
@@ -620,29 +443,18 @@ jobs:
               added++;
             }
 
-            // ---- Status sync: if sportlive18 says started, flip to LIVE ----
-            for (const m of (sl.matches || [])) {
-              const title = String(m.title || '').trim();
-              if (!title) continue;
-              const start = parseSportliveTime(m.time);
-              if (!start) continue;
-              if (start > Date.now()) continue;
-              const vsParts = title.split(/\s+vs\.?\s+/i);
-              const tA = vsParts[0] ? vsParts[0].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
-              const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
-              if (!tA || !tB || tA === tB) continue;
-              const pair = [tA, tB].sort().join('|');
-              const hit = data.events.find(e => {
-                if (!e.home_team || !e.away_team) return false;
-                const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
-                if (eA === eB) return false;
-                return [eA, eB].sort().join('|') === pair &&
-                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
-              });
-              if (hit && hit.status !== 'LIVE') {
-                hit.status = 'LIVE';
-                console.log(`🔴 Status upgraded to LIVE (sportlive18): ${hit.name}`);
+            // ---- Status refresh for ALL sportlive18 events (fixes stale LIVE/SCHEDULED) ----
+            const nowMs = Date.now();
+            for (const e of data.events) {
+              if (e.source !== 'sportlive18') continue;
+              const t = new Date(e.start_time_utc).getTime();
+              const dur = (e.duration_min || 180) * 60000;
+              if (nowMs < t) {
+                if (e.status !== 'SCHEDULED') { e.status = 'SCHEDULED'; console.log(`⏳ ${e.name} → SCHEDULED`); }
+              } else if (nowMs < t + dur) {
+                if (e.status !== 'LIVE') { e.status = 'LIVE'; console.log(`🔴 ${e.name} → LIVE`); }
+              } else {
+                if (e.status !== 'FINISHED') { e.status = 'FINISHED'; console.log(`✅ ${e.name} → FINISHED`); }
               }
             }
 
@@ -654,7 +466,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 4 — Team alias accumulator (for future #7)
+      # STEP 3 — Team alias accumulator
       # ---------------------------------------------------------------------
       - name: Accumulate Team Aliases
         run: |
@@ -691,7 +503,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 5 — XML logos
+      # STEP 4 — XML logos
       # ---------------------------------------------------------------------
       - name: Connect Official Logos from all-sports.xml
         run: |
@@ -749,7 +561,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 6 — Cover images
+      # STEP 5 — Cover images
       # ---------------------------------------------------------------------
       - name: Generate league cover images
         run: |
@@ -758,7 +570,6 @@ jobs:
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const SOLO_SPORTS = new Set(['racing','mma','boxing','golf','tennis','cricket','rugby','lacrosse','sailing','snooker','fight']);
           const REPO = 'https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main';
-          const MONIRUL_URL = 'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json';
           const DEFAULT_LOGO = 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png';
 
           const randColor = () => {
@@ -831,7 +642,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 7 — Save snapshot + Commit
+      # STEP 6 — Save snapshot + Commit
       # ---------------------------------------------------------------------
       - name: Save snapshot + Commit
         run: |
@@ -840,7 +651,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: schedule + covers + aliases (stable IDs, status, age/tier)" &&
+            git commit -m "auto: schedule + covers (ESPN + NNN, no Monirul)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
