@@ -227,7 +227,6 @@ jobs:
 
       # ---------------------------------------------------------------------
       # STEP 1.5 — Restore recently-ended events from previous run (24h)
-      # This is #5. Reads old file BEFORE Monirul/SPL add more.
       # ---------------------------------------------------------------------
       - name: Preserve Recently Finished Events (24h)
         run: |
@@ -236,7 +235,6 @@ jobs:
           if (!fs.existsSync('api/schedule.json')) process.exit(0);
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
 
-          // Look for a previous snapshot committed to the repo (we save it during Commit step)
           if (!fs.existsSync('api/_prev_schedule.json')) {
             console.log('No previous snapshot — first run, nothing to preserve.');
             process.exit(0);
@@ -252,13 +250,11 @@ jobs:
           for (const old of (prev.events || [])) {
             if (currentIds.has(old.id)) continue;
             const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
-            if (now - endGuess > CUTOFF) continue;        // older than 24h — drop
+            if (now - endGuess > CUTOFF) continue;
             if (endGuess < now - 10 * 60 * 1000) {
-              // It should be finished — keep with FINISHED status
               data.events.push({ ...old, status: 'FINISHED' });
               preserved++;
             } else {
-              // Might still be live — keep as LIVE
               data.events.push({ ...old, status: old.status === 'SCHEDULED' ? 'LIVE' : old.status });
               preserved++;
             }
@@ -271,7 +267,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — Monirul merge (now with stable IDs, age/tier, status)
+      # STEP 2 — Monirul merge
       # ---------------------------------------------------------------------
       - name: Merge Monirul schedule
         run: |
@@ -349,7 +345,6 @@ jobs:
               const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const isSoloM = !tA || !tB || tA === tB;
 
-              // Dedupe by team pair within ±3h
               if (!isSoloM) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -372,9 +367,6 @@ jobs:
                 : cat.includes('mma') || cat.includes('box') ? 'mma'
                 : 'football';
 
-              // Skip ESPN-coverage only for REAL solo sports (racing, MMA, golf, etc.).
-              // Placeholder-solo events (ILT20 Vs ILT20, WWE RAW vs WWE RAW, etc.)
-              // are treated as dual — they appear even if ESPN has same sport today.
               const REAL_SOLO = new Set(['motorsport', 'mma', 'boxing', 'golf', 'tennis', 'darts', 'fight', 'sailing', 'snooker']);
               const isRealSolo = isSoloM && REAL_SOLO.has(sport);
               if (isRealSolo) {
@@ -420,6 +412,30 @@ jobs:
               added++;
             }
 
+            // ---- Status sync: if Monirul says LIVE, flip the merged event to LIVE ----
+            for (const m of (md.matches || [])) {
+              if (String(m.status||'').toUpperCase() !== 'LIVE') continue;
+              const info = m.eventInfo || {};
+              const start = parseTime(info.startTime);
+              if (!start) continue;
+              const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              if (!tA || !tB || tA === tB) continue;
+              const pair = [tA, tB].sort().join('|');
+              const hit = data.events.find(e => {
+                if (!e.home_team || !e.away_team) return false;
+                const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+                const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+                if (eA === eB) return false;
+                return [eA, eB].sort().join('|') === pair &&
+                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
+              });
+              if (hit && hit.status !== 'LIVE') {
+                hit.status = 'LIVE';
+                console.log(`🔴 Status upgraded to LIVE (Monirul): ${hit.name}`);
+              }
+            }
+
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
@@ -428,7 +444,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 3 — sportlive18 merge (same fields + category poster)
+      # STEP 3 — sportlive18 merge
       # ---------------------------------------------------------------------
       - name: Merge sportlive18 schedule
         run: |
@@ -596,6 +612,32 @@ jobs:
               added++;
             }
 
+            // ---- Status sync: if sportlive18 says started, flip to LIVE ----
+            for (const m of (sl.matches || [])) {
+              const title = String(m.title || '').trim();
+              if (!title) continue;
+              const start = parseSportliveTime(m.time);
+              if (!start) continue;
+              if (start > Date.now()) continue;
+              const vsParts = title.split(/\s+vs\.?\s+/i);
+              const tA = vsParts[0] ? vsParts[0].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
+              const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
+              if (!tA || !tB || tA === tB) continue;
+              const pair = [tA, tB].sort().join('|');
+              const hit = data.events.find(e => {
+                if (!e.home_team || !e.away_team) return false;
+                const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+                const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+                if (eA === eB) return false;
+                return [eA, eB].sort().join('|') === pair &&
+                  Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
+              });
+              if (hit && hit.status !== 'LIVE') {
+                hit.status = 'LIVE';
+                console.log(`🔴 Status upgraded to LIVE (sportlive18): ${hit.name}`);
+              }
+            }
+
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
@@ -641,7 +683,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 5 — XML logos (unchanged logic, now honours new fields)
+      # STEP 5 — XML logos
       # ---------------------------------------------------------------------
       - name: Connect Official Logos from all-sports.xml
         run: |
@@ -699,7 +741,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 6 — Cover images (unchanged)
+      # STEP 6 — Cover images
       # ---------------------------------------------------------------------
       - name: Generate league cover images
         run: |
@@ -796,7 +838,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 7 — Save snapshot for next run's "preserve" step, then commit
+      # STEP 7 — Save snapshot + Commit
       # ---------------------------------------------------------------------
       - name: Save snapshot + Commit
         run: |
