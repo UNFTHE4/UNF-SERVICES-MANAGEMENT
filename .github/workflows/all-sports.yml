@@ -3,7 +3,7 @@ name: All Sports Upcoming Schedule
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '*/30 * * * *'
 
 permissions:
   contents: write
