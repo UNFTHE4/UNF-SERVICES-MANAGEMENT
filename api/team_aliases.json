@@ -317,7 +317,8 @@
   },
   "88": {
     "names": [
-      "Espanyol"
+      "Espanyol",
+      "Southern Indiana Screaming Eagles"
     ]
   },
   "89": {
@@ -1638,6 +1639,11 @@
       "Ferris State Bulldogs"
     ]
   },
+  "2226": {
+    "names": [
+      "Florida Atlantic Owls"
+    ]
+  },
   "2230": {
     "names": [
       "Fordham Rams"
@@ -1648,14 +1654,29 @@
       "Cal State Fullerton Titans"
     ]
   },
+  "2247": {
+    "names": [
+      "Georgia State Panthers"
+    ]
+  },
   "2250": {
     "names": [
       "Sporting CP"
     ]
   },
+  "2253": {
+    "names": [
+      "Grand Canyon Lopes"
+    ]
+  },
   "2261": {
     "names": [
       "Hampton Lady Pirates"
+    ]
+  },
+  "2272": {
+    "names": [
+      "High Point Panthers"
     ]
   },
   "2276": {
@@ -1716,6 +1737,11 @@
   "2377": {
     "names": [
       "McNeese Cowboys"
+    ]
+  },
+  "2378": {
+    "names": [
+      "UMBC Retrievers"
     ]
   },
   "2379": {
@@ -2052,6 +2078,11 @@
   "2698": {
     "names": [
       "West Georgia Wolves"
+    ]
+  },
+  "2710": {
+    "names": [
+      "Western Illinois Leathernecks"
     ]
   },
   "2711": {
@@ -2952,6 +2983,11 @@
       "Al Ettifaq"
     ]
   },
+  "8377": {
+    "names": [
+      "Esperance Sportive de Tunis"
+    ]
+  },
   "8447": {
     "names": [
       "Córdoba"
@@ -3232,6 +3268,11 @@
       "Richards Bay FC"
     ]
   },
+  "18832": {
+    "names": [
+      "Al Hilal Omdurman"
+    ]
+  },
   "18851": {
     "names": [
       "Bengaluru FC"
@@ -3272,6 +3313,11 @@
       "Always Ready"
     ]
   },
+  "19436": {
+    "names": [
+      "Petro de Luanda"
+    ]
+  },
   "20024": {
     "names": [
       "Ararat-Armenia"
@@ -3305,6 +3351,11 @@
   "20179": {
     "names": [
       "FC Andorra"
+    ]
+  },
+  "20220": {
+    "names": [
+      "Pyramids FC"
     ]
   },
   "20301": {
@@ -3600,6 +3651,16 @@
   "131361": {
     "names": [
       "Siwelele"
+    ]
+  },
+  "131554": {
+    "names": [
+      "TBD Away"
+    ]
+  },
+  "131556": {
+    "names": [
+      "TBD Home"
     ]
   },
   "131646": {
