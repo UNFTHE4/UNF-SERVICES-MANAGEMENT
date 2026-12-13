@@ -11,7 +11,8 @@
     "names": [
       "Boston Celtics",
       "Buffalo Sabres",
-      "Buffalo Bills"
+      "Buffalo Bills",
+      "Auburn Tigers"
     ]
   },
   "3": {
@@ -254,6 +255,11 @@
       "Florida A&M Rattlers"
     ]
   },
+  "55": {
+    "names": [
+      "Jacksonville State Gamecocks"
+    ]
+  },
   "56": {
     "names": [
       "Stetson Hatters"
@@ -288,6 +294,11 @@
   "68": {
     "names": [
       "Boise State Broncos"
+    ]
+  },
+  "77": {
+    "names": [
+      "Northwestern Wildcats"
     ]
   },
   "79": {
@@ -603,7 +614,8 @@
   },
   "147": {
     "names": [
-      "NEC Nijmegen"
+      "NEC Nijmegen",
+      "Montana State Bobcats"
     ]
   },
   "148": {
@@ -618,7 +630,8 @@
   },
   "151": {
     "names": [
-      "Sparta Rotterdam"
+      "Sparta Rotterdam",
+      "East Carolina Pirates"
     ]
   },
   "152": {
@@ -629,7 +642,8 @@
   },
   "153": {
     "names": [
-      "FC Utrecht"
+      "FC Utrecht",
+      "North Carolina Tar Heels"
     ]
   },
   "154": {
@@ -677,7 +691,8 @@
   },
   "167": {
     "names": [
-      "Lyon"
+      "Lyon",
+      "New Mexico Lobos"
     ]
   },
   "169": {
@@ -760,7 +775,8 @@
   },
   "197": {
     "names": [
-      "Oklahoma State Cowgirls"
+      "Oklahoma State Cowgirls",
+      "Oklahoma State Cowboys"
     ]
   },
   "201": {
@@ -804,9 +820,19 @@
       "Villanova Wildcats"
     ]
   },
+  "228": {
+    "names": [
+      "Clemson Tigers"
+    ]
+  },
   "232": {
     "names": [
       "Charleston Cougars"
+    ]
+  },
+  "233": {
+    "names": [
+      "South Dakota Coyotes"
     ]
   },
   "235": {
@@ -873,12 +899,14 @@
   },
   "254": {
     "names": [
-      "Falkirk"
+      "Falkirk",
+      "Utah Utes"
     ]
   },
   "256": {
     "names": [
-      "Celtic"
+      "Celtic",
+      "James Madison Dukes"
     ]
   },
   "258": {
@@ -964,6 +992,11 @@
       "Wisconsin Badgers"
     ]
   },
+  "276": {
+    "names": [
+      "Marshall Thundering Herd"
+    ]
+  },
   "277": {
     "names": [
       "West Virginia Mountaineers"
@@ -993,6 +1026,11 @@
   "288": {
     "names": [
       "Lipscomb Bisons"
+    ]
+  },
+  "290": {
+    "names": [
+      "Georgia Southern Eagles"
     ]
   },
   "292": {
@@ -1045,6 +1083,11 @@
       "Hull City"
     ]
   },
+  "309": {
+    "names": [
+      "Louisiana Ragin' Cajuns"
+    ]
+  },
   "311": {
     "names": [
       "Maine Black Bears"
@@ -1068,6 +1111,11 @@
   "325": {
     "names": [
       "Cleveland State Vikings"
+    ]
+  },
+  "326": {
+    "names": [
+      "Texas State Bobcats"
     ]
   },
   "328": {
@@ -1633,6 +1681,11 @@
       "UCF Knights"
     ]
   },
+  "2117": {
+    "names": [
+      "Central Michigan Chippewas"
+    ]
+  },
   "2132": {
     "names": [
       "Cincinnati Bearcats"
@@ -1759,6 +1812,16 @@
       "Le Moyne Dolphins"
     ]
   },
+  "2335": {
+    "names": [
+      "Liberty Flames"
+    ]
+  },
+  "2348": {
+    "names": [
+      "Louisiana Tech Bulldogs"
+    ]
+  },
   "2349": {
     "names": [
       "UMass Lowell  River Hawks"
@@ -1804,6 +1867,11 @@
       "Michigan Tech Huskies"
     ]
   },
+  "2393": {
+    "names": [
+      "Middle Tennessee Blue Raiders"
+    ]
+  },
   "2400": {
     "names": [
       "Mississippi Valley State Delta Devils",
@@ -1840,9 +1908,19 @@
       "Omaha Mavericks"
     ]
   },
+  "2439": {
+    "names": [
+      "UNLV Rebels"
+    ]
+  },
   "2447": {
     "names": [
       "Nicholls Colonels"
+    ]
+  },
+  "2449": {
+    "names": [
+      "North Dakota State Bison"
     ]
   },
   "2450": {
@@ -1868,6 +1946,11 @@
   "2466": {
     "names": [
       "Northwestern State Demons"
+    ]
+  },
+  "2483": {
+    "names": [
+      "Oregon Ducks"
     ]
   },
   "2501": {
@@ -1947,6 +2030,11 @@
       "Excelsior"
     ]
   },
+  "2567": {
+    "names": [
+      "SMU Mustangs"
+    ]
+  },
   "2569": {
     "names": [
       "South Carolina State Lady Bulldogs"
@@ -2008,6 +2096,11 @@
       "St. John's Red Storm"
     ]
   },
+  "2617": {
+    "names": [
+      "Stephen F. Austin Lumberjacks"
+    ]
+  },
   "2619": {
     "names": [
       "Stony Brook Seawolves"
@@ -2052,6 +2145,16 @@
   "2641": {
     "names": [
       "Texas Tech Red Raiders"
+    ]
+  },
+  "2649": {
+    "names": [
+      "Toledo Rockets"
+    ]
+  },
+  "2655": {
+    "names": [
+      "Tulane Green Wave"
     ]
   },
   "2657": {
@@ -3826,6 +3929,11 @@
   "135094": {
     "names": [
       "HAU Haudenosaunee (W)"
+    ]
+  },
+  "-2": {
+    "names": [
+      "TBD"
     ]
   }
 }
