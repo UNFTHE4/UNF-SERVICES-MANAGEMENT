@@ -242,8 +242,6 @@ jobs:
           const now = Date.now();
           const CUTOFF = 24 * 60 * 60 * 1000;
 
-          // Only sources that are still active in this workflow.
-          // 'monirul' is intentionally excluded so ghost events never come back.
           const ACTIVE_SOURCES = new Set(['espn', 'sportlive18']);
 
           const currentIds = new Set((data.events || []).map(e => e.id));
@@ -449,7 +447,6 @@ jobs:
               added++;
             }
 
-            // ---- Status refresh for ALL sportlive18 events ----
             const nowMs = Date.now();
             for (const e of data.events) {
               if (e.source !== 'sportlive18') continue;
@@ -468,6 +465,109 @@ jobs:
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
             console.log(`Added ${added} sportlive18 events.`);
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 2.5 — Enrich ESPN + NNN events with Monirul's eventName (lookup only)
+      # Monirul NEVER adds events. It only fills in the league/tournament name
+      # (e.g. "T20 International", "Premier League") on events that already exist.
+      # ---------------------------------------------------------------------
+      - name: Enrich events with Monirul eventName
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const MONIRUL_URL = 'https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json';
+          const SOURCE_TZ = 'Asia/Dhaka';
+
+          function zonedToUtc(y, mo, d, h, mi, s, tz) {
+            const guess = Date.UTC(y, mo, d, h, mi, s);
+            const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {
+              timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit',
+              hour: '2-digit', minute: '2-digit', second: '2-digit'
+            }).formatToParts(new Date(guess)).map(x => [x.type, +x.value]));
+            const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
+            return guess - (asUtc - guess);
+          }
+          function parseTime(s) {
+            if (!s) return null;
+            const clean = String(s).replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
+            const iso = clean.match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?$/i);
+            if (iso) {
+              let [,yyyy,mm,dd,hh,min,ss,ap] = iso;
+              hh = parseInt(hh, 10);
+              if (ap) {
+                ap = ap.toUpperCase();
+                if (ap === 'PM' && hh !== 12) hh += 12;
+                if (ap === 'AM' && hh === 12) hh = 0;
+              }
+              return zonedToUtc(+yyyy, +mm - 1, +dd, hh, +min, +(ss || 0), SOURCE_TZ);
+            }
+            const m = clean.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)$/i);
+            if (m) {
+              let [,dd,mm,yyyy,hh,min,ss,ap] = m;
+              hh = parseInt(hh,10); ap = ap.toUpperCase();
+              if (ap==='PM' && hh!==12) hh+=12;
+              if (ap==='AM' && hh===12) hh=0;
+              return zonedToUtc(+yyyy,+mm-1,+dd,hh,+min,+(ss||0),SOURCE_TZ);
+            }
+            const t = Date.parse(clean);
+            return isNaN(t) ? null : t;
+          }
+
+          (async () => {
+            let r;
+            try { r = await fetch(MONIRUL_URL); } catch (e) { console.warn('Monirul fetch failed: ' + e.message); return; }
+            if (!r.ok) { console.warn('Monirul HTTP ' + r.status); return; }
+            const md = await r.json();
+
+            const mLookup = [];
+            for (const m of (md.matches || [])) {
+              const info = m.eventInfo || {};
+              const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+              if (!tA || !tB || tA === tB) continue;
+              const start = parseTime(info.startTime);
+              if (!start) continue;
+              mLookup.push({
+                pair: [tA, tB].sort().join('|'),
+                eventName: info.eventName || null,
+                logo: info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null,
+                start,
+              });
+            }
+            console.log(`Monirul lookup built: ${mLookup.length} matches`);
+
+            let enriched = 0, skipped = 0;
+
+            for (const e of (data.events || [])) {
+              if (e.source !== 'espn' && e.source !== 'sportlive18') continue;
+              if (!e.home_team || !e.away_team) continue;
+
+              const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+              const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
+              if (!eA || !eB || eA === eB) continue;
+
+              const pair = [eA, eB].sort().join('|');
+              const startMs = new Date(e.start_time_utc).getTime();
+
+              const hit = mLookup.find(m => m.pair === pair && Math.abs(m.start - startMs) < 3 * 60 * 60 * 1000);
+              if (!hit || !hit.eventName) { skipped++; continue; }
+
+              const GENERIC = new Set(['Cricket', 'Football', 'Basketball', 'Hockey', 'Tennis', 'MMA', 'Boxing', 'Other']);
+              if (e.source === 'espn' && !GENERIC.has(e.league)) { skipped++; continue; }
+
+              e.league = hit.eventName;
+              if (hit.logo && !e.league_logo) e.league_logo = hit.logo;
+              enriched++;
+              console.log(`🏷  ${e.name} → "${hit.eventName}" (${e.source})`);
+            }
+
+            data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+            data.total_upcoming = data.events.length;
+            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+            console.log(`✅ Enriched ${enriched} events with Monirul eventName. Skipped ${skipped}.`);
           })();
           JS
 
@@ -657,7 +757,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: schedule + covers (ESPN + NNN, no Monirul ghosts)" &&
+            git commit -m "auto: schedule + covers (ESPN + NNN + Monirul enrichment)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
