@@ -53,7 +53,8 @@
     "names": [
       "Los Angeles Kings",
       "Detroit Pistons",
-      "Detroit Lions"
+      "Detroit Lions",
+      "Arkansas Razorbacks"
     ]
   },
   "9": {
@@ -148,7 +149,8 @@
     "names": [
       "Toronto Maple Leafs",
       "Phoenix Suns",
-      "Philadelphia Eagles"
+      "Philadelphia Eagles",
+      "San Diego State Aztecs"
     ]
   },
   "22": {
@@ -281,6 +283,11 @@
   "66": {
     "names": [
       "Iowa State Cyclones"
+    ]
+  },
+  "68": {
+    "names": [
+      "Boise State Broncos"
     ]
   },
   "79": {
@@ -609,14 +616,25 @@
       "Duke Blue Devils"
     ]
   },
+  "151": {
+    "names": [
+      "Sparta Rotterdam"
+    ]
+  },
   "152": {
     "names": [
-      "FC Twente"
+      "FC Twente",
+      "NC State Wolfpack"
     ]
   },
   "153": {
     "names": [
       "FC Utrecht"
+    ]
+  },
+  "154": {
+    "names": [
+      "Wake Forest Demon Deacons"
     ]
   },
   "155": {
@@ -865,7 +883,8 @@
   },
   "258": {
     "names": [
-      "Virginia Cavaliers"
+      "Virginia Cavaliers",
+      "Hibernian"
     ]
   },
   "259": {
@@ -903,6 +922,11 @@
   "266": {
     "names": [
       "Motherwell"
+    ]
+  },
+  "267": {
+    "names": [
+      "St Johnstone"
     ]
   },
   "268": {
@@ -976,6 +1000,11 @@
       "UT Rio Grande Valley Vaqueros"
     ]
   },
+  "294": {
+    "names": [
+      "Jacksonville Dolphins"
+    ]
+  },
   "298": {
     "names": [
       "Alaska Bulldogs"
@@ -1004,6 +1033,11 @@
   "304": {
     "names": [
       "Idaho State Bengals"
+    ]
+  },
+  "305": {
+    "names": [
+      "DePaul Blue Demons"
     ]
   },
   "306": {
@@ -1634,6 +1668,11 @@
       "Drexel Dragons"
     ]
   },
+  "2199": {
+    "names": [
+      "Eastern Michigan Eagles"
+    ]
+  },
   "2222": {
     "names": [
       "Ferris State Bulldogs"
@@ -1661,7 +1700,8 @@
   },
   "2250": {
     "names": [
-      "Sporting CP"
+      "Sporting CP",
+      "Gonzaga Bulldogs"
     ]
   },
   "2253": {
@@ -2883,6 +2923,11 @@
       "Vissel Kobe"
     ]
   },
+  "7501": {
+    "names": [
+      "MC Alger"
+    ]
+  },
   "7648": {
     "names": [
       "Konyaspor"
@@ -2986,6 +3031,11 @@
   "8377": {
     "names": [
       "Esperance Sportive de Tunis"
+    ]
+  },
+  "8392": {
+    "names": [
+      "Zamalek"
     ]
   },
   "8447": {
@@ -3263,6 +3313,16 @@
       "WSG Swarovski Tirol"
     ]
   },
+  "18816": {
+    "names": [
+      "Club Africain"
+    ]
+  },
+  "18822": {
+    "names": [
+      "Horoya"
+    ]
+  },
   "18825": {
     "names": [
       "Richards Bay FC"
@@ -3288,6 +3348,16 @@
       "V-Varen Nagasaki"
     ]
   },
+  "19221": {
+    "names": [
+      "RSB Berkane"
+    ]
+  },
+  "19223": {
+    "names": [
+      "Young Africans"
+    ]
+  },
   "19246": {
     "names": [
       "Riga FC"
@@ -3306,6 +3376,11 @@
   "19340": {
     "names": [
       "Macarthur FC"
+    ]
+  },
+  "19414": {
+    "names": [
+      "Simba SC"
     ]
   },
   "19425": {
@@ -3391,6 +3466,11 @@
   "20774": {
     "names": [
       "Mohun Bagan Super Giant"
+    ]
+  },
+  "20814": {
+    "names": [
+      "Sekhukhune United FC"
     ]
   },
   "20889": {
@@ -3701,6 +3781,11 @@
   "132429": {
     "names": [
       "Kalamata"
+    ]
+  },
+  "132912": {
+    "names": [
+      "Maghreb As De Fès"
     ]
   },
   "135063": {
