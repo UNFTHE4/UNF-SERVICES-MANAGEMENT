@@ -40,7 +40,8 @@
     "names": [
       "Edmonton Oilers",
       "Dallas Mavericks",
-      "South Alabama Jaguars"
+      "South Alabama Jaguars",
+      "Dallas Cowboys"
     ]
   },
   "7": {
@@ -157,7 +158,8 @@
   "22": {
     "names": [
       "Portland Trail Blazers",
-      "Vancouver Canucks"
+      "Vancouver Canucks",
+      "Arizona Cardinals"
     ]
   },
   "23": {
@@ -253,6 +255,11 @@
   "50": {
     "names": [
       "Florida A&M Rattlers"
+    ]
+  },
+  "52": {
+    "names": [
+      "Florida State Seminoles"
     ]
   },
   "55": {
@@ -678,6 +685,11 @@
       "New Hampshire Wildcats"
     ]
   },
+  "161": {
+    "names": [
+      "Fairleigh Dickinson Knights"
+    ]
+  },
   "165": {
     "names": [
       "Nantes"
@@ -802,7 +814,8 @@
   },
   "218": {
     "names": [
-      "Cruz Azul"
+      "Cruz Azul",
+      "Temple Owls"
     ]
   },
   "219": {
@@ -907,6 +920,11 @@
     "names": [
       "Celtic",
       "James Madison Dukes"
+    ]
+  },
+  "257": {
+    "names": [
+      "Rangers"
     ]
   },
   "258": {
@@ -1837,6 +1855,11 @@
       "Minnesota State Mavericks"
     ]
   },
+  "2368": {
+    "names": [
+      "Marist Red Foxes"
+    ]
+  },
   "2377": {
     "names": [
       "McNeese Cowboys"
@@ -1933,6 +1956,11 @@
       "Northern Colorado Bears"
     ]
   },
+  "2459": {
+    "names": [
+      "Northern Illinois Huskies"
+    ]
+  },
   "2460": {
     "names": [
       "Northern Iowa Panthers"
@@ -1960,7 +1988,8 @@
   },
   "2502": {
     "names": [
-      "Nice"
+      "Nice",
+      "Portland State Vikings"
     ]
   },
   "2506": {
@@ -2272,6 +2301,11 @@
   "2747": {
     "names": [
       "Wofford Terriers"
+    ]
+  },
+  "2750": {
+    "names": [
+      "Wright State Raiders"
     ]
   },
   "2751": {
@@ -2899,6 +2933,11 @@
   "7081": {
     "names": [
       "Kaizer Chiefs"
+    ]
+  },
+  "7084": {
+    "names": [
+      "Mamelodi Sundowns"
     ]
   },
   "7085": {
@@ -3531,6 +3570,11 @@
       "FC Andorra"
     ]
   },
+  "20219": {
+    "names": [
+      "FC Nouadhibou"
+    ]
+  },
   "20220": {
     "names": [
       "Pyramids FC"
@@ -3886,9 +3930,19 @@
       "Kalamata"
     ]
   },
+  "132911": {
+    "names": [
+      "Colombe Sportiv Du Dja Et Lobo"
+    ]
+  },
   "132912": {
     "names": [
       "Maghreb As De Fès"
+    ]
+  },
+  "132914": {
+    "names": [
+      "Wiliete SC"
     ]
   },
   "135063": {
