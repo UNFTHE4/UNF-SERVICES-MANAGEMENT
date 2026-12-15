@@ -242,6 +242,11 @@
       "UConn Huskies"
     ]
   },
+  "45": {
+    "names": [
+      "George Washington Revolutionaries"
+    ]
+  },
   "47": {
     "names": [
       "Howard Bison"
@@ -987,7 +992,8 @@
   },
   "270": {
     "names": [
-      "St. Pauli"
+      "St. Pauli",
+      "Milwaukee Panthers"
     ]
   },
   "272": {
@@ -1734,6 +1740,11 @@
       "Denver Pioneers"
     ]
   },
+  "2174": {
+    "names": [
+      "Detroit Mercy Titans"
+    ]
+  },
   "2182": {
     "names": [
       "Drexel Dragons"
@@ -1951,6 +1962,11 @@
       "Norfolk State Spartans"
     ]
   },
+  "2454": {
+    "names": [
+      "North Florida Ospreys"
+    ]
+  },
   "2458": {
     "names": [
       "Northern Colorado Bears"
@@ -1992,6 +2008,11 @@
       "Portland State Vikings"
     ]
   },
+  "2504": {
+    "names": [
+      "Prairie View A&M Panthers"
+    ]
+  },
   "2506": {
     "names": [
       "Arminia Bielefeld"
@@ -2015,6 +2036,11 @@
   "2514": {
     "names": [
       "Quinnipiac Bobcats"
+    ]
+  },
+  "2515": {
+    "names": [
+      "Radford Highlanders"
     ]
   },
   "2523": {
@@ -2066,7 +2092,8 @@
   },
   "2569": {
     "names": [
-      "South Carolina State Lady Bulldogs"
+      "South Carolina State Lady Bulldogs",
+      "South Carolina State Bulldogs"
     ]
   },
   "2571": {
@@ -2149,6 +2176,11 @@
     "names": [
       "Tennessee Volunteers",
       "Tennessee Lady Volunteers"
+    ]
+  },
+  "2634": {
+    "names": [
+      "Tennessee State Lady Tigers"
     ]
   },
   "2635": {
@@ -2377,6 +2409,11 @@
   "2900": {
     "names": [
       "St. Thomas Tommies"
+    ]
+  },
+  "2908": {
+    "names": [
+      "South Carolina Upstate Spartans"
     ]
   },
   "2916": {
