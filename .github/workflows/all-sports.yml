@@ -738,21 +738,45 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.7 — Cross-source dedupe by normalized team + age + start
+      # STEP 2.7 — Cross-source dedupe (team ID first, then normalized name)
       # ESPN always wins. Then NNN. Then Monirul.
-      # Handles: "OGC Nice" = "Nice", "SA" = "South Africa", "ENG" = "England"
-      # Does NOT merge across age categories: U19 ≠ senior, women ≠ men, reserves ≠ senior
+      # Uses api/all-sports.json as the team-ID lookup so "PSG" = "Paris Saint-Germain"
+      # and "Inter" = "Internazionale" get matched by ID, not by name.
+      # Falls back to normalized-name matching for teams not in the lookup.
       # ---------------------------------------------------------------------
-      - name: Dedupe by normalized team names
+      - name: Dedupe by team ID + normalized name
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
 
-          // -------- TEAM NAME NORMALIZER --------
-          const TEAM_STOPWORDS = /\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|club|deportivo|stade|de|of|the|united|city|town|ogc|olympique|sporting|real|royal|racing|athletic|atlético|atletico|inter|internazionale|le|la|el)\b/g;
+          // -------- LOAD TEAM ID LOOKUP (from all-sports.json, produced by the other workflow) --------
+          const TEAM_ID_BY_NAME = new Map();
+          const TEAM_ID_BY_ABBR = new Map();
 
-          // Country/region abbreviations → full name (for cricket/football national teams)
+          if (fs.existsSync('api/all-sports.json')) {
+            try {
+              const sports = JSON.parse(fs.readFileSync('api/all-sports.json','utf8'));
+              const teams = sports.teams || [];
+              for (const t of teams) {
+                if (!t.name || !t.id) continue;
+                const normName = normalizeTeamName(t.name);
+                if (normName) TEAM_ID_BY_NAME.set(normName, String(t.id));
+                if (t.abbreviation) {
+                  const abbr = String(t.abbreviation).toLowerCase().replace(/[^a-z0-9]/g,'');
+                  if (abbr) TEAM_ID_BY_ABBR.set(abbr, String(t.id));
+                }
+              }
+              console.log(`Team ID lookup loaded: ${TEAM_ID_BY_NAME.size} names, ${TEAM_ID_BY_ABBR.size} abbreviations`);
+            } catch (e) {
+              console.warn('Could not parse api/all-sports.json: ' + e.message);
+            }
+          } else {
+            console.warn('api/all-sports.json not found — falling back to string-only dedupe');
+          }
+
+          // -------- NORMALIZATION --------
+          const TEAM_STOPWORDS = /\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|club|deportivo|stade|de|of|the|united|city|town|ogc|olympique|sporting|real|royal|racing|athletic|atlético|atletico|inter|internazionale|le|la|el)\b/g;
           const ABBREV = {
             'sa': 'southafrica', 'eng': 'england', 'aus': 'australia', 'nz': 'newzealand',
             'nzl': 'newzealand', 'ind': 'india', 'pak': 'pakistan', 'sl': 'srilanka',
@@ -764,13 +788,14 @@ jobs:
             'kor': 'southkorea', 'chn': 'china', 'rsa': 'southafrica', 'uae': 'unitedarabemirates',
             'ksa': 'saudiarabia', 'crc': 'costarica', 'par': 'paraguay', 'ven': 'venezuela',
             'ecu': 'ecuador', 'per': 'peru', 'chi': 'chile', 'bol': 'bolivia',
+            'psg': 'parissaintgermain', 'bvb': 'borussiadortmund', 'mufc': 'manchesterunited',
+            'lfc': 'liverpool', 'juve': 'juventus',
           };
 
-          function normalizeTeam(s) {
+          function normalizeTeamName(s) {
             let t = String(s || '').trim();
             if (!t) return '';
             t = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-            // Strip age/women/reserve markers (they go into ageTag, not the team name)
             t = t.replace(/\b(u[\s-]?\d{1,2}|under[\s-]?\d{1,2}|women'?s?|ladies|womens|men'?s?|mens|reserves?|reserve|academy|youth|ii|b\s*team)\b/g, ' ');
             t = t.replace(TEAM_STOPWORDS, ' ');
             t = t.replace(/[^a-z0-9]/g, '');
@@ -788,47 +813,69 @@ jobs:
             return 'senior';
           }
 
-          // Build canonical key for a dual event; returns null if solo or mixed-age
+          // Resolve a team to an ESPN ID (from event field or lookup); returns null if unknown
+          function resolveTeamId(name, existingId) {
+            if (existingId) return String(existingId);
+            if (!name) return null;
+            const norm = normalizeTeamName(name);
+            if (!norm) return null;
+            if (TEAM_ID_BY_NAME.has(norm)) return TEAM_ID_BY_NAME.get(norm);
+            // Try abbreviation
+            const abbr = String(name).toLowerCase().replace(/[^a-z0-9]/g,'');
+            if (TEAM_ID_BY_ABBR.has(abbr)) return TEAM_ID_BY_ABBR.get(abbr);
+            return null;
+          }
+
+          // Canonical event key:
+          //   - Prefer team IDs when both sides have them
+          //   - Fall back to normalized names
+          // Returns null for solo or mixed-age (no dedupe).
           function eventKey(e) {
             if (!e.home_team || !e.away_team) return null;
-            const h = normalizeTeam(e.home_team);
-            const a = normalizeTeam(e.away_team);
-            if (!h || !a || h === a) return null;
             const hAge = ageTag(e.home_team);
             const aAge = ageTag(e.away_team);
-            if (hAge !== aAge) return null;   // mixed age → don't dedupe (safe)
-            // Round start to the nearest hour for grouping
+            if (hAge !== aAge) return null;
+
+            const hId = resolveTeamId(e.home_team, e.home_team_id);
+            const aId = resolveTeamId(e.away_team, e.away_team_id);
+
             const hourBucket = Math.round(new Date(e.start_time_utc).getTime() / (60 * 60 * 1000));
-            return [h, a].sort().join('|') + '|' + hAge + '|' + hourBucket;
+
+            if (hId && aId) {
+              return 'ID:' + [hId, aId].sort().join('|') + '|' + hAge + '|' + hourBucket;
+            }
+
+            const h = normalizeTeamName(e.home_team);
+            const a = normalizeTeamName(e.away_team);
+            if (!h || !a || h === a) return null;
+            return 'NM:' + [h, a].sort().join('|') + '|' + hAge + '|' + hourBucket;
           }
 
           // -------- DEDUPE --------
           const PRIORITY = { espn: 3, sportlive18: 2, monirul: 1 };
-          const best = new Map();     // key → winning event
+          const best = new Map();
           const dropped = [];
 
           for (const e of data.events) {
             const key = eventKey(e);
-            if (!key) {                 // solo or mixed-age → keep, don't dedupe
+            if (!key) {
               best.set(e.id, e);
               continue;
             }
 
-            // Look for an existing event with a "close" key (same pair + age, start within 24h)
             let winner = null;
-            for (const [k, v] of best) {
-              if (k === e.id) continue;
+            for (const [, v] of best) {
               const vKey = eventKey(v);
               if (!vKey) continue;
-              const [vHome, vAway, vAge, vHour] = vKey.split('|');
-              const [eHome, eAway, eAge, eHour] = key.split('|');
+              const [vKind, vPair, vAge, vHour] = vKey.split('|');
+              const [eKind, ePair, eAge, eHour] = key.split('|');
+              if (vKind !== eKind) continue;
               if (vAge !== eAge) continue;
-              const pairsMatch = (vHome === eHome && vAway === eAway) || (vHome === eAway && vAway === eHome);
-              const within24h = Math.abs(Number(vHour) - Number(eHour)) <= 24;
-              if (pairsMatch && within24h) {
-                winner = v;
-                break;
-              }
+              const pairMatch = vPair === ePair || vPair === ePair.split('|').reverse().join('|');
+              if (!pairMatch) continue;
+              if (Math.abs(Number(vHour) - Number(eHour)) > 24) continue;
+              winner = v;
+              break;
             }
 
             if (!winner) {
@@ -840,13 +887,11 @@ jobs:
             const incomingRank = PRIORITY[e.source] || 0;
 
             if (incomingRank > winnerRank) {
-              // Incoming wins — drop winner, keep incoming
               best.delete(winner.id);
               dropped.push(winner);
               best.set(e.id, e);
               console.log(`🔁 Dedupe: "${e.name}" (${e.source}) overrides "${winner.name}" (${winner.source})`);
             } else {
-              // Existing wins — drop incoming
               dropped.push(e);
               console.log(`🔁 Dedupe: kept "${winner.name}" (${winner.source}), dropped "${e.name}" (${e.source})`);
             }
@@ -858,7 +903,7 @@ jobs:
           data.events = finalEvents;
           data.total_upcoming = finalEvents.length;
           fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-          console.log(`🧹 Dedupe complete: ${finalEvents.length} kept, ${dropped.length} dropped as duplicates.`);
+          console.log(`🧹 Dedupe complete: ${finalEvents.length} kept, ${dropped.length} dropped.`);
           JS
 
       # ---------------------------------------------------------------------
@@ -1047,7 +1092,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: schedule + covers (ESPN + NNN + Monirul fallback, cross-source dedupe)" &&
+            git commit -m "auto: schedule + covers (ESPN + NNN + Monirul, ID-based dedupe)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
