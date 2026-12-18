@@ -481,7 +481,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.5 — Enrich ESPN + NNN with Monirul's eventName (lookup only)
+      # STEP 2.5 — Enrich ESPN + NNN with Monirul eventName (lookup only)
       # ---------------------------------------------------------------------
       - name: Enrich events with Monirul eventName
         run: |
@@ -740,9 +740,6 @@ jobs:
       # ---------------------------------------------------------------------
       # STEP 2.7 — Cross-source dedupe (team ID first, then normalized name)
       # ESPN always wins. Then NNN. Then Monirul.
-      # Uses api/all-sports.json as the team-ID lookup so "PSG" = "Paris Saint-Germain"
-      # and "Inter" = "Internazionale" get matched by ID, not by name.
-      # Falls back to normalized-name matching for teams not in the lookup.
       # ---------------------------------------------------------------------
       - name: Dedupe by team ID + normalized name
         run: |
@@ -750,7 +747,6 @@ jobs:
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
 
-          // -------- LOAD TEAM ID LOOKUP (from all-sports.json, produced by the other workflow) --------
           const TEAM_ID_BY_NAME = new Map();
           const TEAM_ID_BY_ABBR = new Map();
 
@@ -775,7 +771,6 @@ jobs:
             console.warn('api/all-sports.json not found — falling back to string-only dedupe');
           }
 
-          // -------- NORMALIZATION --------
           const TEAM_STOPWORDS = /\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|club|deportivo|stade|de|of|the|united|city|town|ogc|olympique|sporting|real|royal|racing|athletic|atlético|atletico|inter|internazionale|le|la|el)\b/g;
           const ABBREV = {
             'sa': 'southafrica', 'eng': 'england', 'aus': 'australia', 'nz': 'newzealand',
@@ -813,23 +808,17 @@ jobs:
             return 'senior';
           }
 
-          // Resolve a team to an ESPN ID (from event field or lookup); returns null if unknown
           function resolveTeamId(name, existingId) {
             if (existingId) return String(existingId);
             if (!name) return null;
             const norm = normalizeTeamName(name);
             if (!norm) return null;
             if (TEAM_ID_BY_NAME.has(norm)) return TEAM_ID_BY_NAME.get(norm);
-            // Try abbreviation
             const abbr = String(name).toLowerCase().replace(/[^a-z0-9]/g,'');
             if (TEAM_ID_BY_ABBR.has(abbr)) return TEAM_ID_BY_ABBR.get(abbr);
             return null;
           }
 
-          // Canonical event key:
-          //   - Prefer team IDs when both sides have them
-          //   - Fall back to normalized names
-          // Returns null for solo or mixed-age (no dedupe).
           function eventKey(e) {
             if (!e.home_team || !e.away_team) return null;
             const hAge = ageTag(e.home_team);
@@ -851,7 +840,6 @@ jobs:
             return 'NM:' + [h, a].sort().join('|') + '|' + hAge + '|' + hourBucket;
           }
 
-          // -------- DEDUPE --------
           const PRIORITY = { espn: 3, sportlive18: 2, monirul: 1 };
           const best = new Map();
           const dropped = [];
@@ -1083,16 +1071,34 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 6 — Save snapshot + Commit
+      # STEP 6 — Save internal snapshot, STRIP internal fields, commit
       # ---------------------------------------------------------------------
-      - name: Save snapshot + Commit
+      - name: Save snapshot + Clean public file + Commit
         run: |
+          # 1. Snapshot WITH source + internal fields (for next run's preserve/dedupe)
           cp api/schedule.json api/_prev_schedule.json || true
+
+          # 2. Strip internal-only fields from the PUBLIC api/schedule.json
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+
+          const INTERNAL_FIELDS = ['source', 'first_seen_utc', 'duration_min'];
+
+          for (const e of (data.events || [])) {
+            for (const f of INTERNAL_FIELDS) delete e[f];
+          }
+
+          fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+          console.log('🧼 Stripped internal fields from public api/schedule.json');
+          JS
+
+          # 3. Commit both files
           git config user.name "GitHub Action"
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: schedule + covers (ESPN + NNN + Monirul, ID-based dedupe)" &&
+            git commit -m "auto: clean public schedule + covers (ESPN + NNN + Monirul)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
