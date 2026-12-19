@@ -85,13 +85,13 @@ jobs:
             const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
             if (u) return 'U' + u[1];
             if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\b(academy|youth)\b/i.test(s)) return 'youth';
             return 'senior';
           }
           function parseLeagueTier(leagueName) {
             const s = String(leagueName || '');
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
             if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
             return 'senior';
@@ -306,13 +306,13 @@ jobs:
             const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
             if (u) return 'U' + u[1];
             if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\b(academy|youth)\b/i.test(s)) return 'youth';
             return 'senior';
           }
           function parseLeagueTier(leagueName) {
             const s = String(leagueName || '');
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
             if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
             return 'senior';
@@ -370,6 +370,9 @@ jobs:
             return 'football';
           }
 
+          // NNN cricket only — franchise leagues ESPN doesn't cover
+          const NNN_CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
+
           (async () => {
             let r;
             try { r = await fetch(SPORTLIVE_URL); } catch { return; }
@@ -378,7 +381,7 @@ jobs:
 
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
-            let added = 0, killed = 0;
+            let added = 0, killed = 0, skippedNonFranchiseCricket = 0;
 
             for (const m of (sl.matches || [])) {
               const title = String(m.title || '').trim();
@@ -394,6 +397,14 @@ jobs:
               const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
               const isSolo = !tA || !tB || tA === tB;
 
+              // NNN cricket — only take franchise leagues ESPN doesn't cover.
+              // If it's a generic cricket match with no franchise keyword → skip
+              // (ESPN's 8039 already covers international cricket).
+              if (sport === 'cricket' && !NNN_CRICKET_ALLOW.test(title)) {
+                skippedNonFranchiseCricket++;
+                continue;
+              }
+
               // INSTANT KILL — if anything in the list matches, skip. No override.
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
@@ -408,7 +419,6 @@ jobs:
                 if (dupe) { killed++; continue; }
               }
 
-              // ESPN coverage check (same as before)
               const espnCovers = espnEvents.some(e =>
                 sportKey(e.sport) === sport &&
                 Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
@@ -465,7 +475,7 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} sportlive18 events. Killed ${killed} duplicates at insert.`);
+            console.log(`Added ${added} NNN events. Killed ${killed} dupe. Skipped ${skippedNonFranchiseCricket} non-franchise cricket.`);
           })();
           JS
 
@@ -571,7 +581,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.6 — Add Monirul-only events (instant kill on match)
+      # STEP 2.6 — Add Monirul-only events (instant kill)
       # ---------------------------------------------------------------------
       - name: Add Monirul-only events
         run: |
@@ -590,13 +600,13 @@ jobs:
             const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
             if (u) return 'U' + u[1];
             if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\b(academy|youth)\b/i.test(s)) return 'youth';
             return 'senior';
           }
           function parseLeagueTier(leagueName) {
             const s = String(leagueName || '');
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(s)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
             if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
             if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
             return 'senior';
@@ -648,13 +658,16 @@ jobs:
             return 'football';
           }
 
+          // Monirul cricket only — franchise leagues ESPN doesn't cover
+          const MONIRUL_CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
+
           (async () => {
             let r;
             try { r = await fetch(MONIRUL_URL); } catch (e) { console.warn('Monirul fetch failed: ' + e.message); return; }
             if (!r.ok) { console.warn('Monirul HTTP ' + r.status); return; }
             const md = await r.json();
 
-            let added = 0, killed = 0;
+            let added = 0, killed = 0, skippedNonFranchiseCricket = 0;
 
             for (const m of (md.matches || [])) {
               const info = m.eventInfo || {};
@@ -668,6 +681,15 @@ jobs:
               const tA = String(info.teamA || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const isSoloM = !tA || !tB || tA === tB;
+
+              const sport = mapSport(m.Category);
+              const leagueName = info.eventName || m.Category || 'Other';
+
+              // Monirul cricket — only take franchise leagues ESPN doesn't cover.
+              if (sport === 'cricket' && !MONIRUL_CRICKET_ALLOW.test(`${title} ${leagueName}`)) {
+                skippedNonFranchiseCricket++;
+                continue;
+              }
 
               // INSTANT KILL — if anything matches, skip. No override.
               if (!isSoloM) {
@@ -683,8 +705,6 @@ jobs:
                 if (dupe) { killed++; continue; }
               }
 
-              const sport = mapSport(m.Category);
-              const leagueName = info.eventName || m.Category || 'Other';
               const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
 
               data.events.push({
@@ -722,13 +742,12 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} Monirul-only events. Killed ${killed} duplicates at insert.`);
+            console.log(`Added ${added} Monirul-only events. Killed ${killed} dupe. Skipped ${skippedNonFranchiseCricket} non-franchise cricket.`);
           })();
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.7 — Dedupe safety net (team ID first, then normalized name)
-      # Catches fuzzy matches that instant-kill couldn't see at insert time.
+      # STEP 2.7 — Dedupe safety net (team ID + normalized name)
       # ---------------------------------------------------------------------
       - name: Dedupe safety net (team ID + normalized name)
         run: |
@@ -781,6 +800,7 @@ jobs:
             if (!t) return '';
             t = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
             t = t.replace(/\b(u[\s-]?\d{1,2}|under[\s-]?\d{1,2}|women'?s?|ladies|womens|men'?s?|mens|reserves?|reserve|academy|youth|ii|b\s*team)\b/g, ' ');
+            t = t.replace(/[-_]\s*w\b/g, ' ');   // strip SA-W style women marker
             t = t.replace(TEAM_STOPWORDS, ' ');
             t = t.replace(/[^a-z0-9]/g, '');
             if (ABBREV[t]) t = ABBREV[t];
@@ -791,7 +811,7 @@ jobs:
             const str = String(s || '');
             const u = str.match(/\bU\s*-?\s*(\d{1,2})\b/i);
             if (u) return 'u' + u[1];
-            if (/\b(women'?s?|ladies|womens|women)\b/i.test(str)) return 'women';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(str)) return 'women';
             if (/\b(reserves?|reserve|ii|b team)\b/i.test(str)) return 'reserves';
             if (/\b(academy|youth)\b/i.test(str)) return 'youth';
             return 'senior';
@@ -829,8 +849,6 @@ jobs:
             return 'NM:' + [h, a].sort().join('|') + '|' + hAge + '|' + hourBucket;
           }
 
-          // Keep-first priority: whoever was added first wins.
-          // (ESPN is added first → wins. Then NNN. Then Monirul fallback.)
           const PRIORITY = { espn: 3, sportlive18: 2, monirul: 1 };
           const best = new Map();
           const dropped = [];
@@ -1062,7 +1080,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 6 — Save internal snapshot, strip internal fields, commit
+      # STEP 6 — Save snapshot, strip internal fields, commit
       # ---------------------------------------------------------------------
       - name: Save snapshot + Clean public file + Commit
         run: |
@@ -1086,7 +1104,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: clean public schedule + covers (instant kill dedupe)" &&
+            git commit -m "auto: clean public schedule + covers (ESPN international + NNN/Monirul franchise cricket)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
