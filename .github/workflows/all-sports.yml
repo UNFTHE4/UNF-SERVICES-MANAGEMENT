@@ -268,7 +268,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — NNN merge
+      # STEP 2 — NNN merge (instant kill on match — no override)
       # ---------------------------------------------------------------------
       - name: Merge sportlive18 schedule
         run: |
@@ -378,7 +378,7 @@ jobs:
 
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
-            let added = 0;
+            let added = 0, killed = 0;
 
             for (const m of (sl.matches || [])) {
               const title = String(m.title || '').trim();
@@ -394,10 +394,10 @@ jobs:
               const tB = vsParts[1] ? vsParts[1].toLowerCase().replace(/[^a-z0-9]/g,'') : '';
               const isSolo = !tA || !tB || tA === tB;
 
+              // INSTANT KILL — if anything in the list matches, skip. No override.
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
-                  if (e.source === 'monirul') return false;
                   if (!e.home_team || !e.away_team) return false;
                   const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g,'');
                   const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g,'');
@@ -405,26 +405,15 @@ jobs:
                   return [eA, eB].sort().join('|') === pair &&
                     Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
                 });
-                if (dupe) continue;
-
-                for (let i = data.events.length - 1; i >= 0; i--) {
-                  const e = data.events[i];
-                  if (e.source !== 'monirul') continue;
-                  if (!e.home_team || !e.away_team) continue;
-                  const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g,'');
-                  const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g,'');
-                  if ([eA, eB].sort().join('|') === pair) {
-                    data.events.splice(i, 1);
-                    console.log(`♻️  Monirul event superseded by NNN: ${e.name}`);
-                  }
-                }
+                if (dupe) { killed++; continue; }
               }
 
+              // ESPN coverage check (same as before)
               const espnCovers = espnEvents.some(e =>
                 sportKey(e.sport) === sport &&
                 Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
               );
-              if (espnCovers) continue;
+              if (espnCovers) { killed++; continue; }
 
               const leagueName = m.category || 'Other';
               const status = start <= Date.now() ? 'LIVE' : 'SCHEDULED';
@@ -476,7 +465,7 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} sportlive18 events.`);
+            console.log(`Added ${added} sportlive18 events. Killed ${killed} duplicates at insert.`);
           })();
           JS
 
@@ -582,7 +571,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.6 — Add Monirul-only events (fallback)
+      # STEP 2.6 — Add Monirul-only events (instant kill on match)
       # ---------------------------------------------------------------------
       - name: Add Monirul-only events
         run: |
@@ -665,7 +654,7 @@ jobs:
             if (!r.ok) { console.warn('Monirul HTTP ' + r.status); return; }
             const md = await r.json();
 
-            let added = 0;
+            let added = 0, killed = 0;
 
             for (const m of (md.matches || [])) {
               const info = m.eventInfo || {};
@@ -680,10 +669,10 @@ jobs:
               const tB = String(info.teamB || '').toLowerCase().replace(/[^a-z0-9]/g, '');
               const isSoloM = !tA || !tB || tA === tB;
 
+              // INSTANT KILL — if anything matches, skip. No override.
               if (!isSoloM) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
-                  if (e.source === 'monirul') return false;
                   if (!e.home_team || !e.away_team) return false;
                   const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g, '');
                   const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -691,7 +680,7 @@ jobs:
                   return [eA, eB].sort().join('|') === pair &&
                     Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000;
                 });
-                if (dupe) continue;
+                if (dupe) { killed++; continue; }
               }
 
               const sport = mapSport(m.Category);
@@ -733,15 +722,15 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} Monirul-only events (fallback).`);
+            console.log(`Added ${added} Monirul-only events. Killed ${killed} duplicates at insert.`);
           })();
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.7 — Cross-source dedupe (team ID first, then normalized name)
-      # ESPN always wins. Then NNN. Then Monirul.
+      # STEP 2.7 — Dedupe safety net (team ID first, then normalized name)
+      # Catches fuzzy matches that instant-kill couldn't see at insert time.
       # ---------------------------------------------------------------------
-      - name: Dedupe by team ID + normalized name
+      - name: Dedupe safety net (team ID + normalized name)
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
@@ -840,6 +829,8 @@ jobs:
             return 'NM:' + [h, a].sort().join('|') + '|' + hAge + '|' + hourBucket;
           }
 
+          // Keep-first priority: whoever was added first wins.
+          // (ESPN is added first → wins. Then NNN. Then Monirul fallback.)
           const PRIORITY = { espn: 3, sportlive18: 2, monirul: 1 };
           const best = new Map();
           const dropped = [];
@@ -891,7 +882,7 @@ jobs:
           data.events = finalEvents;
           data.total_upcoming = finalEvents.length;
           fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-          console.log(`🧹 Dedupe complete: ${finalEvents.length} kept, ${dropped.length} dropped.`);
+          console.log(`🧹 Dedupe safety net: ${finalEvents.length} kept, ${dropped.length} dropped.`);
           JS
 
       # ---------------------------------------------------------------------
@@ -1071,14 +1062,12 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 6 — Save internal snapshot, STRIP internal fields, commit
+      # STEP 6 — Save internal snapshot, strip internal fields, commit
       # ---------------------------------------------------------------------
       - name: Save snapshot + Clean public file + Commit
         run: |
-          # 1. Snapshot WITH source + internal fields (for next run's preserve/dedupe)
           cp api/schedule.json api/_prev_schedule.json || true
 
-          # 2. Strip internal-only fields from the PUBLIC api/schedule.json
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
@@ -1093,12 +1082,11 @@ jobs:
           console.log('🧼 Stripped internal fields from public api/schedule.json');
           JS
 
-          # 3. Commit both files
           git config user.name "GitHub Action"
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: clean public schedule + covers (ESPN + NNN + Monirul)" &&
+            git commit -m "auto: clean public schedule + covers (instant kill dedupe)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
