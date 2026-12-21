@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:01:01.053Z",
+  "generated_at": "2026-12-21T19:03:40.428Z",
   "total_upcoming": 425,
   "events": [
     {
@@ -5554,7 +5554,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=c8ce05ef",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=12058bc0",
       "start_time_utc": "2026-12-25T12:00:00.000Z",
       "name": "One Friday Fights vs One Friday Fight",
       "short_name": "",
@@ -5575,7 +5575,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=c8ce05ef",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=12058bc0",
       "start_time_utc": "2026-12-25T12:25:00.000Z",
       "name": "One Friday Fights Vs One Friday Fights",
       "short_name": "",
