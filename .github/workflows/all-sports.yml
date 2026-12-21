@@ -1051,28 +1051,18 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 5 — Cover images
+      # STEP 5 — Cover images (clean, center-focused)
       # ---------------------------------------------------------------------
       - name: Generate league cover images
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
+          const crypto = require('crypto');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
           const SOLO_SPORTS = new Set(['racing','mma','boxing','golf','tennis','cricket','rugby','lacrosse','sailing','snooker','fight']);
           const REPO = 'https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main';
           const DEFAULT_LOGO = 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png';
 
-          const randColor = () => {
-            const h = Math.random()*360, s = (60 + Math.random()*30)/100, l = (25 + Math.random()*20)/100;
-            const c = (1 - Math.abs(2*l - 1)) * s;
-            const x = c * (1 - Math.abs((h/60) % 2 - 1));
-            const m = l - c/2;
-            let r=0,g=0,b=0;
-            if (h<60){r=c;g=x;} else if (h<120){r=x;g=c;} else if (h<180){g=c;b=x;}
-            else if (h<240){g=x;b=c;} else if (h<300){r=x;b=c;} else {r=c;b=x;}
-            const to = v => Math.round((v+m)*255);
-            return `rgb(${to(r)},${to(g)},${to(b)})`;
-          };
           const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
           async function toDataUri(url) {
@@ -1083,6 +1073,77 @@ jobs:
               const ct = r.headers.get('content-type') || 'image/png';
               return `data:${ct};base64,${buf.toString('base64')}`;
             } catch { return null; }
+          }
+
+          function hashStr(s) {
+            let h = 2166136261;
+            for (let i = 0; i < s.length; i++) {
+              h ^= s.charCodeAt(i);
+              h = Math.imul(h, 16777619);
+            }
+            return (h >>> 0);
+          }
+
+          async function buildPosterSvg(name, logoUrl, solo) {
+            const hash = hashStr(name);
+            const hue = hash % 360;
+            const hue2 = (hue + 180) % 360;
+            const sat = 58 + (hash % 18);
+            const light = 24 + ((hash >> 4) % 14);
+
+            // Background — gradient (subtle) rather than flat
+            let bgDefs, bgRects;
+            if (solo) {
+              bgDefs = `<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue},${sat}%,${light + 8}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue},${sat}%,${light - 6}%)"/>
+              </linearGradient>`;
+              bgRects = `<rect width="1080" height="1350" fill="url(#bg)"/>`;
+            } else {
+              bgDefs = `<linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue},${sat}%,${light + 6}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue},${sat}%,${light - 6}%)"/>
+              </linearGradient>
+              <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue2},${sat}%,${light + 6}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue2},${sat}%,${light - 6}%)"/>
+              </linearGradient>`;
+              bgRects = `<rect width="540" height="1350" fill="url(#bgL)"/>
+                <rect x="540" width="540" height="1350" fill="url(#bgR)"/>`;
+            }
+
+            const embedded = await toDataUri(logoUrl);
+            const logoSize = 420;
+            const logoX = (1080 - logoSize) / 2;
+            const logoY = (1350 - logoSize) / 2;  // vertically centered
+            const logoTag = embedded
+              ? `<image href="${embedded}" x="${logoX}" y="${logoY}" width="${logoSize}" height="${logoSize}" preserveAspectRatio="xMidYMid meet"/>`
+              : `<text x="540" y="700" text-anchor="middle" font-size="180" font-weight="800" fill="white" font-family="system-ui,-apple-system,sans-serif">⚽</text>`;
+
+            return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+              <defs>
+                ${bgDefs}
+                <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
+                  <stop offset="55%" stop-color="rgba(255,255,255,0.06)"/>
+                  <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+                </radialGradient>
+                <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+                  <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+                  <feOffset dy="8" result="o"/>
+                  <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+                  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+
+              ${bgRects}
+
+              <circle cx="540" cy="675" r="420" fill="url(#glow)"/>
+              <circle cx="540" cy="675" r="330" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
+              <circle cx="540" cy="675" r="330" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+
+              ${logoTag}
+            </svg>`;
           }
 
           (async () => {
@@ -1099,20 +1160,11 @@ jobs:
 
             const map = {};
             for (const [name, m] of Object.entries(meta)) {
-              const embedded = await toDataUri(m.logo);
-              let a = randColor();
-              let b = randColor();
-              while (b === a) b = randColor();
-              const bg = m.solo
-                ? `<rect width="1080" height="1350" fill="${a}"/>`
-                : `<rect width="540" height="1350" fill="${a}"/><rect x="540" width="540" height="1350" fill="${b}"/>`;
-              const logoTag = embedded
-                ? `<image href="${embedded}" x="460" y="595" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>`
-                : '';
-              const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">${bg}<circle cx="540" cy="675" r="410" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="2"/><circle cx="540" cy="675" r="300" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="2"/><circle cx="540" cy="675" r="190" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"/><circle cx="540" cy="675" r="140" fill="rgba(255,255,255,.18)"/>${logoTag}</svg>`;
+              const svg = await buildPosterSvg(name, m.logo, m.solo);
               const file = `api/covers/${slug(name)}.svg`;
               fs.writeFileSync(file, svg);
-              map[name] = `${REPO}/${file}?v=${Date.now()}`;
+              const v = crypto.createHash('md5').update(svg).digest('hex').slice(0, 8);
+              map[name] = `${REPO}/${file}?v=${v}`;
             }
 
             for (const e of (data.events || [])) {
@@ -1130,7 +1182,7 @@ jobs:
             console.log(`✅ Wrote ${Object.keys(map).length} covers. Filled ${filled} missing posters.`);
           })();
           JS
-
+          
       # ---------------------------------------------------------------------
       # STEP 6 — Save snapshot, strip internal fields, commit
       # ---------------------------------------------------------------------
