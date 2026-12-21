@@ -599,7 +599,8 @@
   },
   "139": {
     "names": [
-      "Ajax Amsterdam"
+      "Ajax Amsterdam",
+      "Saint Louis Billikens"
     ]
   },
   "140": {
@@ -1657,7 +1658,8 @@
   },
   "2016": {
     "names": [
-      "Alcorn State Braves"
+      "Alcorn State Braves",
+      "Alcorn State Lady Braves"
     ]
   },
   "2026": {
@@ -1766,6 +1768,11 @@
       "Drexel Dragons"
     ]
   },
+  "2184": {
+    "names": [
+      "Duquesne Dukes"
+    ]
+  },
   "2199": {
     "names": [
       "Eastern Michigan Eagles"
@@ -1789,6 +1796,11 @@
   "2239": {
     "names": [
       "Cal State Fullerton Titans"
+    ]
+  },
+  "2244": {
+    "names": [
+      "George Mason Patriots"
     ]
   },
   "2247": {
@@ -2082,6 +2094,11 @@
   "2529": {
     "names": [
       "Sacred Heart Pioneers"
+    ]
+  },
+  "2534": {
+    "names": [
+      "Sam Houston Bearkats"
     ]
   },
   "2535": {
@@ -2526,6 +2543,11 @@
     "names": [
       "FC Nordsjælland",
       "Utah Tech Trailblazers"
+    ]
+  },
+  "3158": {
+    "names": [
+      "Our Lady of the Lake Saints"
     ]
   },
   "3170": {
@@ -3238,6 +3260,11 @@
       "Al Ettifaq"
     ]
   },
+  "8365": {
+    "names": [
+      "Al Wasl"
+    ]
+  },
   "8377": {
     "names": [
       "Esperance Sportive de Tunis"
@@ -3431,6 +3458,11 @@
   "13696": {
     "names": [
       "Western Sydney Wanderers FC"
+    ]
+  },
+  "14632": {
+    "names": [
+      "McDaniel Green Terror"
     ]
   },
   "15784": {
@@ -3911,6 +3943,11 @@
   "124292": {
     "names": [
       "Seattle Kraken"
+    ]
+  },
+  "128438": {
+    "names": [
+      "Cleary University Cougars"
     ]
   },
   "129764": {
