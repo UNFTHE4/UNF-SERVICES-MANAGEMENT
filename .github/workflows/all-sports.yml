@@ -1147,13 +1147,13 @@ jobs:
             const embedded = await toDataUri(logoUrl);
             console.log(`  ${embedded ? '✅' : '❌'} ${name} → ${logoUrl || 'none'}`);
 
-            const logoSize = 420;
+            const logoSize = 220;
             const logoX = (1080 - logoSize) / 2;
             const logoY = (1350 - logoSize) / 2;
 
             const logoTag = embedded
               ? `<image href="${embedded}" x="${logoX}" y="${logoY}" width="${logoSize}" height="${logoSize}" preserveAspectRatio="xMidYMid meet"/>`
-              : `<text x="540" y="775" text-anchor="middle" font-size="200" font-weight="900" fill="hsl(${hue},${sat}%,${Math.max(28, light)}%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">${escapeXml(initialsOf(name))}</text>`;
+              : `<text x="540" y="715" text-anchor="middle" font-size="120" font-weight="900" fill="hsl(${hue},${sat}%,${Math.max(28, light)}%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">${escapeXml(initialsOf(name))}</text>`;
 
             return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
               <defs>
@@ -1172,9 +1172,9 @@ jobs:
               </defs>
 
               ${bgRects}
-              <circle cx="540" cy="675" r="420" fill="url(#glow)"/>
-              <circle cx="540" cy="675" r="330" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
-              <circle cx="540" cy="675" r="330" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+              <circle cx="540" cy="675" r="260" fill="url(#glow)"/>
+              <circle cx="540" cy="675" r="190" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
+              <circle cx="540" cy="675" r="190" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
               ${logoTag}
             </svg>`;
           }
