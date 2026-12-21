@@ -23,8 +23,8 @@
 
     <rect width="540" height="1350" fill="url(#bgL)"/>
       <rect x="540" width="540" height="1350" fill="url(#bgR)"/>
-    <circle cx="540" cy="675" r="420" fill="url(#glow)"/>
-    <circle cx="540" cy="675" r="330" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
-    <circle cx="540" cy="675" r="330" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
-    <text x="540" y="775" text-anchor="middle" font-size="200" font-weight="900" fill="hsl(349,64%,34%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">CL</text>
+    <circle cx="540" cy="675" r="260" fill="url(#glow)"/>
+    <circle cx="540" cy="675" r="190" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
+    <circle cx="540" cy="675" r="190" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    <text x="540" y="715" text-anchor="middle" font-size="120" font-weight="900" fill="hsl(349,64%,34%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">CL</text>
   </svg>
