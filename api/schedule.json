@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:01:04.695Z",
+  "generated_at": "2026-12-21T22:11:22.297Z",
   "total_upcoming": 382,
   "events": [
     {
@@ -124,7 +124,7 @@
       "sport": "soccer",
       "league": "Spanish LALIGA",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga.svg?v=16eb70d5",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga.svg?v=2d951060",
       "start_time_utc": "2026-12-20T20:00Z",
       "name": "Real Madrid at Deportivo",
       "short_name": "RMA @ DEP",
@@ -1809,7 +1809,7 @@
       "name": "Washington Capitals at Toronto Maple Leafs",
       "short_name": "WSH @ TOR",
       "venue": "Scotiabank Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1833,7 +1833,7 @@
       "name": "North Florida Ospreys at Texas A&M Aggies",
       "short_name": "UNF @ TA&M",
       "venue": "Reed Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1856,7 +1856,7 @@
       "name": "UL Monroe Warhawks at Oklahoma Sooners",
       "short_name": "ULM @ OU",
       "venue": "Lloyd Noble Center",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1920,7 +1920,7 @@
       "sport": "soccer",
       "league": "Spanish LALIGA",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga.svg?v=16eb70d5",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga.svg?v=2d951060",
       "start_time_utc": "2026-12-21T20:00Z",
       "name": "Real Betis at Athletic Club",
       "short_name": "BET @ ATH",
