@@ -1,50 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
     <defs>
-      <radialGradient id="bg" cx="50%" cy="40%" r="80%">
-      <stop offset="0%" stop-color="hsl(235,53%,41%)"/>
-      <stop offset="60%" stop-color="hsl(235,53%,31%)"/>
-      <stop offset="100%" stop-color="hsl(235,53%,23%)"/>
-    </radialGradient>
-      <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
-        <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
-        <feOffset dy="10" result="o"/>
-        <feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="hsl(235,70%,43%)"/>
+      <stop offset="100%" stop-color="hsl(235,70%,29%)"/>
+    </linearGradient>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.30)"/>
+        <stop offset="55%" stop-color="rgba(255,255,255,0.06)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+      </radialGradient>
+      <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+        <feOffset dy="8" result="o"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
         <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
       </filter>
     </defs>
 
     <rect width="1080" height="1350" fill="url(#bg)"/>
-    <polygon points="0,317 1080,340 1080,540 0,517" fill="hsla(289,53%,43%,0.12)"/>
-<polygon points="0,620 1080,500 1080,638 0,638" fill="hsla(235,53%,51%,0.08)"/>
-<polygon points="1080,0 1080,417 914,0" fill="hsla(65,53%,41%,0.10)"/>
-<polygon points="0,1350 0,1033 350,1350" fill="hsla(289,53%,39%,0.10)"/>
-    <line x1="-477" y1="0" x2="-277" y2="1350" stroke="hsla(235,53%,60%,0.009999999999999998)" stroke-width="1"/>
-<line x1="27" y1="0" x2="227" y2="1350" stroke="hsla(235,53%,60%,0.03)" stroke-width="1"/>
-<line x1="-585" y1="0" x2="-385" y2="1350" stroke="hsla(235,53%,60%,0.009999999999999998)" stroke-width="1"/>
-<line x1="-436" y1="0" x2="-236" y2="1350" stroke="hsla(235,53%,60%,0.03)" stroke-width="1"/>
-<line x1="-305" y1="0" x2="-105" y2="1350" stroke="hsla(235,53%,60%,0.009999999999999998)" stroke-width="1"/>
-<line x1="-64" y1="0" x2="136" y2="1350" stroke="hsla(235,53%,60%,0)" stroke-width="1"/>
-<line x1="-596" y1="0" x2="-396" y2="1350" stroke="hsla(235,53%,60%,0.03)" stroke-width="1"/>
-<line x1="-550" y1="0" x2="-350" y2="1350" stroke="hsla(235,53%,60%,0.009999999999999998)" stroke-width="1"/>
-    <filter id="grain" x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
-    <feColorMatrix type="saturate" values="0"/>
-    <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
-    <feBlend in="SourceGraphic" mode="overlay"/>
-  </filter>
-  <rect width="1080" height="1350" filter="url(#grain)" opacity="0.5"/>
-    <radialGradient id="vig" cx="50%" cy="50%" r="70%">
-    <stop offset="0%" stop-color="rgba(0,0,0,0)"/>
-    <stop offset="100%" stop-color="rgba(0,0,0,0.45)"/>
-  </radialGradient>
-  <rect width="1080" height="1350" fill="url(#vig)"/>
-    <circle cx="540" cy="620" r="480" fill="none" stroke="hsla(235,53%,60%,0.06)" stroke-width="60"/>
-    <circle cx="540" cy="620" r="420" fill="none" stroke="hsla(235,53%,60%,0.10)" stroke-width="30"/>
-    <circle cx="540" cy="620" r="370" fill="none" stroke="hsla(235,53%,60%,0.14)" stroke-width="12"/>
-    <circle cx="540" cy="620" r="340" fill="rgba(255,255,255,0.97)" filter="url(#sh)"/>
-    <circle cx="540" cy="620" r="340" fill="none" stroke="hsla(235,53%,40%,0.12)" stroke-width="3"/>
-    <circle cx="540" cy="620" r="320" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
-    <text x="540" y="720" text-anchor="middle" font-size="180" font-weight="900" fill="hsl(235,53%,51%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">U</text>
-    <text x="540" y="1180" text-anchor="middle" font-size="64" font-weight="800" fill="rgba(255,255,255,0.92)" letter-spacing="2" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">UFC</text>
-    <rect x="340" y="1210" width="400" height="3" rx="1.5" fill="hsla(235,53%,70%,0.5)"/>
+    <circle cx="540" cy="675" r="420" fill="url(#glow)"/>
+    <circle cx="540" cy="675" r="330" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
+    <circle cx="540" cy="675" r="330" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    <text x="540" y="775" text-anchor="middle" font-size="200" font-weight="900" fill="hsl(235,70%,35%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">U</text>
   </svg>
