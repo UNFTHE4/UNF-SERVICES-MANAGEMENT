@@ -1,32 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
     <defs>
-      <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="hsl(90,58%,28%)"/>
-      <stop offset="100%" stop-color="hsl(90,58%,16%)"/>
+      <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="hsl(90,52%,24%)"/>
+      <stop offset="100%" stop-color="hsl(90,52%,12%)"/>
     </linearGradient>
-    <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="hsl(270,58%,28%)"/>
-      <stop offset="100%" stop-color="hsl(270,58%,16%)"/>
+    <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="hsl(100,52%,22%)"/>
+      <stop offset="100%" stop-color="hsl(100,52%,10%)"/>
     </linearGradient>
-      <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="rgba(255,255,255,0.28)"/>
-        <stop offset="55%" stop-color="rgba(255,255,255,0.06)"/>
-        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
-      </radialGradient>
-      <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
-        <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
-        <feOffset dy="8" result="o"/>
-        <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+        <feOffset dy="10" result="o"/>
+        <feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer>
         <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
       </filter>
     </defs>
 
-    <rect width="540" height="1350" fill="url(#bgL)"/>
-      <rect x="540" width="540" height="1350" fill="url(#bgR)"/>
-
-    <circle cx="540" cy="675" r="420" fill="url(#glow)"/>
-    <circle cx="540" cy="675" r="330" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
-    <circle cx="540" cy="675" r="330" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
-
-    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjEzNTAiIHZpZXdCb3g9IjAgMCAxMDgwIDEzNTAiPjxyZWN0IHdpZHRoPSI1NDAiIGhlaWdodD0iMTM1MCIgZmlsbD0icmdiKDE0Niw3MSwyOCkiLz48cmVjdCB4PSI1NDAiIHdpZHRoPSI1NDAiIGhlaWdodD0iMTM1MCIgZmlsbD0icmdiKDEzMCw1NywzMikiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSI2NzUiIHI9IjQxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4wNykiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjY3NSIgcj0iMzAwIiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjEwKSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iNjc1IiByPSIxOTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMTQpIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSI2NzUiIHI9IjE0MCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwuMTgpIi8+PGltYWdlIGhyZWY9ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIZHBaSFJvUFNJeE1EZ3dJaUJvWldsbmFIUTlJakV6TlRBaUlIWnBaWGRDYjNnOUlqQWdNQ0F4TURnd0lERXpOVEFpUGp4eVpXTjBJSGRwWkhSb1BTSTFOREFpSUdobGFXZG9kRDBpTVRNMU1DSWdabWxzYkQwaWNtZGlLREk1TERFMU1Dd3lNREFwSWk4K1BISmxZM1FnZUQwaU5UUXdJaUIzYVdSMGFEMGlOVFF3SWlCb1pXbG5hSFE5SWpFek5UQWlJR1pwYkd3OUluSm5ZaWd4TXprc016a3NNVEFwSWk4K1BHTnBjbU5zWlNCamVEMGlOVFF3SWlCamVUMGlOamMxSWlCeVBTSTBNVEFpSUdacGJHdzlJbTV2Ym1VaUlITjBjbTlyWlQwaWNtZGlZU2d5TlRVc01qVTFMREkxTlN3dU1EY3BJaUJ6ZEhKdmEyVXRkMmxrZEdnOUlqSWlMejQ4WTJseVkyeGxJR040UFNJMU5EQWlJR041UFNJMk56VWlJSEk5SWpNd01DSWdabWxzYkQwaWJtOXVaU0lnYzNSeWIydGxQU0p5WjJKaEtESTFOU3d5TlRVc01qVTFMQzR4TUNraUlITjBjbTlyWlMxM2FXUjBhRDBpTWlJdlBqeGphWEpqYkdVZ1kzZzlJalUwTUNJZ1kzazlJalkzTlNJZ2NqMGlNVGt3SWlCbWFXeHNQU0p1YjI1bElpQnpkSEp2YTJVOUluSm5ZbUVvTWpVMUxESTFOU3d5TlRVc0xqRTBLU0lnYzNSeWIydGxMWGRwWkhSb1BTSXlJaTgrUEdOcGNtTnNaU0JqZUQwaU5UUXdJaUJqZVQwaU5qYzFJaUJ5UFNJeE5EQWlJR1pwYkd3OUluSm5ZbUVvTWpVMUxESTFOU3d5TlRVc0xqRTRLU0l2UGp4cGJXRm5aU0JvY21WbVBTSmtZWFJoT21sdFlXZGxMM0J1Wnp0aVlYTmxOalFzYVZaQ1QxSjNNRXRIWjI5QlFVRkJUbE5WYUVWVlowRkJRVXBaUVVGQlExZERRVTFCUVVGQlRETTBTRkZCUVVGRFRWWkNUVlpGVlVGQlFVUTVMMll6THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4NUwyWXpMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTg1TDJZekx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHJMM1kzS3k5Mk55OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeXN2ZGpjdkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dk9TOW1NeTh2THk4dkx5OHZMeTh2THk4dkx5OHpPUzltTHk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMemt2WmpNdkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeThyTDNZM0x5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2T1M5bU15OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2T1M5bU15OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk4dkx5OHZMeTh2THk5VFlWTTFkVUZCUVVGMU0xSlRWR3hOUVZBeVZYcEZlVmwxYVVOdk1sRnpjRFpUZWxkT2FIUkVWM0p3U0hnd1ltVXJMMlkzTHk5UVVIRXJkbloyTlU1WVFqTnhaak5yVUZocFYzRk5Obmc0VFdwNmNucFpaR0phYWtka1VtZzNSbEJrUzJKSVlYVXdSblUwUTJSR1ZFNUxaazlPZFhrMk5qRllZMVV6ZDFjck1FbHRXazVKUm1oU1ZsSktXa28wVTBrMVdHSnZPVTFqVmpOTE5XaHdkRTFwVDBsVVRIbGxSa3RFYUdOQllUVmpkemh4TW5GbmJtRmFlbWsyYURCVWJVdHBjV3hHYlRseGEyUnBiR2d2Ukc0MVl5dFphV0VyU3psWFoxSkxOMEl5ZFZWRGVFVk5iWGR3ZVVReE5teEdVM2RIYm1kVlNscDNSV2RCZUhSMlNIaGpiRVZCTUdWTFFVbEZlV3BzVWxkblFVRkNjR1JLVWtWR1ZXVk9jblF6VUdSWVJUbHJZa0oyUTBnemNWZFlla1ZOUTJoTFMwRk9URVpvZHpFMmVHd3hXRmh6Y2pFclpUbHNaVEZpVjNSWmJUaHZTVWxwU1RsQk4yaHlPWFY2VEVsVFdrMVFaVk4zU2pCclVDdFVlbGs0Y1ZvNU9Yb3pabU0zYXpWTk5FMVJhMHBEVVd0S1ExRnNVbnBPWW10UmFFeHdkVTVwU1VsMlZYRmhVa0pFY1ZBemEwVlJVMnBwTmtkRlJXOWpUVGhqUVZwQ1dqZHBRVXhGWlhjMlluUkNjM1phVkVKS2F6ZHdSV0YxYVc5VFZtNXVZVEJZZDNNek1GaDJkRFpwYUUxcVRXWlpUME13T1VOcFdrZDZNemRsUnpJM2FUSnJMMGh0ZFVkRWNIQXJNVFkxYlcxSVVIVXZSRmxQYmpaSVZFOXhibXROVkN0bEx6Sk9LMUZoWlhCb05XbGtPVGhGVm1wUGIxVmxiblJUTVhsMFdHUlZNVWQ1YmtSdlptd3paREpFT0hka2NtWk5NWGhhVEdodk1XWlFTMUJpUWxKamQxazJTRGd2TWpBMmFpOU9jR1l6TDFKbmVHdFJUbmhoTjBGYU5rOUdSa1IyVVRaVk4yZHBaRkIyYmt0eWJFaE5ZM1prWVUwNU4zTlZObGhWVTNoeVZsQjNNMkpaUTJseU0zVm5NRGRGVXpOalltTTJOVEpaVlRkclUyOXdWbFp0VFhoTWJGQnBXakpOVXpJck9YZ3lkbVpFTUVkdVRHOU9hV1U1TjBGdlpsTnJWWGt2T0ZaQ2N5ODFjSHBXZERCTWRXcFZZMmsxUnpSMlZTdG5VRVkzUjNSb09FcGFhekpuYWpCMmNVNVpOV3d3Y3pKMVFXRnBhbXN5UjNaMFdYaDBkMnMyUWpKcGVFaFpjM2RWWkZwR1MzWm1Rbkl3YUVodGVVSjZhbVF5YVhFelFXdHpWR0pMV2xreFlWbHBhalI2UWpBdmJFVjJRek5KV0d4dFdYUktVM0pJVFVkbU5HNU1Oa2hyTVZWVlZ6Tk5WRk40VmtScFZGWlVZMGQyWTNSU1RuVkpORGh2YkhaQlIxTTVZalpyYUVseWRYcEhjall2SzNSdFRsaDViVzFMUm1OV1FtZEpjSE5UVFdVM01XTnVWelZOUzFCdVFtTlhZemN3UTBwMVJVdExURmN2U0daRk9HOXNiSE5QVWxrM1dVdFdZbEUwVm5STlJYRkdUVTlEVlRKb1RVWnZOSGRoUzFwVmVFSnVVbGRWWTBWYVFrd3lkMVI0Vlc5cGIxcERjbWhDUzJJNVNGYzVTaTh5WkhSbk5VdHlVM1ZwVWs1RmQxcHpWbGRWWVhkNVJtOXlSakZrVDJJemIzaHJWVEo0TDBKYVVUY3lNRU5LVlRGUFdXeHJObmd6U0dSb1oxTkZZazVSY2psQ016bExjR3RSTkV4S1JrSkpXVE56UVZCQ1NreHpWblYzZVVwaVMxY3ZValZXU1VzMVlXUk5kMU5LYmxWcGJuaE1NWGxvVjAwME5sZEhXbVpXV0RKWGRWUXpNVUkyU1hka1NUbERlbkpWZFZkTFdqWXpla3BVUldOemNXaHZTSGhHZUZKNk0wVlhaMnBOZFcwM0wyZDFRa1Z5WW1OV2EyOXZhRUZ2YmpKYVUweEVUVmRtZEVoWVFqQTRZa041YVZkYVdHeGtjbk5zVEhaaVpuWXpNemg1T1VScVlWcFlhRGxrVTI1R1ZteFlSRk5yT0hZdk5XSjNNVlF5VTNwSVYyc3Zka3MwUWpOUFlWZ3hRV2wyVWs5WFpXSlhObmhyTm1Sdk1YWnFkbVl6UkdweE9FaFpRVE5ZY2xoeVQyTXljR04wTlZGWVMxQkZWMnhvYURoU1JFMUtSVE5ETjJWS1VWTkxVelp2UmpWYVIyTXJjMnAyU1hscWRHeHdPVmhqZGxOTFNrdHhjVFoyT1VsalZVdDVjVWhaZVVWSVUxSnZSVkFyYWtoeWVFRnhTMkZDY1M5dWIxSmhOMkZTYlRCNWFuZDNPVTgxYzJNcmJWRkxOVWRhY0hoUk1qQkpTRk5UTVZCdk9FUTVZbk40WVZZd1RYcFhjVFZIYTJoMWFEQk9WR1V5VkdGWmVUSTVNM2RsTTA1RWNIRlpWMlZ4TUUxaFoxUjNZaTlaWWtSVWVqaEZhMkprU0dKaWNWZG1PRnBxYWxVcldraFRkV2cyVFhkWFFrbFlRbGRNYjJONFdWQnRWakZhV0daRFlVMUJXVkl5VG1GNmEwOVdOVGhaT0dWVFoySm5ZV1pQVW5wVVVWb3JWV2RXUlc1M2JVWXlSSFpGU0UxT05VWkVibFo2Y1d4Rk1VRnFXakJQZWpaVWNrWk1lSEpJY0Vrd1EyaHdkbkkwVFdGa1lWVmxaelpMZGxOd1UzTktUSFJ2U0VZNVFXcGlPRXBaT0ZZM1pEZHZXRWRyYVdKYU9XVXZZVWxKVTFjMmFHcElTemhJZWxKQ1MyUnZabEUyVFhWTVZVOUdWa1pVTTJ3eWFtbDBjVUpzYVV4VVptTkpWRk52Y2xsQlN6RlVWMmxWTUd4MFJqSlNkVnB6T1Rnd1RXZzFRMU53UlRkNlJUYzRXa293T1d0TmRUUnJkV0ZoUTJsSVEyaEhSbTVGTDFSMlRtMVZSMFp5VHl0Wk5HWnpOalJ6YzNGM1kwTjRiRTl3TTFac2RtTnRhVzFtVjJKQlltNUhRbnBVYWs5QlVWWXJjaXR0Y1daUmVIbERXRk5XUm10VFZrZHFPVWc0TTNSSVZtcFZlSE42Tms5RGFuZzNZVWt5YkRoTWVXRmhOWGxCYTNKRk1rTm9VVVJ4U0U1dGVXbDNXbEZDUzBoTVNsUTBSVWs0UWtGaGVrdGhRV3hSTkRGQ1FqQlZLMFp6VTNnMWVURkdhbkEyUmtsek9HOWtVRUV3ZWt0U1VYRkVaMU5wZEhscE1rMXJaWHBJWlU1WmJuVm9VMnhsY0dJemRUbFRVbk52ZEhNNVVHVTNRbGcwVTBZeVVEaFdVMjlqTlU5UE9GWXlWazFDWjNKSloxTnNOa0pQTXpNeE5tWXZTR0ZpTlZOdllXOU9RMVZsYzNCelpWZE5kRGxtUVdGSFJsRnhhVFptUlhBclpIZExlbTR4ZVc1NE0zbHJiekZZZVU5TmNYTjRORFJwVkVWcWJqbFZUM3AyVWxwVGR6TTRTekEyUkZKTFQweGtRblZaT0dGTFQwZEpRbGxEYlZaRmNtdGtZMEZET0ZwU1NtcFdkMjlvUlhsRlNsaHZjR3M1VDBZemVXMTZSWFJpYjJ0NE9ESlpNM1ZDZEU5M2JWZERVM2xvUWtvMUsyUlJiM1JEWTFkc2IyMXhjRWw1VGxGb1prOTNNRXhtWmtOVmRGTTJVRUZRT0U1b2NWZzVjbXRyTmtvek5IRkNlRmh4TlVORGRHaDFXRkF3VjFOeGMwNDNOa1pRYTNGTWFGSXZSVXAwUVc1YVZXNTNhUzlvYVN0eFJEQmpMMmhLVW5sck1XVnBjMXBtZGsxVWRsaFpSR1oyVTFOWWNXOWhhSGdyTVRWa1FYSnRlVmxvUlUxbk5HSjBaMDVRT1hVeFozZDFlVGxqVEhZMmRYZE1hRGRCVUM5d1pFbDViRE53VVZORE9IQmtVM0Z0ZDJsSk1XeFhWVXRKTlVkblJYZFhWV2xvTTBaM1NXMTJiMFZwTTNsSFFUTnpLMnAxV2xGQ1FrNUtkRzEyY0N0RVFVaFdPVzlCYldOeGIxSkxTa3MzUTI5eWFrVklSRGxVYm5CTFVXaEVORlZMVUZKa1oxTkdXWHBVTkVoVlJXa3dZMWsxVUhwWmFWTk1Vemh3Um5aV1MwbE1SM2hFVUU4eVVFVm9aM05vYlVvMlpHUm1OSGxuUlhOa2NGRjNaM2xrTUc1NVRYZFRaRW95VWs5T05FcFBVekJ1ZUUxblUyZ3dXWEZ3TUVkUGMxRnJTa05SYTBwRFZsQnJSRlJQVVRsamVEUjJOVlEwUVVGQlFVRlRWVlpQVWtzMVExbEpTVDBpSUhnOUlqUTJNQ0lnZVQwaU5UazFJaUIzYVdSMGFEMGlNVFl3SWlCb1pXbG5hSFE5SWpFMk1DSWdjSEpsYzJWeWRtVkJjM0JsWTNSU1lYUnBiejBpZUUxcFpGbE5hV1FnYldWbGRDSXZQand2YzNablBnPT0iIHg9IjQ2MCIgeT0iNTk1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgbWVldCIvPjwvc3ZnPg==" x="330" y="465" width="420" height="420" preserveAspectRatio="xMidYMid meet"/>
+    <polygon points="0,0 720,0 360,1350 0,1350" fill="url(#bgL)"/>
+      <polygon points="720,0 1080,0 1080,1350 360,1350" fill="url(#bgR)"/>
+      <line x1="720" y1="0" x2="360" y2="1350" stroke="hsla(260,52%,70%,0.15)" stroke-width="2"/>
+    <polygon points="0,328 1080,342 1080,542 0,528" fill="hsla(100,52%,28%,0.12)"/>
+<polygon points="0,661 1080,541 1080,679 0,679" fill="hsla(90,52%,36%,0.08)"/>
+<polygon points="1080,0 1080,428 816,0" fill="hsla(260,52%,26%,0.10)"/>
+<polygon points="0,1350 0,1022 288,1350" fill="hsla(100,52%,24%,0.10)"/>
+    <line x1="330" y1="0" x2="530" y2="1350" stroke="hsla(90,52%,60%,0.03)" stroke-width="1"/>
+<line x1="466" y1="0" x2="666" y2="1350" stroke="hsla(90,52%,60%,0.05)" stroke-width="1"/>
+<line x1="933" y1="0" x2="1133" y2="1350" stroke="hsla(90,52%,60%,0.06)" stroke-width="1"/>
+<line x1="654" y1="0" x2="854" y2="1350" stroke="hsla(90,52%,60%,0.06)" stroke-width="1"/>
+<line x1="169" y1="0" x2="369" y2="1350" stroke="hsla(90,52%,60%,0.06)" stroke-width="1"/>
+<line x1="446" y1="0" x2="646" y2="1350" stroke="hsla(90,52%,60%,0.05)" stroke-width="1"/>
+<line x1="143" y1="0" x2="343" y2="1350" stroke="hsla(90,52%,60%,0.07)" stroke-width="1"/>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" mode="overlay"/>
+  </filter>
+  <rect width="1080" height="1350" filter="url(#grain)" opacity="0.5"/>
+    <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+    <stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+    <stop offset="100%" stop-color="rgba(0,0,0,0.45)"/>
+  </radialGradient>
+  <rect width="1080" height="1350" fill="url(#vig)"/>
+    <circle cx="540" cy="620" r="480" fill="none" stroke="hsla(90,52%,60%,0.06)" stroke-width="60"/>
+    <circle cx="540" cy="620" r="420" fill="none" stroke="hsla(90,52%,60%,0.10)" stroke-width="30"/>
+    <circle cx="540" cy="620" r="370" fill="none" stroke="hsla(90,52%,60%,0.14)" stroke-width="12"/>
+    <circle cx="540" cy="620" r="340" fill="rgba(255,255,255,0.97)" filter="url(#sh)"/>
+    <circle cx="540" cy="620" r="340" fill="none" stroke="hsla(90,52%,40%,0.12)" stroke-width="3"/>
+    <circle cx="540" cy="620" r="320" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="540" y="720" text-anchor="middle" font-size="180" font-weight="900" fill="hsl(90,52%,36%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">TS</text>
+    <text x="540" y="1180" text-anchor="middle" font-size="52" font-weight="800" fill="rgba(255,255,255,0.92)" letter-spacing="2" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">Trendyol Süper Lig</text>
+    <rect x="340" y="1210" width="400" height="3" rx="1.5" fill="hsla(90,52%,70%,0.5)"/>
   </svg>
