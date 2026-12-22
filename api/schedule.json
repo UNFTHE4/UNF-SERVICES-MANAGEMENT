@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:01:04.164Z",
+  "generated_at": "2026-12-22T06:30:49.038Z",
   "total_upcoming": 357,
   "events": [
     {
@@ -1407,7 +1407,7 @@
       "name": "Indiana Pacers at Los Angeles Lakers",
       "short_name": "IND @ LAL",
       "venue": "crypto.com Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1433,7 +1433,7 @@
       "name": "Carolina Hurricanes at Vegas Golden Knights",
       "short_name": "CAR @ VGK",
       "venue": "T-Mobile Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1458,7 +1458,7 @@
       "name": "Lakers vs Pacer",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -3327,7 +3327,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
       "start_time_utc": "2026-12-25T12:00:00.000Z",
       "name": "One Friday Fights vs One Friday Fight",
       "short_name": "",
@@ -3348,7 +3348,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
       "start_time_utc": "2026-12-25T12:25:00.000Z",
       "name": "One Friday Fights Vs One Friday Fights",
       "short_name": "",
