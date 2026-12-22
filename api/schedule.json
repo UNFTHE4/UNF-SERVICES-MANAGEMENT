@@ -1,77 +1,7 @@
 {
-  "generated_at": "2026-12-22T22:38:54.064Z",
-  "total_upcoming": 355,
+  "generated_at": "2026-12-22T23:01:11.448Z",
+  "total_upcoming": 352,
   "events": [
-    {
-      "id": "d38e84c610f0eb",
-      "sport": "soccer",
-      "league": "Spanish LALIGA",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga.svg?v=2d951060",
-      "start_time_utc": "2026-12-21T20:00Z",
-      "name": "Real Betis at Athletic Club",
-      "short_name": "BET @ ATH",
-      "venue": "San Mamés",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "Athletic Club",
-      "home_team_id": "93",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "away_team": "Real Betis",
-      "away_team_id": "244",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-    },
-    {
-      "id": "6e2ee0091c1e83",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-21T20:00Z",
-      "name": "Utah Utes at Arizona State Sun Devils",
-      "short_name": "UTAH @ ASU",
-      "venue": "Desert Financial Arena",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "Arizona State Sun Devils",
-      "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-      "away_team": "Utah Utes",
-      "away_team_id": "254",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png"
-    },
-    {
-      "id": "6cb8610a34f7bc",
-      "sport": "soccer",
-      "league": "English Premier League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/english-premier-league.svg?v=daeff50f",
-      "start_time_utc": "2026-12-21T20:00Z",
-      "name": "Aston Villa at Chelsea",
-      "short_name": "AVL @ CHE",
-      "venue": "Stamford Bridge",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "USA Net",
-        "Universo"
-      ],
-      "home_team": "Chelsea",
-      "home_team_id": "363",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "away_team": "Aston Villa",
-      "away_team_id": "362",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-    },
     {
       "id": "3fcb71460293c0",
       "sport": "soccer",
@@ -1652,7 +1582,7 @@
       "name": "Virtus Bologna Vs Real Madrid",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1673,7 +1603,7 @@
       "name": "Mansfield Town Vs Leyton Orient",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1727,29 +1657,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
     },
     {
-      "id": "fdd0516ed845e9",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-22T21:00Z",
-      "name": "UC Riverside Highlanders at UCLA Bruins",
-      "short_name": "UCR @ UCLA",
-      "venue": "Pauley Pavilion",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "B1G+"
-      ],
-      "home_team": "UCLA Bruins",
-      "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-      "away_team": "UC Riverside Highlanders",
-      "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png"
-    },
-    {
       "id": "59fc9ca03c093b",
       "sport": "basketball",
       "league": "NCAA Men's Basketball",
@@ -1771,6 +1678,29 @@
       "away_team": "Southern Miss Golden Eagles",
       "away_team_id": "2572",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png"
+    },
+    {
+      "id": "fdd0516ed845e9",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
+      "start_time_utc": "2026-12-22T21:00Z",
+      "name": "UC Riverside Highlanders at UCLA Bruins",
+      "short_name": "UCR @ UCLA",
+      "venue": "Pauley Pavilion",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "B1G+"
+      ],
+      "home_team": "UCLA Bruins",
+      "home_team_id": "26",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+      "away_team": "UC Riverside Highlanders",
+      "away_team_id": "27",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png"
     },
     {
       "id": "5f1edc2832a035",
@@ -1805,7 +1735,7 @@
       "name": "Louisiana Ragin' Cajuns at LSU Tigers",
       "short_name": "UL @ LSU",
       "venue": "Pete Maravich Assembly Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1828,7 +1758,7 @@
       "name": "Oakland Golden Grizzlies at Michigan State Spartans",
       "short_name": "OAK @ MSU",
       "venue": "Breslin Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1851,7 +1781,7 @@
       "name": "Indiana State Sycamores at Kansas Jayhawks",
       "short_name": "INST @ KU",
       "venue": "Allen Fieldhouse",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3239,7 +3169,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
       "start_time_utc": "2026-12-25T12:00:00.000Z",
       "name": "One Friday Fights vs One Friday Fight",
       "short_name": "",
@@ -3260,7 +3190,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
       "start_time_utc": "2026-12-25T12:25:00.000Z",
       "name": "One Friday Fights Vs One Friday Fights",
       "short_name": "",
