@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:01:04.476Z",
+  "generated_at": "2026-12-22T05:30:54.368Z",
   "total_upcoming": 360,
   "events": [
     {
@@ -1428,7 +1428,7 @@
       "name": "Northern Illinois Huskies at Arizona Wildcats",
       "short_name": "NIU @ ARIZ",
       "venue": "McKale Center at ALKEME Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1451,7 +1451,7 @@
       "name": "Utah Mammoth at Vancouver Canucks",
       "short_name": "UTA @ VAN",
       "venue": "Rogers Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
