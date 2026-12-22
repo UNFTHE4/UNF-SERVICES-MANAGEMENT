@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:30:49.038Z",
+  "generated_at": "2026-12-22T07:00:58.149Z",
   "total_upcoming": 357,
   "events": [
     {
@@ -1479,7 +1479,7 @@
       "name": "Denver Nuggets at LA Clippers",
       "short_name": "DEN @ LAC",
       "venue": "Intuit Dome",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1503,7 +1503,7 @@
       "name": "Clippers vs Nugget",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1524,7 +1524,7 @@
       "name": "Los Angeles Clippers Vs Denver Nuggets",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
