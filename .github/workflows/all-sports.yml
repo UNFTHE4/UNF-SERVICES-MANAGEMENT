@@ -333,7 +333,7 @@ jobs:
             return 'football';
           }
 
-          const CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
+          const CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League|T20|Trophy|Cup|League|Series|Championship)\b/i;
 
           (async () => {
             let r;
