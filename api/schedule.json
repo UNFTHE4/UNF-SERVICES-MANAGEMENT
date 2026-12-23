@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-23T18:01:20.659Z",
+  "generated_at": "2026-12-23T18:31:00.782Z",
   "total_upcoming": 434,
   "events": [
-    {
-      "id": "ed031dbaba18de",
-      "sport": "football",
-      "league": "Türkiye Kupası",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t-rkiye-kupas.svg?v=36cb3834",
-      "start_time_utc": "2026-12-22T15:30:00.000Z",
-      "name": "Başakşehir FK Vs Bursaspor",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Başakşehir FK",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/3086/image",
-      "away_team": "Bursaspor",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/3055/image"
-    },
     {
       "id": "d9b94d5bf9a063",
       "sport": "sailing",
@@ -1687,27 +1666,6 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/422063/image"
     },
     {
-      "id": "a9d858e42fcb71",
-      "sport": "soccer",
-      "league": "Greek Super League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/greek-super-league.svg?v=2e55e87f",
-      "start_time_utc": "2026-12-23T18:00Z",
-      "name": "AEK Athens at Olympiacos",
-      "short_name": "AEK @ OLY",
-      "venue": "Georgios Karaiskakis Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Olympiacos",
-      "home_team_id": "435",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-      "away_team": "AEK Athens",
-      "away_team_id": "887",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
-    },
-    {
       "id": "39fcb061678f19",
       "sport": "basketball",
       "league": "NCAA Women's Basketball",
@@ -1729,6 +1687,27 @@
       "away_team": "UConn Huskies",
       "away_team_id": "41",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+    },
+    {
+      "id": "a9d858e42fcb71",
+      "sport": "soccer",
+      "league": "Greek Super League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/greek-super-league.svg?v=2e55e87f",
+      "start_time_utc": "2026-12-23T18:00Z",
+      "name": "AEK Athens at Olympiacos",
+      "short_name": "AEK @ OLY",
+      "venue": "Georgios Karaiskakis Stadium",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Olympiacos",
+      "home_team_id": "435",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+      "away_team": "AEK Athens",
+      "away_team_id": "887",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
     },
     {
       "id": "8b057efd120ec9",
@@ -2682,6 +2661,32 @@
       "away_team": "Golden State Warriors",
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+    },
+    {
+      "id": "e812c59c6a5e8d",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
+      "start_time_utc": "2026-12-24T05:00:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "FANCODE [IND]"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
     },
     {
       "id": "c042550477e8f4",
