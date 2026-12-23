@@ -268,15 +268,15 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — NNN merge
+      # STEP 2 — GoPlay events merge (replaces NNN, no streams)
       # ---------------------------------------------------------------------
-      - name: Merge sportlive18 schedule
+      - name: Merge GoPlay events
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
           const crypto = require('crypto');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
-          const SPORTLIVE_URL = 'https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500';
+          const GOPLAY_URL = 'https://raw.githubusercontent.com/nehalDIU/goplay-events-api/refs/heads/main/event.json';
 
           const CATEGORY_POSTER = {
             football:            'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png',
@@ -332,23 +332,24 @@ jobs:
             return 'football';
           }
 
-          const NNN_CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
+          // GoPlay cricket only — franchise leagues ESPN doesn't cover
+          const CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
 
           (async () => {
             let r;
-            try { r = await fetch(SPORTLIVE_URL); } catch { return; }
-            if (!r.ok) { console.log('sportlive18 HTTP ' + r.status); return; }
-            const sl = await r.json();
+            try { r = await fetch(GOPLAY_URL); } catch { return; }
+            if (!r.ok) { console.log('GoPlay HTTP ' + r.status); return; }
+            const payload = await r.json();
+            const list = payload.events || [];
 
             const espnEvents = (data.events || []).slice();
             const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
             let added = 0, killed = 0, skippedNonFranchiseCricket = 0;
 
-            for (const m of (sl.events || [])) {
-              const title = m.match || ((m.teamA || '') + ' vs ' + (m.teamB || ''));
+            for (const m of list) {
+              const title = String(m.match || ((m.teamA || '') + ' vs ' + (m.teamB || ''))).trim();
               if (!title) continue;
 
-              // startTime is already ISO UTC
               const start = Date.parse(m.startTime);
               if (isNaN(start)) continue;
               if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
@@ -361,7 +362,7 @@ jobs:
               const tB = String(m.teamB || '').toLowerCase().replace(/[^a-z0-9]/g,'');
               const isSolo = !tA || !tB || tA === tB;
 
-              if (sport === 'cricket' && !NNN_CRICKET_ALLOW.test(`${title} ${leagueName}`)) {
+              if (sport === 'cricket' && !CRICKET_ALLOW.test(`${title} ${leagueName}`)) {
                 skippedNonFranchiseCricket++;
                 continue;
               }
@@ -389,12 +390,13 @@ jobs:
 
               data.events.push({
                 id: stableId(isSolo
-                  ? ['sportlive18-solo', title.replace(/\s+/g,' ').trim(), startIso]
-                  : ['sportlive18-dual', tA, tB, startIso]),
+                  ? ['goplay-solo', title.replace(/\s+/g,' ').trim(), startIso]
+                  : ['goplay-dual', tA, tB, startIso]),
                 sport,
                 league: leagueName,
                 league_tier: parseLeagueTier(leagueName),
-                league_logo: m.eventLogo || CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,
+                league_logo: m.eventLogo || m.categoryLogo || CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,
+                league_logo_source: m.eventLogo || m.categoryLogo || CATEGORY_POSTER[sport] || CATEGORY_POSTER.other,
                 start_time_utc: startIso,
                 name: title,
                 short_name: '',
@@ -405,8 +407,8 @@ jobs:
                   : parseAgeCategory(m.teamB) !== 'senior'
                     ? parseAgeCategory(m.teamB)
                     : parseAgeCategory(title),
-                has_video: (m.streams || []).length > 0,
-                broadcasts: m.streamNames || [],
+                has_video: !!m.hasStreams,
+                broadcasts: Array.isArray(m.streamNames) ? m.streamNames : [],
                 home_team: isSolo ? null : (m.teamA || null),
                 home_team_id: null,
                 home_logo: m.teamAFlag || null,
@@ -436,9 +438,9 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} NNN events. Killed ${killed} dupe. Skipped ${skippedNonFranchiseCricket} non-franchise cricket.`);
+            console.log(`Added ${added} GoPlay events. Killed ${killed} dupe. Skipped ${skippedNonFranchiseCricket} non-franchise cricket.`);
           })();
-          JS   
+          JS
       # ---------------------------------------------------------------------
       # STEP 2.5 — Enrich ESPN + NNN with Monirul eventName (lookup only)
       # ---------------------------------------------------------------------
