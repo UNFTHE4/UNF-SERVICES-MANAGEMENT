@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:49:11.443Z",
-  "total_upcoming": 436,
+  "generated_at": "2026-12-23T13:54:15.433Z",
+  "total_upcoming": 444,
   "events": [
     {
       "id": "72a3ce1c57273f",
@@ -1612,6 +1612,32 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/124608/image"
     },
     {
+      "id": "b2b7c252f497b8",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=fad637fe",
+      "start_time_utc": "2026-12-23T12:30:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "T SPORTS HD",
+        "FANCODE [IND]"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
+    },
+    {
       "id": "fa25686ceb36f5",
       "sport": "football",
       "league": "UAE Pro League",
@@ -2973,6 +2999,27 @@
       "away_logo": "https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/boxing.svg?v=1796755497393"
     },
     {
+      "id": "32646b926ad193",
+      "sport": "cricket",
+      "league": "T20 International",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t20-international.svg?v=e5340f5f",
+      "start_time_utc": "2026-12-24T13:30:00.000Z",
+      "name": "India vs Sri Lanka",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "India",
+      "home_team_id": null,
+      "home_logo": "https://i.ibb.co.com/WWNtBsmY/HW0-XCw-XW8-AAMxk-K.jpg",
+      "away_team": "Sri Lanka",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/lk.svg"
+    },
+    {
       "id": "18f28e39671c57",
       "sport": "football",
       "league": "NCAA - Football",
@@ -3229,6 +3276,36 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
+      "id": "703d868e924a91",
+      "sport": "cricket",
+      "league": "Trans-Tasman Trophy",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/trans-tasman-trophy.svg?v=9c29842d",
+      "start_time_utc": "2026-12-25T23:30:00.000Z",
+      "name": "Australia vs New Zealand",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "WILLOW AQ",
+        "TNT SPORTS - AQ",
+        "FANCODE AQ",
+        "TAPMAD - AQ [50 FPS]",
+        "WILLOW SPORTS AQ",
+        "TEN SPORTS HD",
+        "PTV SPORTS HD",
+        "SD STREAM"
+      ],
+      "home_team": "Australia",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/au.svg",
+      "away_team": "New Zealand",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
+    },
+    {
       "id": "98b5a24ce790bd",
       "sport": "mma",
       "league": "Friday Night SmackDown",
@@ -3397,6 +3474,34 @@
       "away_team": "Brisbane Heat",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/187736/image"
+    },
+    {
+      "id": "d8040133ac4f62",
+      "sport": "cricket",
+      "league": "Basil D'Oliveira Trophy",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/basil-d-oliveira-trophy.svg?v=39880d31",
+      "start_time_utc": "2026-12-26T08:00:00.000Z",
+      "name": "South Africa vs England",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "WILLOW - AQ",
+        "FANCODE - AQ",
+        "SKY CRICKET - AQ",
+        "WILLOW S2 - AQ",
+        "EUROSPORT EN AQ",
+        "TAPMAD - AQ"
+      ],
+      "home_team": "South Africa",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/za.svg",
+      "away_team": "England",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
     },
     {
       "id": "43f2ead350c781",
@@ -5461,6 +5566,27 @@
       "away_team": "Sint-Truidense",
       "away_team_id": "936",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+    },
+    {
+      "id": "3fde6a22d904b2",
+      "sport": "cricket",
+      "league": "T20 International",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t20-international.svg?v=e5340f5f",
+      "start_time_utc": "2026-12-27T13:30:00.000Z",
+      "name": "India vs Sri Lanka",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "India",
+      "home_team_id": null,
+      "home_logo": "https://i.ibb.co.com/WWNtBsmY/HW0-XCw-XW8-AAMxk-K.jpg",
+      "away_team": "Sri Lanka",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/lk.svg"
     },
     {
       "id": "85f15783e3068e",
@@ -9488,6 +9614,50 @@
       "away_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image"
     },
     {
+      "id": "3acc2294355f7f",
+      "sport": "cricket",
+      "league": "Afghanistan Premier League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/afghanistan-premier-league.svg?v=c9dd01a7",
+      "start_time_utc": "2027-01-07T15:30:00.000Z",
+      "name": "Akcel United Kabul vs Kandahar Warriors",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "PlayZ TV Live"
+      ],
+      "home_team": "Akcel United Kabul",
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+      "away_team": "Kandahar Warriors",
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10"
+    },
+    {
+      "id": "af7a0bdab5c917",
+      "sport": "cricket",
+      "league": "Women's Premier League",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/women-s-premier-league.svg?v=2639ba05",
+      "start_time_utc": "2027-01-14T14:00:00.000Z",
+      "name": "Royal Challengers Bengaluru vs Mumbai Indians",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Royal Challengers Bengaluru",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/463895/image",
+      "away_team": "Mumbai Indians",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/463894/image"
+    },
+    {
       "id": "90d9699306907d",
       "sport": "football",
       "league": "NCAA - Football",
@@ -9533,6 +9703,27 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_Football.png"
+    },
+    {
+      "id": "fed9740ee07ef4",
+      "sport": "cricket",
+      "league": "Women's Premier League",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/women-s-premier-league.svg?v=2639ba05",
+      "start_time_utc": "2027-01-16T14:00:00.000Z",
+      "name": "Delhi Capitals vs Royal Challengers Bengaluru",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Delhi Capitals",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/463896/image",
+      "away_team": "Royal Challengers Bengaluru",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/463895/image"
     },
     {
       "id": "f17d07ba19a0d6",
@@ -9720,7 +9911,6 @@
       "has_video": true,
       "broadcasts": [
         "FUBO SPORTS - AQ",
-        "HD SERVER",
         "HD SERVER",
         "SD STREAM"
       ],
