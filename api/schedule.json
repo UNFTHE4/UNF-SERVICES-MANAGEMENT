@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-23T00:30:55.890Z",
-  "total_upcoming": 414,
+  "generated_at": "2026-12-23T01:01:09.093Z",
+  "total_upcoming": 413,
   "events": [
-    {
-      "id": "ca621bc5c2d6a6",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-21T22:00Z",
-      "name": "Milwaukee Panthers at Vanderbilt Commodores",
-      "short_name": "MILW @ VAN",
-      "venue": "Memorial Gymnasium (TN)",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Vanderbilt Commodores",
-      "home_team_id": "238",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-      "away_team": "Milwaukee Panthers",
-      "away_team_id": "270",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png"
-    },
     {
       "id": "f72d5f8e1bc16f",
       "sport": "basketball",
@@ -3148,7 +3125,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
       "start_time_utc": "2026-12-25T12:00:00.000Z",
       "name": "One Friday Fights vs One Friday Fight",
       "short_name": "",
@@ -3169,7 +3146,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
       "start_time_utc": "2026-12-25T12:25:00.000Z",
       "name": "One Friday Fights Vs One Friday Fights",
       "short_name": "",
