@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:01:09.093Z",
+  "generated_at": "2026-12-23T01:30:59.920Z",
   "total_upcoming": 413,
   "events": [
     {
@@ -1668,7 +1668,7 @@
       "name": "Toledo Rockets at Georgia Southern Eagles",
       "short_name": "TOL VS GASO",
       "venue": "Acrisure Bounce House",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3472,8 +3472,10 @@
       "venue": "Villa Park",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "USA Net"
+      ],
       "home_team": "Aston Villa",
       "home_team_id": "362",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
@@ -4543,8 +4545,12 @@
       "venue": "St. James' Park",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "NBC",
+        "Tele",
+        "Universo"
+      ],
       "home_team": "Newcastle United",
       "home_team_id": "361",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
