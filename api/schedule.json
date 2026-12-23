@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:01:00.935Z",
+  "generated_at": "2026-12-23T19:31:03.403Z",
   "total_upcoming": 433,
   "events": [
     {
@@ -1528,7 +1528,7 @@
       "name": "Al-Ahli vs Al-Nassr",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1549,7 +1549,7 @@
       "name": "Alanyaspor vs 1461 Trabzon",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1742,7 +1742,7 @@
       "name": "EA7 Emporio Armani Milano vs Paris Basketball",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [],
