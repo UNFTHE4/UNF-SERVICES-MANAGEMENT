@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:01:00.543Z",
+  "generated_at": "2026-12-23T13:17:13.438Z",
   "total_upcoming": 432,
   "events": [
     {
@@ -1516,7 +1516,7 @@
       "name": "Bandırmaspor vs Gençlerbirliği",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -6544,7 +6544,7 @@
       "name": "Macarthur FC at Sydney FC",
       "short_name": "MAC @ SYD",
       "venue": "Allianz Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -7351,7 +7351,7 @@
       "name": "Wellington Phoenix at Melbourne Victory",
       "short_name": "WEL @ MBV",
       "venue": "Melbourne Rectangular Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
