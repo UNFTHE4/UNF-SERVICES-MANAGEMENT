@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:01:01.199Z",
+  "generated_at": "2026-12-23T00:30:55.890Z",
   "total_upcoming": 414,
   "events": [
     {
@@ -1645,7 +1645,7 @@
       "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
       "short_name": "USM VS MISS",
       "venue": "Mississippi Coast Coliseum",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1668,7 +1668,7 @@
       "name": "UC Riverside Highlanders at UCLA Bruins",
       "short_name": "UCR @ UCLA",
       "venue": "Pauley Pavilion",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
