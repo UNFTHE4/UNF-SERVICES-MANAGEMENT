@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:31:16.354Z",
+  "generated_at": "2026-12-23T13:01:00.543Z",
   "total_upcoming": 432,
   "events": [
     {
@@ -1684,7 +1684,7 @@
       "name": "Darts vs Darts",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
