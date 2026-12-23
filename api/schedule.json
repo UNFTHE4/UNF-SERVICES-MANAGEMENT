@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:01:12.793Z",
+  "generated_at": "2026-12-23T23:30:57.373Z",
   "total_upcoming": 416,
   "events": [
     {
@@ -1316,7 +1316,7 @@
       "name": "Georgetown Hoyas at UConn Huskies",
       "short_name": "GTWN @ CONN",
       "venue": "PeoplesBank Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
