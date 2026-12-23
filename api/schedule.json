@@ -1,49 +1,7 @@
 {
-  "generated_at": "2026-12-23T15:01:16.923Z",
-  "total_upcoming": 442,
+  "generated_at": "2026-12-23T15:31:00.597Z",
+  "total_upcoming": 440,
   "events": [
-    {
-      "id": "471753490283ee",
-      "sport": "football",
-      "league": "CYCLING EVENTO",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/cycling-evento.svg?v=b1689cf0",
-      "start_time_utc": "2026-12-22T12:30:00.000Z",
-      "name": "CYCLING EVENTO Vs CYCLING EVENTO",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1vaixfJa-lFwIUiknNdDwDqoj4d1IVTk2dMldB5TkAg&s=10"
-    },
-    {
-      "id": "ddfd3f67975cb9",
-      "sport": "football",
-      "league": "DARTS PDC",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-pdc.svg?v=b3888988",
-      "start_time_utc": "2026-12-22T12:30:00.000Z",
-      "name": "DARTS PDC Vs DARTS PDC",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image"
-    },
     {
       "id": "ba33d02d54a421",
       "sport": "cricket",
@@ -1537,7 +1495,7 @@
       "name": "Sivasspor vs Samsunspor",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1558,7 +1516,7 @@
       "name": "Hong Kong Eastern Long Lions vs Ryukyu Golden Kings",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1579,7 +1537,7 @@
       "name": "D3 Trophy T20",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -4383,7 +4341,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ABC"
+        "ABC",
+        "ERADM"
       ],
       "home_team": "Northwestern Wildcats",
       "home_team_id": "77",
@@ -5033,7 +4992,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ABC"
+        "ABC",
+        "ERADM"
       ],
       "home_team": "UCF Knights",
       "home_team_id": "2116",
