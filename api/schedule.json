@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:00:58.998Z",
+  "generated_at": "2026-12-23T12:31:16.354Z",
   "total_upcoming": 432,
   "events": [
     {
@@ -1495,7 +1495,7 @@
       "name": "Melbourne United vs Cairns Taipans",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
