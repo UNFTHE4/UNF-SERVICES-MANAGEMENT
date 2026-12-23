@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:30:59.920Z",
+  "generated_at": "2026-12-23T02:01:01.969Z",
   "total_upcoming": 413,
   "events": [
     {
@@ -3125,7 +3125,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
       "start_time_utc": "2026-12-25T12:00:00.000Z",
       "name": "One Friday Fights vs One Friday Fight",
       "short_name": "",
@@ -3146,7 +3146,7 @@
       "sport": "mma",
       "league": "One Friday Fights",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=819bf380",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights.svg?v=657b517f",
       "start_time_utc": "2026-12-25T12:25:00.000Z",
       "name": "One Friday Fights Vs One Friday Fights",
       "short_name": "",
@@ -3474,6 +3474,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "Universo",
         "USA Net"
       ],
       "home_team": "Aston Villa",
@@ -3560,8 +3561,11 @@
       "venue": "Hill Dickinson Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "USA Net",
+        "Universo"
+      ],
       "home_team": "Everton",
       "home_team_id": "368",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
@@ -3581,8 +3585,10 @@
       "venue": "Craven Cottage",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "Peacock"
+      ],
       "home_team": "Fulham",
       "home_team_id": "370",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
@@ -3602,8 +3608,10 @@
       "venue": "Portman Road",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "Peacock"
+      ],
       "home_team": "Ipswich Town",
       "home_team_id": "373",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
@@ -3623,8 +3631,10 @@
       "venue": "Tottenham Hotspur Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "Peacock"
+      ],
       "home_team": "Tottenham Hotspur",
       "home_team_id": "367",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
@@ -4370,8 +4380,12 @@
       "venue": "The MKM Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "NBC",
+        "Universo",
+        "Tele"
+      ],
       "home_team": "Hull City",
       "home_team_id": "306",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -5322,8 +5336,11 @@
       "venue": "Coventry Building Society Arena",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "USA Net",
+        "Tele"
+      ],
       "home_team": "Coventry City",
       "home_team_id": "388",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
@@ -5553,8 +5570,11 @@
       "venue": "Old Trafford",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "USA Net",
+        "Tele"
+      ],
       "home_team": "Manchester United",
       "home_team_id": "360",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
@@ -5798,8 +5818,11 @@
       "venue": "Selhurst Park",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "NBC",
+        "Tele"
+      ],
       "home_team": "Crystal Palace",
       "home_team_id": "384",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
@@ -7453,8 +7476,10 @@
       "venue": "The MKM Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "Peacock"
+      ],
       "home_team": "Hull City",
       "home_team_id": "306",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
@@ -7474,8 +7499,10 @@
       "venue": "Tottenham Hotspur Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "Peacock"
+      ],
       "home_team": "Tottenham Hotspur",
       "home_team_id": "367",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
@@ -7749,8 +7776,11 @@
       "venue": "Hill Dickinson Stadium",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "USA Net",
+        "Universo"
+      ],
       "home_team": "Everton",
       "home_team_id": "368",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
