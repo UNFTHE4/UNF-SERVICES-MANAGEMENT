@@ -22,7 +22,7 @@ jobs:
         with: { node-version: '20' }
 
       # ---------------------------------------------------------------------
-      # STEP 1 — ESPN fetch
+      # STEP 1 — ESPN fetch (Primary / Major source)
       # ---------------------------------------------------------------------
       - name: Fetch Upcoming Games (ESPN)
         run: |
@@ -169,6 +169,7 @@ jobs:
                     league: leagueName,
                     league_tier: parseLeagueTier(leagueName),
                     league_logo: leagueLogo,
+                    league_logo_source: leagueLogo,
                     start_time_utc: when,
                     name: ev.name,
                     short_name: ev.shortName,
@@ -224,7 +225,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 1.5 — Preserve recently finished (tagged so dedupe prefers fresh data)
+      # STEP 1.5 — Preserve recently finished
       # ---------------------------------------------------------------------
       - name: Preserve Recently Finished Events (24h)
         run: |
@@ -268,7 +269,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2 — GoPlay events merge (replaces NNN, no streams)
+      # STEP 2 — GoPlay merge (Secondary source, no streams)
       # ---------------------------------------------------------------------
       - name: Merge GoPlay events
         run: |
@@ -332,7 +333,6 @@ jobs:
             return 'football';
           }
 
-          // GoPlay cricket only — franchise leagues ESPN doesn't cover
           const CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
 
           (async () => {
@@ -342,8 +342,6 @@ jobs:
             const payload = await r.json();
             const list = payload.events || [];
 
-            const espnEvents = (data.events || []).slice();
-            const sportKey = s => { s = String(s || '').toLowerCase(); if (s === 'racing') return 'motorsport'; if (s === 'soccer') return 'football'; return s; };
             let added = 0, killed = 0, skippedNonFranchiseCricket = 0;
 
             for (const m of list) {
@@ -367,6 +365,7 @@ jobs:
                 continue;
               }
 
+              // Instant kill on exact match at insert time
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -379,12 +378,6 @@ jobs:
                 });
                 if (dupe) { killed++; continue; }
               }
-
-              const espnCovers = espnEvents.some(e =>
-                sportKey(e.sport) === sport &&
-                Math.abs(new Date(e.start_time_utc).getTime() - start) < 24 * 60 * 60 * 1000
-              );
-              if (espnCovers) { killed++; continue; }
 
               const status = (m.status === 'live' || m.isLive) ? 'LIVE' : 'SCHEDULED';
 
@@ -441,8 +434,9 @@ jobs:
             console.log(`Added ${added} GoPlay events. Killed ${killed} dupe. Skipped ${skippedNonFranchiseCricket} non-franchise cricket.`);
           })();
           JS
+
       # ---------------------------------------------------------------------
-      # STEP 2.5 — Enrich ESPN + NNN with Monirul eventName (lookup only)
+      # STEP 2.5 — Enrich ESPN + GoPlay with Monirul eventName (lookup only)
       # ---------------------------------------------------------------------
       - name: Enrich events with Monirul eventName
         run: |
@@ -530,7 +524,7 @@ jobs:
               if (e.source === 'espn' && !GENERIC.has(e.league)) { skipped++; continue; }
 
               e.league = hit.eventName;
-              if (hit.logo && !e.league_logo) e.league_logo = hit.logo;
+              if (hit.logo && !e.league_logo) { e.league_logo = hit.logo; e.league_logo_source = hit.logo; }
               enriched++;
               console.log(`🏷  ${e.name} → "${hit.eventName}" (${e.source})`);
             }
@@ -543,7 +537,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.6 — Add Monirul-only events
+      # STEP 2.6 — Add Monirul-only events (fallback 3rd source)
       # ---------------------------------------------------------------------
       - name: Add Monirul-only events
         run: |
@@ -620,7 +614,6 @@ jobs:
             return 'football';
           }
 
-          // Monirul cricket only — franchise leagues ESPN doesn't cover
           const MONIRUL_CRICKET_ALLOW = /\b(IPL|Indian\s*Premier\s*League|BBL|Big\s*Bash|PSL|Pakistan\s*Super\s*League|CPL|Caribbean\s*Premier\s*League|ILT20|ILT\s*T20|SA20|The\s*Hundred|LPL|Lanka\s*Premier\s*League|BPL|Bangladesh\s*Premier\s*League|MLC|Major\s*League\s*Cricket|Super\s*Smash|T20\s*Blast|Vitality\s*Blast|Abu\s*Dhabi\s*T10|T10\s*League)\b/i;
 
           (async () => {
@@ -647,13 +640,11 @@ jobs:
               const sport = mapSport(m.Category);
               const leagueName = info.eventName || m.Category || 'Other';
 
-              // Monirul cricket — only take franchise leagues ESPN doesn't cover.
               if (sport === 'cricket' && !MONIRUL_CRICKET_ALLOW.test(`${title} ${leagueName}`)) {
                 skippedNonFranchiseCricket++;
                 continue;
               }
 
-              // INSTANT KILL — if anything matches, skip. No override.
               if (!isSoloM) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -668,6 +659,7 @@ jobs:
               }
 
               const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
+              const logoUrl = info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null;
 
               data.events.push({
                 id: stableId(isSoloM
@@ -676,7 +668,8 @@ jobs:
                 sport,
                 league: leagueName,
                 league_tier: parseLeagueTier(leagueName),
-                league_logo: info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null,
+                league_logo: logoUrl,
+                league_logo_source: logoUrl,
                 start_time_utc: startIso,
                 name: title,
                 short_name: '',
@@ -709,13 +702,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 2.7 — MASTER DEDUPE (replaces old safety net)
-      #   0. same id
-      #   1. same match (team pair, any home/away order, fuzzy names, same age group, time window)
-      #   2. placeholder / solo events ("ISL vs ISL", no teams) shadowed by a real match
-      #      or by a higher-priority solo event in the same league/sport/time
-      #   Winner = has real teams > source (espn > sportlive18 > monirul) > fresh > longer name
-      #   Loser's longer league name, venue and broadcasts are merged into the winner.
+      # STEP 2.7 — MASTER DEDUPE (3-pass, kills all duplicates, ESPN wins)
       # ---------------------------------------------------------------------
       - name: Master dedupe (kill all duplicates)
         run: |
@@ -738,7 +725,6 @@ jobs:
             return s;
           };
 
-          // ---------- team name normalisation ----------
           const TEAM_STOP = /\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|fk|sk|bk|club|de|of|the)\b/g;
           const ABBREV = {
             'sa': 'southafrica', 'eng': 'england', 'aus': 'australia', 'nz': 'newzealand',
@@ -788,7 +774,6 @@ jobs:
           const isPlaceholder = e =>
             !hasTeams(e) || /^\s*(.{2,40}?)\s+vs\.?\s+\1\s*$/i.test(String(e.name || ''));
 
-          // ---------- league canonicalisation (ISL -> Indian Super League) ----------
           const LEAGUE_STOP = new Set(['the', 'of', 'de', 'la', 'el', 'and']);
           const initials = name => strip(name).split(/[^a-z0-9]+/)
             .filter(w => w && !LEAGUE_STOP.has(w)).map(w => w[0]).join('');
@@ -820,7 +805,6 @@ jobs:
             return s.length >= 5 && l.includes(s);
           }
 
-          // ---------- scoring + merge ----------
           const score = e =>
             (hasTeams(e) ? 1e6 : 0) + rank(e) * 1e3 + (e._preserved ? 0 : 500) +
             Math.min(String(e.name || '').length, 400) / 1000;
@@ -832,9 +816,9 @@ jobs:
             const b = Array.from(new Set([...(w.broadcasts || []), ...(l.broadcasts || [])]));
             w.broadcasts = b;
             w.has_video = b.length > 0;
+            if (!w.league_logo_source && l.league_logo_source) w.league_logo_source = l.league_logo_source;
           }
 
-          // ---------- PASS 0: identical ids ----------
           const byId = new Map();
           let idDrops = 0;
           for (const e of events) {
@@ -852,7 +836,6 @@ jobs:
           }));
           const dropped = new Set();
 
-          // ---------- PASS 1: same match, different source / id ----------
           const WIDE = 12 * 60 * 60 * 1000;
           const ONE_H = 60 * 60 * 1000;
           let pairDrops = 0;
@@ -865,7 +848,6 @@ jobs:
                            (teamEq(P[i].h, P[j].a) && teamEq(P[i].a, P[j].h));
               if (!same) continue;
               const ei = P[i].e, ej = P[j].e;
-              // two fresh ESPN rows 1h+ apart are real separate games (doubleheaders)
               const bothFreshEspn = ei.source === 'espn' && ej.source === 'espn' && !ei._preserved && !ej._preserved;
               if (bothFreshEspn && Math.abs(P[j].t - P[i].t) >= ONE_H) continue;
 
@@ -878,7 +860,6 @@ jobs:
             }
           }
 
-          // ---------- PASS 2: placeholder / solo duplicates ----------
           const GEN_WORDS = new Set(['vs','live','cup','league','championship','championships','grand','prix','match','final','finals','round','series','tour','the','open','stream','sports','game','games','day','week','quarter','semi']);
           const tok = s => new Set(strip(s).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !GEN_WORDS.has(w)));
           const overlap = (a, b) => { for (const w of a) if (b.has(w)) return true; return false; };
@@ -1005,7 +986,7 @@ jobs:
               }
               if (e.league) {
                 const lKey = normalize(e.league);
-                if (teamMap[lKey]) { e.league_logo = teamMap[lKey]; updated++; }
+                if (teamMap[lKey]) { e.league_logo = teamMap[lKey]; e.league_logo_source = teamMap[lKey]; updated++; }
               }
             }
 
@@ -1015,7 +996,7 @@ jobs:
           JS
 
       # ---------------------------------------------------------------------
-      # STEP 5 — Cover images (logo in middle only)
+      # STEP 5 — Cover images (logo in middle only, no inception)
       # ---------------------------------------------------------------------
       - name: Generate league cover images
         run: |
@@ -1044,7 +1025,6 @@ jobs:
             }[c]));
           }
 
-          // Hard block: anything that is a cover we generated
           function isCoverUrl(u) {
             if (!u) return false;
             return /\/api\/covers\/[^/]+\.svg/i.test(String(u));
@@ -1191,7 +1171,7 @@ jobs:
             console.log(`✅ Wrote ${Object.keys(map).length} covers. Filled ${filled} missing posters.`);
           })();
           JS
-          
+
       # ---------------------------------------------------------------------
       # STEP 6 — Save snapshot, strip internal fields, commit
       # ---------------------------------------------------------------------
@@ -1203,7 +1183,7 @@ jobs:
           const fs = require('fs');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
 
-          const INTERNAL_FIELDS = ['source', 'first_seen_utc', 'duration_min', '_preserved'];
+          const INTERNAL_FIELDS = ['source', 'first_seen_utc', 'duration_min', '_preserved', 'league_logo_source'];
 
           for (const e of (data.events || [])) {
             for (const f of INTERNAL_FIELDS) delete e[f];
@@ -1217,7 +1197,7 @@ jobs:
           git config user.email "action@github.com"
           git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
           git diff --staged --quiet || (
-            git commit -m "auto: clean public schedule + covers (ESPN international + NNN/Monirul franchise cricket)" &&
+            git commit -m "auto: clean public schedule + covers (ESPN + GoPlay + Monirul, no dupes)" &&
             for i in 1 2 3; do
               git pull --rebase origin main && git push && break
               echo "retry $i"; sleep 5
