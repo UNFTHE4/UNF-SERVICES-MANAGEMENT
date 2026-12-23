@@ -276,7 +276,7 @@ jobs:
           const fs = require('fs');
           const crypto = require('crypto');
           const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
-          const SPORTLIVE_URL = 'https://raw.githubusercontent.com/sportlive18/NNN/refs/heads/main/sports.json';
+          const SPORTLIVE_URL = 'https://raw.githubusercontent.com/nehalDIU/goplay-events-api/refs/heads/main/event.json';
           const SOURCE_TZ = 'Asia/Dhaka';
 
           const CATEGORY_POSTER = {
