@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:30:53.121Z",
+  "generated_at": "2026-12-23T09:41:48.612Z",
   "total_upcoming": 430,
   "events": [
     {
@@ -5555,12 +5555,12 @@
       "sport": "soccer",
       "league": "AFC Champions League Elite",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/afc-champions-league-elite.svg?v=c0fce382",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/afc-champions-league-elite.svg?v=5c9a9c9d",
       "start_time_utc": "2026-12-27T16:00Z",
       "name": "Al Wasl at Al Nassr",
       "short_name": "WAS @ NSR",
       "venue": "Al-Awwal Park",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
