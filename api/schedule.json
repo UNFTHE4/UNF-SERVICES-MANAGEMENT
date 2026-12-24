@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:31:01.659Z",
-  "total_upcoming": 405,
+  "generated_at": "2026-12-24T23:01:00.411Z",
+  "total_upcoming": 404,
   "events": [
-    {
-      "id": "03799b6bc3b650",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-23T20:00Z",
-      "name": "Georgetown Hoyas at UConn Huskies",
-      "short_name": "GTWN @ CONN",
-      "venue": "PeoplesBank Arena",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBCSN"
-      ],
-      "home_team": "UConn Huskies",
-      "home_team_id": "41",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-      "away_team": "Georgetown Hoyas",
-      "away_team_id": "46",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png"
-    },
     {
       "id": "c8d2994254e0fd",
       "sport": "football",
