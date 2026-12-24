@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-24T02:03:59.938Z",
-  "total_upcoming": 449,
+  "generated_at": "2026-12-24T02:31:03.051Z",
+  "total_upcoming": 448,
   "events": [
-    {
-      "id": "025106b0b4cbb8",
-      "sport": "basketball",
-      "league": "NCAA Men's Division I",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-division-i.svg?v=9f2566de",
-      "start_time_utc": "2026-12-22T23:30:00.000Z",
-      "name": "Villanova Wildcats Vs Providence Friars",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Villanova Wildcats",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/34618/image",
-      "away_team": "Providence Friars",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/87350/image"
-    },
     {
       "id": "0a71a47eed175a",
       "sport": "basketball",
