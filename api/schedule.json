@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:01:10.931Z",
-  "total_upcoming": 406,
+  "generated_at": "2026-12-24T22:31:01.659Z",
+  "total_upcoming": 405,
   "events": [
-    {
-      "id": "c9a5a8c927172d",
-      "sport": "basketball",
-      "league": "Euroleague",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/euroleague.svg?v=0755b344",
-      "start_time_utc": "2026-12-23T19:30:00.000Z",
-      "name": "EA7 Emporio Armani Milano vs Paris Basketball",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [],
-      "home_team": "EA7 Emporio Armani Milano",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/3580/image",
-      "away_team": "Paris Basketball",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/295374/image"
-    },
     {
       "id": "03799b6bc3b650",
       "sport": "basketball",
