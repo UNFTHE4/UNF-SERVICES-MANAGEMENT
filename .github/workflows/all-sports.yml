@@ -253,7 +253,11 @@ jobs:
             if (currentIds.has(old.id)) continue;
             const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
             if (now - endGuess > CUTOFF) continue;
-            if (old.status === 'LIVE') {
+            if (old.source === 'monirul') {
+              // Monirul status is not trusted — don't force FINISHED
+              data.events.push({ ...old, _preserved: true });
+              preserved++;
+            } else if (old.status === 'LIVE') {
               data.events.push({ ...old, status: 'LIVE', _preserved: true });
               preserved++;
             } else if (endGuess < now - 10 * 60 * 1000) {
@@ -354,7 +358,7 @@ jobs:
               const start = Date.parse(m.startTime);
               if (isNaN(start)) continue;
 
-              // Never drop a LIVE event, even if it started >24h ago (open-ended / long matches)
+              // Never drop a LIVE event, even if it started >24h ago
               if (!m.isLive && start < Date.now() - 24 * 60 * 60 * 1000) continue;
 
               const startIso = new Date(start).toISOString();
@@ -661,7 +665,23 @@ jobs:
                 if (dupe) { killed++; continue; }
               }
 
-              const status = String(m.status||'').toUpperCase() === 'LIVE' ? 'LIVE' : 'SCHEDULED';
+              // Duration for cricket (T20 4h, ODI 8h, Test 5d, else 4h)
+              let duration_min = 180;
+              if (sport === 'cricket') {
+                const s = `${title} ${leagueName}`.toLowerCase();
+                if (/\btest\b/.test(s)) duration_min = 5 * 24 * 60;
+                else if (/\bodi\b|\bone[\s-]?day\b/.test(s)) duration_min = 8 * 60;
+                else if (/\bt20\b|\bt20i\b|\bt10\b/.test(s)) duration_min = 4 * 60;
+                else duration_min = 4 * 60;
+              }
+
+              // Monirul status is not trusted — compute from time + duration
+              const nowMs = Date.now();
+              const durMs = duration_min * 60000;
+              let status = 'SCHEDULED';
+              if (nowMs >= start && nowMs < start + durMs) status = 'LIVE';
+              else if (nowMs >= start + durMs) status = 'FINISHED';
+
               const logoUrl = info.event_logo ? info.event_logo.replace(/^http:\/\//,'https://') : null;
 
               data.events.push({
@@ -678,6 +698,7 @@ jobs:
                 short_name: '',
                 venue: '',
                 status,
+                duration_min,
                 age_category: parseAgeCategory(info.teamA) !== 'senior'
                   ? parseAgeCategory(info.teamA)
                   : parseAgeCategory(info.teamB) !== 'senior'
@@ -808,9 +829,12 @@ jobs:
             return s.length >= 5 && l.includes(s);
           }
 
-          const score = e =>
-            (hasTeams(e) ? 1e6 : 0) + rank(e) * 1e3 + (e._preserved ? 0 : 500) +
-            Math.min(String(e.name || '').length, 400) / 1000;
+          const score = e => {
+            let s = (hasTeams(e) ? 1e6 : 0) + rank(e) * 1e3 + (e._preserved ? 0 : 500) +
+                    Math.min(String(e.name || '').length, 400) / 1000;
+            if (e.source === 'monirul' && e.status === 'FINISHED') s -= 50000;
+            return s;
+          };
 
           function absorb(w, l) {
             if (l.league && w.league && l.league.length > w.league.length && leagueMatch(l.league, w.league)) w.league = l.league;
@@ -821,6 +845,7 @@ jobs:
             w.has_video = b.length > 0;
             if (!w.league_logo_source && l.league_logo_source) w.league_logo_source = l.league_logo_source;
             if (!w.duration_min && l.duration_min) w.duration_min = l.duration_min;
+            // LIVE always beats FINISHED, regardless of source
             if (l.status === 'LIVE' && w.status !== 'LIVE') w.status = 'LIVE';
           }
 
@@ -868,7 +893,7 @@ jobs:
           const GEN_WORDS = new Set(['vs','live','cup','league','championship','championships','grand','prix','match','final','finals','round','series','tour','the','open','stream','sports','game','games','day','week','quarter','semi']);
           const tok = s => new Set(strip(s).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !GEN_WORDS.has(w)));
           const overlap = (a, b) => { for (const w of a) if (b.has(w)) return true; return false; };
-          const FOUR_H = 4 * 60 * 60 * 1000;
+          const TWELVE_H = 12 * 60 * 60 * 1000;
 
           const cands = P.map((p, i) => i)
             .filter(i => !dropped.has(i) && P[i].e.source !== 'espn' && isPlaceholder(P[i].e))
@@ -881,7 +906,7 @@ jobs:
             for (let j = 0; j < P.length; j++) {
               if (j === i || dropped.has(j)) continue;
               if (P[j].sport !== P[i].sport) continue;
-              if (Math.abs(P[j].t - P[i].t) >= FOUR_H) continue;
+              if (Math.abs(P[j].t - P[i].t) >= TWELVE_H) continue;
               const o = P[j].e;
               const oReal = P[j].teams && !isPlaceholder(o);
               const qualifies = oReal || rank(o) > rank(s) ||
