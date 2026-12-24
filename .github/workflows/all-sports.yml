@@ -253,7 +253,10 @@ jobs:
             if (currentIds.has(old.id)) continue;
             const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
             if (now - endGuess > CUTOFF) continue;
-            if (endGuess < now - 10 * 60 * 1000) {
+            if (old.status === 'LIVE') {
+              data.events.push({ ...old, status: 'LIVE', _preserved: true });
+              preserved++;
+            } else if (endGuess < now - 10 * 60 * 1000) {
               data.events.push({ ...old, status: 'FINISHED', _preserved: true });
               preserved++;
             } else {
@@ -350,7 +353,9 @@ jobs:
 
               const start = Date.parse(m.startTime);
               if (isNaN(start)) continue;
-              if (start < Date.now() - 24 * 60 * 60 * 1000) continue;
+
+              // Never drop a LIVE event, even if it started >24h ago (open-ended / long matches)
+              if (!m.isLive && start < Date.now() - 24 * 60 * 60 * 1000) continue;
 
               const startIso = new Date(start).toISOString();
               const sport = sportFromCategory(m.category);
@@ -365,6 +370,7 @@ jobs:
                 continue;
               }
 
+              // Instant kill on exact match at insert time (dual events only)
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -814,6 +820,8 @@ jobs:
             w.broadcasts = b;
             w.has_video = b.length > 0;
             if (!w.league_logo_source && l.league_logo_source) w.league_logo_source = l.league_logo_source;
+            if (!w.duration_min && l.duration_min) w.duration_min = l.duration_min;
+            if (l.status === 'LIVE' && w.status !== 'LIVE') w.status = 'LIVE';
           }
 
           const byId = new Map();
