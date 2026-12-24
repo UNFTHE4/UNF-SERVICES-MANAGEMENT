@@ -365,7 +365,6 @@ jobs:
                 continue;
               }
 
-              // Instant kill on exact match at insert time
               if (!isSolo) {
                 const pair = [tA, tB].sort().join('|');
                 const dupe = data.events.find(e => {
@@ -380,7 +379,6 @@ jobs:
               }
 
               let duration_min = 180;
-              duration_min,
               if (sport === 'cricket') {
                 const s = `${title} ${leagueName}`.toLowerCase();
                 if (/\btest\b/.test(s)) duration_min = 5 * 24 * 60;
@@ -388,6 +386,7 @@ jobs:
                 else if (/\bt20\b|\bt20i\b|\bt10\b/.test(s)) duration_min = 4 * 60;
                 else duration_min = 4 * 60;
               }
+
               let status = 'SCHEDULED';
               if (m.status === 'live' || m.isLive) status = 'LIVE';
               else if (m.status === 'ended') status = 'FINISHED';
@@ -406,6 +405,7 @@ jobs:
                 short_name: '',
                 venue: '',
                 status,
+                duration_min,
                 age_category: parseAgeCategory(m.teamA) !== 'senior'
                   ? parseAgeCategory(m.teamA)
                   : parseAgeCategory(m.teamB) !== 'senior'
