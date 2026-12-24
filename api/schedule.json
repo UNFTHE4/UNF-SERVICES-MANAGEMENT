@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-12-24T04:31:04.312Z",
-  "total_upcoming": 431,
+  "generated_at": "2026-12-24T05:01:00.935Z",
+  "total_upcoming": 429,
   "events": [
-    {
-      "id": "6a17fc87c157ec",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-23T02:00Z",
-      "name": "La Salle Explorers at BYU Cougars",
-      "short_name": "LAS @ BYU",
-      "venue": "Marriott Center",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "BYU Cougars",
-      "home_team_id": "252",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-      "away_team": "La Salle Explorers",
-      "away_team_id": "2325",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png"
-    },
-    {
-      "id": "0af968dac52fcc",
-      "sport": "football",
-      "league": "Liga MX, Apertura Women's",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/liga-mx-apertura-women-s.svg?v=72ba2997",
-      "start_time_utc": "2026-12-23T02:00:00.000Z",
-      "name": "CF América W Vs Monterrey W",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "CF América W",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/1939/image",
-      "away_team": "Monterrey W",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/274540/image"
-    },
     {
       "id": "9e8169e48fd3a5",
       "sport": "hockey",
@@ -1625,7 +1581,7 @@
       "name": "D3 Trophy T20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
