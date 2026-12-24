@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-12-24T20:30:52.768Z",
-  "total_upcoming": 410,
+  "generated_at": "2026-12-24T21:00:59.570Z",
+  "total_upcoming": 408,
   "events": [
-    {
-      "id": "39fcb061678f19",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-23T18:00Z",
-      "name": "UConn Huskies at Villanova Wildcats",
-      "short_name": "CONN @ VILL",
-      "venue": "Finneran Pavilion",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBCSN"
-      ],
-      "home_team": "Villanova Wildcats",
-      "home_team_id": "222",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
-      "away_team": "UConn Huskies",
-      "away_team_id": "41",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
-    },
-    {
-      "id": "a9d858e42fcb71",
-      "sport": "soccer",
-      "league": "Greek Super League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/greek-super-league.svg?v=2e55e87f",
-      "start_time_utc": "2026-12-23T18:00Z",
-      "name": "AEK Athens at Olympiacos",
-      "short_name": "AEK @ OLY",
-      "venue": "Georgios Karaiskakis Stadium",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Olympiacos",
-      "home_team_id": "435",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-      "away_team": "AEK Athens",
-      "away_team_id": "887",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
-    },
     {
       "id": "8b057efd120ec9",
       "sport": "football",
