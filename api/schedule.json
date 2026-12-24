@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-24T16:41:07.154Z",
+  "generated_at": "2026-12-24T17:00:55.357Z",
   "total_upcoming": 413,
   "events": [
-    {
-      "id": "573ad438b642ed",
-      "sport": "football",
-      "league": "Türkiye Kupası",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t-rkiye-kupas.svg?v=36cb3834",
-      "start_time_utc": "2026-12-23T14:00:00.000Z",
-      "name": "Karagümrük vs Rizespor",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Karagümrük",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/4954/image",
-      "away_team": "Rizespor",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/3064/image"
-    },
     {
       "id": "7275b6340193e4",
       "sport": "football",
@@ -1538,6 +1517,32 @@
       "away_team": "Peshawar Markhors",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/1326866/image"
+    },
+    {
+      "id": "61748773aa3594",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
+      "start_time_utc": "2026-12-25T12:00:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "FANCODE [IND]"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
     },
     {
       "id": "8c9dedfc0f108d",
