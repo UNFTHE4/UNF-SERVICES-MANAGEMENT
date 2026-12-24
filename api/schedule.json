@@ -1,56 +1,7 @@
 {
-  "generated_at": "2026-12-24T05:30:49.730Z",
-  "total_upcoming": 428,
+  "generated_at": "2026-12-24T06:00:54.268Z",
+  "total_upcoming": 426,
   "events": [
-    {
-      "id": "a17eff9c89d183",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=dade071e",
-      "start_time_utc": "2026-12-23T02:40Z",
-      "name": "San Jose Sharks at Seattle Kraken",
-      "short_name": "SJ @ SEA",
-      "venue": "Climate Pledge Arena",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA",
-        "KONG",
-        "Prime Video (Local)"
-      ],
-      "home_team": "Seattle Kraken",
-      "home_team_id": "124292",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
-      "away_team": "San Jose Sharks",
-      "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-    },
-    {
-      "id": "5eda6901f23b10",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-23T03:00Z",
-      "name": "Western Michigan Broncos at USC Trojans",
-      "short_name": "WMU @ USC",
-      "venue": "Galen Center",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home_team": "USC Trojans",
-      "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-      "away_team": "Western Michigan Broncos",
-      "away_team_id": "2711",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png"
-    },
     {
       "id": "08ce861a3860e6",
       "sport": "basketball",
@@ -1548,16 +1499,16 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
     },
     {
-      "id": "e812c59c6a5e8d",
+      "id": "70a1f0cd15aa1b",
       "sport": "cricket",
       "league": "D3 Trophy T20 2026",
       "league_tier": "senior",
       "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
-      "start_time_utc": "2026-12-24T05:00:00.000Z",
+      "start_time_utc": "2026-12-24T06:30:00.000Z",
       "name": "D3 Trophy T20",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -4557,7 +4508,7 @@
       "name": "Al Wasl at Al Nassr",
       "short_name": "WAS @ NSR",
       "venue": "Al-Awwal Park",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
