@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:31:12.799Z",
+  "generated_at": "2026-12-24T11:00:55.543Z",
   "total_upcoming": 424,
   "events": [
     {
@@ -4463,7 +4463,7 @@
       "name": "Al Wasl at Al Nassr",
       "short_name": "WAS @ NSR",
       "venue": "Al-Awwal Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
