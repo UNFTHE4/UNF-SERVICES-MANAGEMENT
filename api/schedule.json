@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:01:00.850Z",
+  "generated_at": "2026-12-24T03:30:57.724Z",
   "total_upcoming": 437,
   "events": [
     {
@@ -926,7 +926,7 @@
       "name": "Detroit Pistons at Atlanta Hawks",
       "short_name": "DET @ ATL",
       "venue": "State Farm Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -949,7 +949,7 @@
       "name": "Charlotte Hornets at Orlando Magic",
       "short_name": "CHA @ ORL",
       "venue": "Kia Center",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -972,7 +972,7 @@
       "name": "Cleveland Cavaliers at Washington Wizards",
       "short_name": "CLE @ WSH",
       "venue": "Capital One Arena",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -996,7 +996,7 @@
       "name": "AEW vs AEW",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1017,7 +1017,7 @@
       "name": "Hawks vs Piston",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1038,7 +1038,7 @@
       "name": "Magic vs Hornet",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1059,7 +1059,7 @@
       "name": "Wizards vs Cavalier",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
