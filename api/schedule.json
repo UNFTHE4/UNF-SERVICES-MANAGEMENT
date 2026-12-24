@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:31:01.443Z",
+  "generated_at": "2026-12-24T07:01:04.557Z",
   "total_upcoming": 424,
   "events": [
     {
@@ -1396,7 +1396,7 @@
       "name": "Golden State Warriors at LA Clippers",
       "short_name": "GS @ LAC",
       "venue": "Intuit Dome",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1420,7 +1420,7 @@
       "name": "Clippers vs Warrior",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1441,7 +1441,7 @@
       "name": "Los Angeles Clippers vs Golden State Warriors",
       "short_name": "",
       "venue": "",
-      "status": "LIVE",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
