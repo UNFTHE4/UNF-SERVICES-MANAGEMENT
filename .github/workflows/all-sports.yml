@@ -350,7 +350,7 @@ jobs:
 
               const start = Date.parse(m.startTime);
               if (isNaN(start)) continue;
-              if (start < Date.now() - 3 * 60 * 60 * 1000) continue;
+              if (start < Date.now() - 24 * 60 * 60 * 1000) continue;
 
               const startIso = new Date(start).toISOString();
               const sport = sportFromCategory(m.category);
@@ -379,7 +379,18 @@ jobs:
                 if (dupe) { killed++; continue; }
               }
 
-              const status = (m.status === 'live' || m.isLive) ? 'LIVE' : 'SCHEDULED';
+              let duration_min = 180;
+              duration_min,
+              if (sport === 'cricket') {
+                const s = `${title} ${leagueName}`.toLowerCase();
+                if (/\btest\b/.test(s)) duration_min = 5 * 24 * 60;
+                else if (/\bodi\b|\bone[\s-]?day\b/.test(s)) duration_min = 8 * 60;
+                else if (/\bt20\b|\bt20i\b|\bt10\b/.test(s)) duration_min = 4 * 60;
+                else duration_min = 4 * 60;
+              }
+              let status = 'SCHEDULED';
+              if (m.status === 'live' || m.isLive) status = 'LIVE';
+              else if (m.status === 'ended') status = 'FINISHED';
 
               data.events.push({
                 id: stableId(isSolo
@@ -412,20 +423,6 @@ jobs:
                 first_seen_utc: new Date().toISOString(),
               });
               added++;
-            }
-
-            const nowMs = Date.now();
-            for (const e of data.events) {
-              if (e.source !== 'sportlive18') continue;
-              const t = new Date(e.start_time_utc).getTime();
-              const dur = (e.duration_min || 180) * 60000;
-              if (nowMs < t) {
-                if (e.status !== 'SCHEDULED') { e.status = 'SCHEDULED'; }
-              } else if (nowMs < t + dur) {
-                if (e.status !== 'LIVE') { e.status = 'LIVE'; }
-              } else {
-                if (e.status !== 'FINISHED') { e.status = 'FINISHED'; }
-              }
             }
 
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
