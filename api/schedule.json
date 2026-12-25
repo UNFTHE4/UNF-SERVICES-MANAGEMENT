@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-25T21:31:00.895Z",
-  "total_upcoming": 400,
+  "generated_at": "2026-12-25T22:01:03.638Z",
+  "total_upcoming": 399,
   "events": [
-    {
-      "id": "cff8d07155f29e",
-      "sport": "boxing",
-      "league": "MVP",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/mvp.svg?v=eebe703e",
-      "start_time_utc": "2026-12-24T19:00:00.000Z",
-      "name": "Jack Paul vs Cedric Doumbe",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "PLAYZTV",
-        "SKY SPORTS NZ - AQ"
-      ],
-      "home_team": "Jack Paul",
-      "home_team_id": null,
-      "home_logo": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-      "away_team": "Cedric Doumbe",
-      "away_team_id": null,
-      "away_logo": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png"
-    },
     {
       "id": "18f28e39671c57",
       "sport": "football",
@@ -462,7 +438,7 @@
       "name": "Philadelphia 76ers at Los Angeles Lakers",
       "short_name": "PHI @ LAL",
       "venue": "crypto.com Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
