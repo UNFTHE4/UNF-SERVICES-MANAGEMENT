@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-25T16:31:21.799Z",
-  "total_upcoming": 403,
+  "generated_at": "2026-12-25T17:01:30.695Z",
+  "total_upcoming": 402,
   "events": [
-    {
-      "id": "b65f13d9f6eda4",
-      "sport": "football",
-      "league": "Türkiye Kupası",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t-rkiye-kupas.svg?v=36cb3834",
-      "start_time_utc": "2026-12-24T14:00:00.000Z",
-      "name": "Göztepe vs Çorum FK",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [],
-      "home_team": "Göztepe",
-      "home_team_id": null,
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-      "away_team": "Çorum FK",
-      "away_team_id": null,
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png"
-    },
     {
       "id": "85836b761b14ea",
       "sport": "football",
@@ -450,7 +429,7 @@
       "name": "San Antonio Spurs at New York Knicks",
       "short_name": "SA @ NY",
       "venue": "Madison Square Garden",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
