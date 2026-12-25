@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:01:08.111Z",
-  "total_upcoming": 401,
+  "generated_at": "2026-12-25T20:31:03.107Z",
+  "total_upcoming": 400,
   "events": [
-    {
-      "id": "5ae038f27fad4d",
-      "sport": "football",
-      "league": "Türkiye Kupası",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/t-rkiye-kupas.svg?v=36cb3834",
-      "start_time_utc": "2026-12-24T17:30:00.000Z",
-      "name": "Beşiktaş JK vs Eskişehirspor",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [],
-      "home_team": "Beşiktaş JK",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/3050/image",
-      "away_team": "Eskişehirspor",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/6364/image"
-    },
     {
       "id": "cff8d07155f29e",
       "sport": "boxing",
