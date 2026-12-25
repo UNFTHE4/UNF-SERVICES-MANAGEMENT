@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:01:05.941Z",
+  "generated_at": "2026-12-25T19:30:54.106Z",
   "total_upcoming": 401,
   "events": [
     {
@@ -435,7 +435,7 @@
       "name": "Miami Heat at Boston Celtics",
       "short_name": "MIA @ BOS",
       "venue": "TD Garden",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -686,7 +686,7 @@
       "name": "D3 Trophy T20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
