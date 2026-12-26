@@ -1,32 +1,7 @@
 {
-  "generated_at": "2026-12-26T22:01:05.720Z",
-  "total_upcoming": 440,
+  "generated_at": "2026-12-26T22:33:38.109Z",
+  "total_upcoming": 439,
   "events": [
-    {
-      "id": "2b5ac98f81a757",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-25T19:30Z",
-      "name": "Miami Heat at Boston Celtics",
-      "short_name": "MIA @ BOS",
-      "venue": "TD Garden",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ABC",
-        "ESPN",
-        "ERADM"
-      ],
-      "home_team": "Boston Celtics",
-      "home_team_id": "2",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "away_team": "Miami Heat",
-      "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
-    },
     {
       "id": "13e2fa1cae93c5",
       "sport": "football",
@@ -1758,7 +1733,7 @@
       "name": "Marshall Thundering Herd at Central Michigan Chippewas",
       "short_name": "MRSH VS CMU",
       "venue": "Hancock Whitney Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
