@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T03:30:55.925Z",
-  "total_upcoming": 442,
+  "generated_at": "2026-12-26T04:00:58.259Z",
+  "total_upcoming": 443,
   "events": [
     {
       "id": "0ca77b07bacd53",
@@ -2829,6 +2829,27 @@
       "away_team": "Sri Lanka",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/lk.svg"
+    },
+    {
+      "id": "31e9a133274626",
+      "sport": "football",
+      "league": "United Rugby Championship",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/united-rugby-championship.svg?v=305c343a",
+      "start_time_utc": "2026-12-27T13:30:00.000Z",
+      "name": "Benetton Treviso vs Zebre Rugby",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Benetton Treviso",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/21798/image",
+      "away_team": "Zebre Rugby",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/75331/image"
     },
     {
       "id": "85f15783e3068e",
