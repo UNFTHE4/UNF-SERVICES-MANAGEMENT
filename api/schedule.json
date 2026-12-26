@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T16:30:53.297Z",
-  "total_upcoming": 443,
+  "generated_at": "2026-12-26T17:00:58.823Z",
+  "total_upcoming": 444,
   "events": [
     {
       "id": "51473b5c8b2db7",
@@ -1489,7 +1489,7 @@
       "name": "Virginia Cavaliers at Northwestern Wildcats",
       "short_name": "UVA VS NU",
       "venue": "Yankee Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1542,6 +1542,7 @@
         "Universo",
         "Tele",
         "Sky PL DE - AQ",
+        "SKY TOP EVENT DE AQ",
         "SKY SPORTS PL - AQ"
       ],
       "home_team": "Hull City",
@@ -2510,7 +2511,7 @@
       "name": "Los Angeles Clippers vs Memphis Grizzlies",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [],
@@ -2596,7 +2597,7 @@
       "name": "South Africa vs England",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2955,6 +2956,27 @@
       "away_team": "Estrela",
       "away_team_id": "21610",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
+    },
+    {
+      "id": "6fa852830b6ff9",
+      "sport": "football",
+      "league": "Liga Portugal Betclic",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/liga-portugal-betclic.svg?v=bde62b4f",
+      "start_time_utc": "2026-12-27T15:30:00.000Z",
+      "name": "Santa Clara vs CF Estrela Amadora",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Santa Clara",
+      "home_team_id": null,
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+      "away_team": "CF Estrela Amadora",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/3035/image"
     },
     {
       "id": "974fc7fd96339a",
@@ -3929,7 +3951,7 @@
       "name": "D3 Trophy T20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
