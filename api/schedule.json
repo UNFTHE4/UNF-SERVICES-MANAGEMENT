@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T10:31:29.489Z",
-  "total_upcoming": 443,
+  "generated_at": "2026-12-26T11:00:57.916Z",
+  "total_upcoming": 446,
   "events": [
     {
       "id": "309757ec127c5f",
@@ -521,32 +521,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
     },
     {
-      "id": "669461f388fdfe",
-      "sport": "cricket",
-      "league": "D3 Trophy T20 2026",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
-      "start_time_utc": "2026-12-26T06:30:00.000Z",
-      "name": "D3 Trophy T20",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "T SPORTS HD",
-        "T SPORTS - AQ",
-        "T SPORTS FHD",
-        "FANCODE [IND]"
-      ],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
-    },
-    {
       "id": "d34a4ad1f33eec",
       "sport": "cricket",
       "league": "Big Bash League",
@@ -726,6 +700,32 @@
       "away_team": "Melbourne Stars",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/187762/image"
+    },
+    {
+      "id": "3e670ae335839c",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
+      "start_time_utc": "2026-12-26T12:00:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "FANCODE [IND]"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
     },
     {
       "id": "bdf9ddcc964076",
@@ -7287,6 +7287,33 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
     },
     {
+      "id": "76346def8008ad",
+      "sport": "fight",
+      "league": "AEW Dynamite",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/aew-dynamite.svg?v=96746224",
+      "start_time_utc": "2026-12-31T01:00:00.000Z",
+      "name": "DYNAMITE",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "TSN SPORTS AQ",
+        "WWE LIVE FHD",
+        "FOX SPORTS ES AQ",
+        "EUROSPORT - AQ",
+        "AEW TV AQ"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10"
+    },
+    {
       "id": "978bc4883f7030",
       "sport": "hockey",
       "league": "NCAA Men's Ice Hockey",
@@ -8543,6 +8570,31 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png"
     },
     {
+      "id": "995ce3773f85de",
+      "sport": "mma",
+      "league": "ONE FRIDAY FIGHTS 184",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/one-friday-fights-184.svg?v=80544e9c",
+      "start_time_utc": "2027-01-01T13:30:00.000Z",
+      "name": "ONE",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ONE PPV - AQ",
+        "ONE FIGHT - AQ",
+        "BEIN SPORTS AQ"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
       "id": "c89f596f42b9dc",
       "sport": "soccer",
       "league": "Saudi Pro League",
@@ -9482,6 +9534,35 @@
       "away_team": "TBD",
       "away_team_id": "-2",
       "away_logo": "https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=1797256895878"
+    },
+    {
+      "id": "0bebb220a1fbf9",
+      "sport": "fight",
+      "league": "Friday Night SmackDown",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/friday-night-smackdown.svg?v=d6433200",
+      "start_time_utc": "2027-01-02T01:00:00.000Z",
+      "name": "SmackDown",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "WWE LIVE FHD",
+        "NETFLIX FHD",
+        "SMACKDOWN HD",
+        "NETFLIX HD",
+        "SMACKDOWN SD",
+        "NETFLIX SD",
+        "PLAYZ TV HD"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg"
     },
     {
       "id": "193354e1fa3e2f",
