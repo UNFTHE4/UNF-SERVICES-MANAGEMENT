@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:30:50.838Z",
+  "generated_at": "2026-12-26T07:34:29.551Z",
   "total_upcoming": 442,
   "events": [
     {
@@ -693,9 +693,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN+",
-        "TNT SPORTS - AQ",
-        "SPORTDIGITAL FUSSBALL - AQ"
+        "ESPN+"
       ],
       "home_team": "Western Sydney Wanderers FC",
       "home_team_id": "13696",
@@ -3030,7 +3028,7 @@
       "name": "Al Wasl at Al Nassr",
       "short_name": "WAS @ NSR",
       "venue": "Al-Awwal Park",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
