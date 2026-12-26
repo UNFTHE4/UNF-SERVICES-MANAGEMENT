@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:33:38.109Z",
+  "generated_at": "2026-12-26T22:55:30.952Z",
   "total_upcoming": 439,
   "events": [
     {
@@ -1737,7 +1737,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN"
+        "ESPN2"
       ],
       "home_team": "Central Michigan Chippewas",
       "home_team_id": "2117",
