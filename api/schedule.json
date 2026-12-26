@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:00:58.823Z",
+  "generated_at": "2026-12-26T17:31:04.241Z",
   "total_upcoming": 444,
   "events": [
     {
@@ -1513,7 +1513,7 @@
       "name": "KVC Westerlo at Oud-Heverlee Leuven",
       "short_name": "KVCW @ OHL",
       "venue": "King Power at Den Dreef Stadion",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -1534,7 +1534,7 @@
       "name": "Liverpool at Hull City",
       "short_name": "LIV @ HUL",
       "venue": "The MKM Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2967,7 +2967,7 @@
       "name": "Santa Clara vs CF Estrela Amadora",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [],
