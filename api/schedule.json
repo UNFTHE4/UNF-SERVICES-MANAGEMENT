@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T08:00:57.446Z",
-  "total_upcoming": 443,
+  "generated_at": "2026-12-26T08:30:52.019Z",
+  "total_upcoming": 444,
   "events": [
     {
       "id": "e49f59b3ff29c7",
@@ -615,6 +615,29 @@
       "away_team": "England",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
+    },
+    {
+      "id": "bcd8c02697a59b",
+      "sport": "basketball",
+      "league": "East Asia Super League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/east-asia-super-league.svg?v=cc4d38c8",
+      "start_time_utc": "2026-12-26T08:10:00.000Z",
+      "name": "Hong Kong Eastern Long Lions vs Taoyuan Pilots",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "BEIN SPORTS AQ"
+      ],
+      "home_team": "Hong Kong Eastern Long Lions",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/286020/image",
+      "away_team": "Taoyuan Pilots",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/411504/image"
     },
     {
       "id": "9dc96c86f7e376",
@@ -2313,7 +2336,7 @@
       "name": "Australia vs New Zealand",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
