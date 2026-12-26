@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:55:30.952Z",
+  "generated_at": "2026-12-26T23:01:03.318Z",
   "total_upcoming": 439,
   "events": [
     {
@@ -1737,7 +1737,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN2"
+        "ESPN"
       ],
       "home_team": "Central Michigan Chippewas",
       "home_team_id": "2117",
@@ -1756,7 +1756,7 @@
       "name": "New Orleans Pelicans at Brooklyn Nets",
       "short_name": "NO @ BKN",
       "venue": "Barclays Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1782,7 +1782,7 @@
       "name": "Tampa Bay Lightning at Florida Panthers",
       "short_name": "TB @ FLA",
       "venue": "Amerant Bank Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
