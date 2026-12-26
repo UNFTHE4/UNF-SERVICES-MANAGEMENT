@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:13:23.844Z",
+  "generated_at": "2026-12-26T19:31:02.241Z",
   "total_upcoming": 441,
   "events": [
     {
@@ -3399,7 +3399,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
       "away_team": "McDaniel Green Terror",
       "away_team_id": "14632",
-      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24"
+      "away_logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png"
     },
     {
       "id": "b6688e62cb6b16",
