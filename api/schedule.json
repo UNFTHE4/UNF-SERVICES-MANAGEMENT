@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:01:39.603Z",
-  "total_upcoming": 444,
+  "generated_at": "2026-12-26T09:31:01.980Z",
+  "total_upcoming": 443,
   "events": [
-    {
-      "id": "e49f59b3ff29c7",
-      "sport": "cricket",
-      "league": "National T20 Silver League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-t20-silver-league.svg?v=17854bb9",
-      "start_time_utc": "2026-12-25T06:30:00.000Z",
-      "name": "FATA Cheetas vs Peshawar Markhors",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [],
-      "home_team": "FATA Cheetas",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/187784/image",
-      "away_team": "Peshawar Markhors",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/1326866/image"
-    },
     {
       "id": "309757ec127c5f",
       "sport": "football",
