@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-27T20:30:56.562Z",
-  "total_upcoming": 509,
+  "generated_at": "2026-12-27T20:51:32.516Z",
+  "total_upcoming": 508,
   "events": [
-    {
-      "id": "66429d48e07ff9",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/scottish-premiership.svg?v=65b16af7",
-      "start_time_utc": "2026-12-26T17:45Z",
-      "name": "Rangers at Kilmarnock",
-      "short_name": "RAN @ KIL",
-      "venue": "The BBSP Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Kilmarnock",
-      "home_team_id": "260",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-      "away_team": "Rangers",
-      "away_team_id": "257",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png"
-    },
     {
       "id": "8d6a18e1fc550f",
       "sport": "basketball",
@@ -7387,7 +7366,7 @@
       "name": "Macarthur FC at Western Sydney Wanderers FC",
       "short_name": "MAC @ WSW",
       "venue": "CommBank Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -8562,7 +8541,7 @@
       "name": "Newcastle Jets at Wellington Phoenix",
       "short_name": "NEW @ WEL",
       "venue": "Sky Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
