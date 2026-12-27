@@ -1,67 +1,7 @@
 {
-  "generated_at": "2026-12-27T03:31:09.310Z",
-  "total_upcoming": 547,
+  "generated_at": "2026-12-27T04:01:00.180Z",
+  "total_upcoming": 545,
   "events": [
-    {
-      "id": "64fb91da17027e",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-26T01:00Z",
-      "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-      "short_name": "OKC @ MIN",
-      "venue": "Target Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ABC",
-        "ESPN"
-      ],
-      "home_team": "Minnesota Timberwolves",
-      "home_team_id": "16",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "away_team": "Oklahoma City Thunder",
-      "away_team_id": "25",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
-    },
-    {
-      "id": "0ed1f00a7b82fc",
-      "sport": "fight",
-      "league": "Friday Night SmackDown",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/friday-night-smackdown.svg?v=d6433200",
-      "start_time_utc": "2026-12-26T01:00:00.000Z",
-      "name": "SmackDown",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "WWE LIVE FHD",
-        "NETFLIX FHD",
-        "SMACKDOWN HD",
-        "NETFLIX HD",
-        "SMACKDOWN SD",
-        "NETFLIX SD",
-        "PLAYZ TV HD",
-        "USA AQ",
-        "PlayZTV WWE",
-        "PlayZTV Live",
-        "PLAYZTV Live [FHD]",
-        "USA | HD",
-        "SD STREAM",
-        "USA | SD"
-      ],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg"
-    },
     {
       "id": "b0caff9405c241",
       "sport": "football",
@@ -3237,7 +3177,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
       "away_team": "McDaniel Green Terror",
       "away_team_id": "14632",
-      "away_logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png"
+      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24"
     },
     {
       "id": "b6688e62cb6b16",
@@ -11843,7 +11783,7 @@
       "name": "COLLISION",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
