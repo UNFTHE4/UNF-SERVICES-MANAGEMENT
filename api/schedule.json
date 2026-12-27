@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:26:15.873Z",
+  "generated_at": "2026-12-27T16:30:49.461Z",
   "total_upcoming": 547,
   "events": [
     {
@@ -2619,7 +2619,7 @@
       "name": "Nottingham Forest at Manchester United",
       "short_name": "NFO @ MAN",
       "venue": "Old Trafford",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3752,7 +3752,7 @@
       "name": "South Africa vs England",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
