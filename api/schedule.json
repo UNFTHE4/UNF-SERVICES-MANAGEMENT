@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-27T19:01:29.850Z",
-  "total_upcoming": 512,
+  "generated_at": "2026-12-27T19:30:55.490Z",
+  "total_upcoming": 511,
   "events": [
-    {
-      "id": "ad0dabee711927",
-      "sport": "soccer",
-      "league": "Italian Serie B",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/italian-serie-b.svg?v=010d56ca",
-      "start_time_utc": "2026-12-26T16:15Z",
-      "name": "Juve Stabia at US Avellino",
-      "short_name": "JVS @ AVE",
-      "venue": "Partenio",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "US Avellino",
-      "home_team_id": "4055",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-      "away_team": "Juve Stabia",
-      "away_team_id": "3975",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png"
-    },
     {
       "id": "7c1ff428ac8120",
       "sport": "football",
