@@ -1,35 +1,7 @@
 {
-  "generated_at": "2026-12-27T10:31:11.670Z",
-  "total_upcoming": 556,
+  "generated_at": "2026-12-27T11:01:00.831Z",
+  "total_upcoming": 555,
   "events": [
-    {
-      "id": "d8040133ac4f62",
-      "sport": "cricket",
-      "league": "Basil D'Oliveira Trophy",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/basil-d-oliveira-trophy.svg?v=39880d31",
-      "start_time_utc": "2026-12-26T08:00:00.000Z",
-      "name": "South Africa vs England",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "WILLOW - AQ",
-        "FANCODE - AQ",
-        "SKY CRICKET - AQ",
-        "WILLOW S2 - AQ",
-        "EUROSPORT EN AQ",
-        "TAPMAD - AQ"
-      ],
-      "home_team": "South Africa",
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/za.svg",
-      "away_team": "England",
-      "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
-    },
     {
       "id": "bcd8c02697a59b",
       "sport": "basketball",
@@ -3372,7 +3344,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
       "away_team": "McDaniel Green Terror",
       "away_team_id": "14632",
-      "away_logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png"
+      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24"
     },
     {
       "id": "b6688e62cb6b16",
