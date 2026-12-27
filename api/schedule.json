@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T14:30:49.914Z",
-  "total_upcoming": 550,
+  "generated_at": "2026-12-27T15:01:21.781Z",
+  "total_upcoming": 551,
   "events": [
     {
       "id": "3e670ae335839c",
@@ -2500,7 +2500,7 @@
       "name": "Lommel SK at Racing Genk",
       "short_name": "LOM @ GENK",
       "venue": "Cegeka Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -2552,6 +2552,30 @@
       "away_team": "Glasgow Warriors",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/4214/image"
+    },
+    {
+      "id": "af974ec3f22ab1",
+      "sport": "football",
+      "league": "France - Top 14",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/france-top-14.svg?v=7602eb7e",
+      "start_time_utc": "2026-12-27T15:00:00.000Z",
+      "name": "RC Vannes vs Stade Rochelais",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "PREMIER SPORTS AQ",
+        "SD STREAM"
+      ],
+      "home_team": "RC Vannes",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/228613/image",
+      "away_team": "Stade Rochelais",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/43847/image"
     },
     {
       "id": "2f3ad31f0eafef",
