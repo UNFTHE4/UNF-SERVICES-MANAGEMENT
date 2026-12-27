@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:01:06.318Z",
+  "generated_at": "2026-12-27T22:30:55.968Z",
   "total_upcoming": 506,
   "events": [
     {
@@ -2011,29 +2011,6 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/4210/image"
     },
     {
-      "id": "ed06e5cc9e86df",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-27T20:00Z",
-      "name": "Alcorn State Lady Braves at LSU Tigers",
-      "short_name": "ALCN @ LSU",
-      "venue": "Pete Maravich Assembly Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "LSU Tigers",
-      "home_team_id": "99",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-      "away_team": "Alcorn State Lady Braves",
-      "away_team_id": "2016",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png"
-    },
-    {
       "id": "1df8ce6b7e6829",
       "sport": "hockey",
       "league": "National Hockey League",
@@ -2057,6 +2034,29 @@
       "away_team": "Philadelphia Flyers",
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
+    },
+    {
+      "id": "ed06e5cc9e86df",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
+      "start_time_utc": "2026-12-27T20:00Z",
+      "name": "Alcorn State Lady Braves at LSU Tigers",
+      "short_name": "ALCN @ LSU",
+      "venue": "Pete Maravich Assembly Center",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home_team": "LSU Tigers",
+      "home_team_id": "99",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+      "away_team": "Alcorn State Lady Braves",
+      "away_team_id": "2016",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png"
     },
     {
       "id": "6596abe41b8081",
