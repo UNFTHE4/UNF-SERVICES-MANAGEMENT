@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T06:31:27.610Z",
-  "total_upcoming": 543,
+  "generated_at": "2026-12-27T07:01:34.568Z",
+  "total_upcoming": 545,
   "events": [
     {
       "id": "d34a4ad1f33eec",
@@ -2251,11 +2251,12 @@
       "name": "Auckland FC at Melbourne City FC",
       "short_name": "AUC @ MBC",
       "venue": "Melbourne Rectangular Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN+"
+        "ESPN+",
+        "TNT SPORTS"
       ],
       "home_team": "Melbourne City FC",
       "home_team_id": "11143",
@@ -2614,6 +2615,27 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
     },
     {
+      "id": "18525c0df15930",
+      "sport": "football",
+      "league": "Pro League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/pro-league.svg?v=4d4057f7",
+      "start_time_utc": "2026-12-27T15:00:00.000Z",
+      "name": "KRC Genk vs Lommel SK",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "KRC Genk",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/2890/image",
+      "away_team": "Lommel SK",
+      "away_team_id": null,
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png"
+    },
+    {
       "id": "1cd0420f163fb3",
       "sport": "soccer",
       "league": "Portuguese Primeira Liga",
@@ -2741,6 +2763,27 @@
       "away_team": "Antwerp",
       "away_team_id": "17544",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png"
+    },
+    {
+      "id": "ab0d87508adccd",
+      "sport": "football",
+      "league": "Pro League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/pro-league.svg?v=4d4057f7",
+      "start_time_utc": "2026-12-27T17:30:00.000Z",
+      "name": "KAA Gent vs Royal Antwerp FC",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "KAA Gent",
+      "home_team_id": null,
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+      "away_team": "Royal Antwerp FC",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/2889/image"
     },
     {
       "id": "a68fc9c7048ea1",
