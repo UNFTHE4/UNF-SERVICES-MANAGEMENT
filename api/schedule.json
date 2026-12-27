@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:30:55.791Z",
+  "generated_at": "2026-12-27T02:01:05.450Z",
   "total_upcoming": 549,
   "events": [
     {
@@ -9262,6 +9262,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "ClipperVision"
       ],
       "home_team": "Toronto Raptors",
@@ -9308,6 +9309,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "MyMi",
         "Bucks App"
       ],
@@ -9426,6 +9428,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ],
@@ -9450,6 +9453,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ],
@@ -10152,8 +10156,10 @@
       "venue": "Spectrum Center",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "NBA League Pass"
+      ],
       "home_team": "Charlotte Hornets",
       "home_team_id": "30",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
@@ -11241,8 +11247,9 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "DAZN IND",
-        "DAZN MIN"
+        "NBA League Pass",
+        "DAZN MIN",
+        "DAZN IND"
       ],
       "home_team": "Indiana Pacers",
       "home_team_id": "11",
@@ -11265,6 +11272,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com"
       ],
@@ -11745,6 +11753,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ],
@@ -11769,10 +11778,11 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "KSBI",
-        "Thunder App",
+        "NBA League Pass",
         "KJZZ-TV",
-        "Jazz+"
+        "Jazz+",
+        "KSBI",
+        "Thunder App"
       ],
       "home_team": "Oklahoma City Thunder",
       "home_team_id": "25",
@@ -11909,6 +11919,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "DAZN (YES)"
       ],
       "home_team": "Golden State Warriors",
@@ -11955,6 +11966,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family 3TV"
       ],
