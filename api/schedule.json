@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-27T10:00:56.955Z",
-  "total_upcoming": 557,
+  "generated_at": "2026-12-27T10:31:11.670Z",
+  "total_upcoming": 556,
   "events": [
-    {
-      "id": "d34a4ad1f33eec",
-      "sport": "cricket",
-      "league": "Big Bash League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/big-bash-league.svg?v=1791f57c",
-      "start_time_utc": "2026-12-26T07:05:00.000Z",
-      "name": "Sydney Sixers Vs Brisbane Heat",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Sydney Sixers",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/187764/image",
-      "away_team": "Brisbane Heat",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/187736/image"
-    },
     {
       "id": "d8040133ac4f62",
       "sport": "cricket",
@@ -3393,7 +3372,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
       "away_team": "McDaniel Green Terror",
       "away_team_id": "14632",
-      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24"
+      "away_logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png"
     },
     {
       "id": "b6688e62cb6b16",
