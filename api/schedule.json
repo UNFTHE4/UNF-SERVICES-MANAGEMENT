@@ -1,49 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:30:56.470Z",
-  "total_upcoming": 548,
+  "generated_at": "2026-12-27T03:01:31.792Z",
+  "total_upcoming": 546,
   "events": [
-    {
-      "id": "98b5a24ce790bd",
-      "sport": "mma",
-      "league": "Friday Night SmackDown",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/friday-night-smackdown.svg?v=d6433200",
-      "start_time_utc": "2026-12-26T00:00:00.000Z",
-      "name": "SmackDown vs SmackDown",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg"
-    },
-    {
-      "id": "aae4ef203d104a",
-      "sport": "mma",
-      "league": "WWE Friday Night SmackDown",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/wwe-friday-night-smackdown.svg?v=1d2d80de",
-      "start_time_utc": "2026-12-26T00:00:00.000Z",
-      "name": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png"
-    },
     {
       "id": "64fb91da17027e",
       "sport": "basketball",
@@ -2909,10 +2867,10 @@
       ],
       "home_team": "Atlanta Falcons",
       "home_team_id": "1",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
       "away_team": "Tampa Bay Buccaneers",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
     },
     {
       "id": "151206f90aea63",
@@ -2932,10 +2890,10 @@
       ],
       "home_team": "Miami Dolphins",
       "home_team_id": "15",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "away_team": "Los Angeles Chargers",
       "away_team_id": "24",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
     },
     {
       "id": "417d1af9e58b8d",
@@ -2955,10 +2913,10 @@
       ],
       "home_team": "New Orleans Saints",
       "home_team_id": "18",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
       "away_team": "Arizona Cardinals",
       "away_team_id": "22",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
     },
     {
       "id": "52d2997cd28cb8",
@@ -2978,10 +2936,10 @@
       ],
       "home_team": "New York Jets",
       "home_team_id": "20",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
       "away_team": "New England Patriots",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
     },
     {
       "id": "f107dc815b046d",
@@ -3001,10 +2959,10 @@
       ],
       "home_team": "Pittsburgh Steelers",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
       "away_team": "Carolina Panthers",
       "away_team_id": "29",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
     },
     {
       "id": "3e1643caa96528",
@@ -3024,10 +2982,10 @@
       ],
       "home_team": "Baltimore Ravens",
       "home_team_id": "33",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "away_team": "Cleveland Browns",
       "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
     },
     {
       "id": "8f40660f5c450c",
@@ -3207,10 +3165,10 @@
       ],
       "home_team": "Chicago Blackhawks",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "away_team": "Philadelphia Flyers",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
     },
     {
       "id": "17f2caef967c23",
@@ -3232,10 +3190,10 @@
       ],
       "home_team": "Houston Rockets",
       "home_team_id": "10",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "away_team": "Oklahoma City Thunder",
       "away_team_id": "25",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
     },
     {
       "id": "5395643b1a1a0e",
@@ -3279,7 +3237,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
       "away_team": "McDaniel Green Terror",
       "away_team_id": "14632",
-      "away_logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png"
+      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24"
     },
     {
       "id": "b6688e62cb6b16",
@@ -3299,10 +3257,10 @@
       ],
       "home_team": "Las Vegas Raiders",
       "home_team_id": "13",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
       "away_team": "Tennessee Titans",
       "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
     },
     {
       "id": "9b18c1a49348a5",
@@ -3322,10 +3280,10 @@
       ],
       "home_team": "Kansas City Chiefs",
       "home_team_id": "12",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "away_team": "San Francisco 49ers",
       "away_team_id": "25",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
     },
     {
       "id": "ff088f79a8f224",
@@ -3348,10 +3306,10 @@
       ],
       "home_team": "St. Louis Blues",
       "home_team_id": "19",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
       "away_team": "New York Rangers",
       "away_team_id": "13",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
     },
     {
       "id": "467ab636184d93",
@@ -3373,10 +3331,10 @@
       ],
       "home_team": "Cleveland Cavaliers",
       "home_team_id": "5",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "away_team": "Washington Wizards",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
     },
     {
       "id": "77bb3a1f9ebd4d",
@@ -3396,10 +3354,10 @@
       ],
       "home_team": "Miami Heat",
       "home_team_id": "14",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "away_team": "Charlotte Hornets",
       "away_team_id": "30",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
     },
     {
       "id": "425d82a5f8071d",
@@ -3420,10 +3378,10 @@
       ],
       "home_team": "New York Knicks",
       "home_team_id": "18",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "away_team": "Brooklyn Nets",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
       "id": "1ddd7846345e4a",
@@ -3445,10 +3403,10 @@
       ],
       "home_team": "Orlando Magic",
       "home_team_id": "19",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "away_team": "Milwaukee Bucks",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
     },
     {
       "id": "23382a0d1e521e",
@@ -3470,10 +3428,10 @@
       ],
       "home_team": "Sacramento Kings",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "away_team": "Utah Jazz",
       "away_team_id": "26",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
     },
     {
       "id": "b020587a222d84",
@@ -3494,10 +3452,10 @@
       ],
       "home_team": "Columbus Blue Jackets",
       "home_team_id": "29",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
       "away_team": "Edmonton Oilers",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
     },
     {
       "id": "b2ed86d6d91440",
@@ -3518,10 +3476,10 @@
       ],
       "home_team": "Detroit Pistons",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "away_team": "Portland Trail Blazers",
       "away_team_id": "22",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
     },
     {
       "id": "30f420650d14a2",
@@ -3542,10 +3500,10 @@
       ],
       "home_team": "San Antonio Spurs",
       "home_team_id": "24",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "away_team": "Atlanta Hawks",
       "away_team_id": "1",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
     },
     {
       "id": "604ab7f139a549",
@@ -3566,10 +3524,10 @@
       ],
       "home_team": "Montreal Canadiens",
       "home_team_id": "10",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
       "away_team": "Dallas Stars",
       "away_team_id": "9",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
     },
     {
       "id": "366f59a4b88a89",
@@ -3591,10 +3549,10 @@
       ],
       "home_team": "New Jersey Devils",
       "home_team_id": "11",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
       "away_team": "Boston Bruins",
       "away_team_id": "1",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
     },
     {
       "id": "670b5243413ec1",
@@ -3615,10 +3573,10 @@
       ],
       "home_team": "New York Islanders",
       "home_team_id": "12",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
       "away_team": "Ottawa Senators",
       "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
     },
     {
       "id": "35ae9d8f6e9539",
@@ -3639,10 +3597,10 @@
       ],
       "home_team": "Denver Nuggets",
       "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "away_team": "Indiana Pacers",
       "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
     },
     {
       "id": "64dc1464878ca7",
@@ -3665,10 +3623,10 @@
       ],
       "home_team": "Anaheim Ducks",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
       "away_team": "Colorado Avalanche",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
     },
     {
       "id": "c4c48c66348f31",
@@ -3688,10 +3646,10 @@
       ],
       "home_team": "Dallas Cowboys",
       "home_team_id": "6",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
       "away_team": "Jacksonville Jaguars",
       "away_team_id": "30",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
     },
     {
       "id": "4fdabdcdbdc4c0",
@@ -3712,10 +3670,10 @@
       ],
       "home_team": "Golden State Warriors",
       "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
       "away_team": "Minnesota Timberwolves",
       "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
     },
     {
       "id": "00e2f7dee8044d",
@@ -3736,10 +3694,10 @@
       ],
       "home_team": "LA Clippers",
       "home_team_id": "12",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "away_team": "Philadelphia 76ers",
       "away_team_id": "20",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
       "id": "d9f1d2feb276ec",
@@ -3762,10 +3720,10 @@
       ],
       "home_team": "Los Angeles Lakers",
       "home_team_id": "13",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "away_team": "Memphis Grizzlies",
       "away_team_id": "29",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
     },
     {
       "id": "3c9ad915bd95bb",
@@ -3945,10 +3903,10 @@
       ],
       "home_team": "Minnesota Wild",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "away_team": "Vegas Golden Knights",
       "away_team_id": "37",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
     },
     {
       "id": "7a003a58aa0028",
@@ -4173,10 +4131,10 @@
       ],
       "home_team": "Buffalo Sabres",
       "home_team_id": "2",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
       "away_team": "Detroit Red Wings",
       "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
     },
     {
       "id": "b866d74fdec9b3",
@@ -4197,10 +4155,10 @@
       ],
       "home_team": "Florida Panthers",
       "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "away_team": "Nashville Predators",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
     },
     {
       "id": "40442f06cd4d4a",
@@ -4221,10 +4179,10 @@
       ],
       "home_team": "Washington Capitals",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "away_team": "Edmonton Oilers",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
     },
     {
       "id": "23225bd077568c",
@@ -4246,10 +4204,10 @@
       ],
       "home_team": "Carolina Hurricanes",
       "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
       "away_team": "Tampa Bay Lightning",
       "away_team_id": "20",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png"
     },
     {
       "id": "0474609e3c82c2",
@@ -4313,10 +4271,10 @@
       ],
       "home_team": "Toronto Raptors",
       "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "away_team": "New Orleans Pelicans",
       "away_team_id": "3",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
     },
     {
       "id": "42c8de672a1694",
@@ -4382,10 +4340,10 @@
       ],
       "home_team": "Boston Celtics",
       "home_team_id": "2",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "away_team": "Cleveland Cavaliers",
       "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
     },
     {
       "id": "b4ee2db7012e3d",
@@ -4452,10 +4410,10 @@
       ],
       "home_team": "Winnipeg Jets",
       "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "away_team": "San Jose Sharks",
       "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
     },
     {
       "id": "afba9fede73eca",
@@ -4502,10 +4460,10 @@
       ],
       "home_team": "Detroit Lions",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "away_team": "New York Giants",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
     },
     {
       "id": "398e9ce96a8a1a",
@@ -4529,10 +4487,10 @@
       ],
       "home_team": "Phoenix Suns",
       "home_team_id": "21",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "away_team": "Golden State Warriors",
       "away_team_id": "9",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
     },
     {
       "id": "89d88269e62712",
@@ -4576,10 +4534,10 @@
       ],
       "home_team": "Vancouver Canucks",
       "home_team_id": "22",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
       "away_team": "Los Angeles Kings",
       "away_team_id": "8",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png"
     },
     {
       "id": "308e5c228a503e",
@@ -4600,10 +4558,10 @@
       ],
       "home_team": "Denver Nuggets",
       "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "away_team": "Minnesota Timberwolves",
       "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
     },
     {
       "id": "f2564ae89184e1",
@@ -5123,10 +5081,10 @@
       ],
       "home_team": "Everton",
       "home_team_id": "368",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
       "away_team": "Manchester City",
       "away_team_id": "382",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
     },
     {
       "id": "962eba35b3ce7c",
@@ -5347,10 +5305,10 @@
       ],
       "home_team": "Atlanta Hawks",
       "home_team_id": "1",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "away_team": "Chicago Bulls",
       "away_team_id": "4",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
     },
     {
       "id": "160de482d908db",
@@ -5370,10 +5328,10 @@
       ],
       "home_team": "Charlotte Hornets",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "away_team": "Orlando Magic",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
     },
     {
       "id": "b87e5c6cea9299",
@@ -5395,10 +5353,10 @@
       ],
       "home_team": "Indiana Pacers",
       "home_team_id": "11",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "away_team": "LA Clippers",
       "away_team_id": "12",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
     },
     {
       "id": "46f180bfa285ce",
@@ -5465,10 +5423,10 @@
       ],
       "home_team": "Montreal Canadiens",
       "home_team_id": "10",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
       "away_team": "Columbus Blue Jackets",
       "away_team_id": "29",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
     },
     {
       "id": "8e474ad3820337",
@@ -5489,10 +5447,10 @@
       ],
       "home_team": "Ottawa Senators",
       "home_team_id": "14",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
       "away_team": "Dallas Stars",
       "away_team_id": "9",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png"
     },
     {
       "id": "34175965c7dc15",
@@ -5514,10 +5472,10 @@
       ],
       "home_team": "Tampa Bay Lightning",
       "home_team_id": "20",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
       "away_team": "Nashville Predators",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
     },
     {
       "id": "a40bd8025f90cb",
@@ -5539,10 +5497,10 @@
       ],
       "home_team": "New York Rangers",
       "home_team_id": "13",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
       "away_team": "Detroit Red Wings",
       "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
     },
     {
       "id": "326b89944a1914",
@@ -5563,10 +5521,10 @@
       ],
       "home_team": "Pittsburgh Penguins",
       "home_team_id": "16",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
       "away_team": "Carolina Hurricanes",
       "away_team_id": "7",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
     },
     {
       "id": "00aa6848c7ee1b",
@@ -5649,10 +5607,10 @@
       ],
       "home_team": "Dallas Mavericks",
       "home_team_id": "6",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "away_team": "Miami Heat",
       "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
     },
     {
       "id": "c15a34d983a039",
@@ -5674,10 +5632,10 @@
       ],
       "home_team": "Memphis Grizzlies",
       "home_team_id": "29",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "away_team": "San Antonio Spurs",
       "away_team_id": "24",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
     },
     {
       "id": "5673511c3fdb38",
@@ -5701,10 +5659,10 @@
       ],
       "home_team": "Oklahoma City Thunder",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "away_team": "Milwaukee Bucks",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
     },
     {
       "id": "551c73a29b7e20",
@@ -5887,10 +5845,10 @@
       ],
       "home_team": "Chicago Blackhawks",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "away_team": "Vegas Golden Knights",
       "away_team_id": "37",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
     },
     {
       "id": "00f9541cb64009",
@@ -5911,10 +5869,10 @@
       ],
       "home_team": "Calgary Flames",
       "home_team_id": "3",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
       "away_team": "San Jose Sharks",
       "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
     },
     {
       "id": "00fa96fee49d64",
@@ -6034,10 +5992,10 @@
       ],
       "home_team": "Colorado Avalanche",
       "home_team_id": "17",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "away_team": "St. Louis Blues",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
     },
     {
       "id": "50f8842b6e6e77",
@@ -6060,10 +6018,10 @@
       ],
       "home_team": "Utah Mammoth",
       "home_team_id": "129764",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
       "away_team": "New Jersey Devils",
       "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
     },
     {
       "id": "1a4d7f1d2e1c29",
@@ -6086,10 +6044,10 @@
       ],
       "home_team": "Seattle Kraken",
       "home_team_id": "124292",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
       "away_team": "Philadelphia Flyers",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
     },
     {
       "id": "b48263e7ed9b09",
@@ -6112,10 +6070,10 @@
       ],
       "home_team": "Portland Trail Blazers",
       "home_team_id": "22",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "away_team": "Brooklyn Nets",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
       "id": "4585c46b1e47b2",
@@ -6135,10 +6093,10 @@
       ],
       "home_team": "Sacramento Kings",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "away_team": "Philadelphia 76ers",
       "away_team_id": "20",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
       "id": "617b71a25b4e7c",
@@ -6184,10 +6142,10 @@
       ],
       "home_team": "Anaheim Ducks",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
       "away_team": "Toronto Maple Leafs",
       "away_team_id": "21",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
     },
     {
       "id": "9565aad64d4eaf",
@@ -6209,10 +6167,10 @@
       ],
       "home_team": "Los Angeles Lakers",
       "home_team_id": "13",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "away_team": "Houston Rockets",
       "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
     },
     {
       "id": "06050852028adf",
@@ -6537,7 +6495,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
       "away_team": "Dundee",
       "away_team_id": "261",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png"
     },
     {
       "id": "f9ba7a9856cff7",
@@ -6602,7 +6560,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "away_team": "Liverpool",
       "away_team_id": "364",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png"
     },
     {
       "id": "25610dcc4f8358",
@@ -6710,10 +6668,10 @@
       ],
       "home_team": "New York Islanders",
       "home_team_id": "12",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
       "away_team": "Washington Capitals",
       "away_team_id": "23",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
     },
     {
       "id": "75f948c50df85d",
@@ -6802,10 +6760,10 @@
       ],
       "home_team": "Detroit Pistons",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "away_team": "New Orleans Pelicans",
       "away_team_id": "3",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
     },
     {
       "id": "58d51c4303072e",
@@ -6850,10 +6808,10 @@
       ],
       "home_team": "Florida Panthers",
       "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "away_team": "Buffalo Sabres",
       "away_team_id": "2",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
     },
     {
       "id": "c83bb392b6b333",
@@ -6918,10 +6876,10 @@
       ],
       "home_team": "Toronto Raptors",
       "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "away_team": "Washington Wizards",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
     },
     {
       "id": "2f76e8ff351b42",
@@ -6988,10 +6946,10 @@
       ],
       "home_team": "Boston Bruins",
       "home_team_id": "1",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
       "away_team": "Edmonton Oilers",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
     },
     {
       "id": "a08b0599d8c7fa",
@@ -7034,10 +6992,10 @@
       ],
       "home_team": "Chicago Bulls",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "away_team": "Boston Celtics",
       "away_team_id": "2",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
     },
     {
       "id": "8a35c341cf3808",
@@ -7130,10 +7088,10 @@
       ],
       "home_team": "Phoenix Suns",
       "home_team_id": "21",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "away_team": "Philadelphia 76ers",
       "away_team_id": "20",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
       "id": "a153b28eb72941",
@@ -7155,10 +7113,10 @@
       ],
       "home_team": "Utah Jazz",
       "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "away_team": "New York Knicks",
       "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
     },
     {
       "id": "2d4b79b4852ec4",
@@ -7203,10 +7161,10 @@
       ],
       "home_team": "Vancouver Canucks",
       "home_team_id": "22",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
       "away_team": "Seattle Kraken",
       "away_team_id": "124292",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png"
     },
     {
       "id": "92bcf0cd724d4a",
@@ -7226,10 +7184,10 @@
       ],
       "home_team": "Golden State Warriors",
       "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
       "away_team": "Houston Rockets",
       "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
     },
     {
       "id": "35d59c0f044c1a",
@@ -7250,10 +7208,10 @@
       ],
       "home_team": "Los Angeles Kings",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
       "away_team": "Toronto Maple Leafs",
       "away_team_id": "21",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
     },
     {
       "id": "a764bd3b39f0b4",
@@ -7427,10 +7385,10 @@
       ],
       "home_team": "Charlotte Hornets",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "away_team": "San Antonio Spurs",
       "away_team_id": "24",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
     },
     {
       "id": "9b09642f87a1f1",
@@ -7519,10 +7477,10 @@
       ],
       "home_team": "Ottawa Senators",
       "home_team_id": "14",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
       "away_team": "Pittsburgh Penguins",
       "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
     },
     {
       "id": "fa1f8b905c4633",
@@ -7544,10 +7502,10 @@
       ],
       "home_team": "Detroit Red Wings",
       "home_team_id": "5",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
       "away_team": "Carolina Hurricanes",
       "away_team_id": "7",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
     },
     {
       "id": "d6cd2d1e7608d4",
@@ -7568,10 +7526,10 @@
       ],
       "home_team": "Tampa Bay Lightning",
       "home_team_id": "20",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
       "away_team": "Montreal Canadiens",
       "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
     },
     {
       "id": "4462d3642675a0",
@@ -7593,10 +7551,10 @@
       ],
       "home_team": "Columbus Blue Jackets",
       "home_team_id": "29",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
       "away_team": "Washington Capitals",
       "away_team_id": "23",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
     },
     {
       "id": "aa74c3efd800b9",
@@ -7618,10 +7576,10 @@
       ],
       "home_team": "Atlanta Hawks",
       "home_team_id": "1",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "away_team": "Milwaukee Bucks",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
     },
     {
       "id": "79b8d5cdf69b91",
@@ -7643,10 +7601,10 @@
       ],
       "home_team": "Cleveland Cavaliers",
       "home_team_id": "5",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "away_team": "LA Clippers",
       "away_team_id": "12",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
     },
     {
       "id": "85267c63b9b9d9",
@@ -7666,10 +7624,10 @@
       ],
       "home_team": "Indiana Pacers",
       "home_team_id": "11",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "away_team": "Orlando Magic",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
     },
     {
       "id": "59bfb0048c6fc8",
@@ -7716,10 +7674,10 @@
       ],
       "home_team": "Vegas Golden Knights",
       "home_team_id": "37",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
       "away_team": "St. Louis Blues",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
     },
     {
       "id": "6345703ac4ad32",
@@ -7762,10 +7720,10 @@
       ],
       "home_team": "Minnesota Timberwolves",
       "home_team_id": "16",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "away_team": "Denver Nuggets",
       "away_team_id": "7",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
     },
     {
       "id": "711d2971005a0b",
@@ -7832,10 +7790,10 @@
       ],
       "home_team": "Sacramento Kings",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "away_team": "Brooklyn Nets",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
       "id": "e07b7b7c3c2cb2",
@@ -7856,10 +7814,10 @@
       ],
       "home_team": "Utah Mammoth",
       "home_team_id": "129764",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
       "away_team": "Colorado Avalanche",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
     },
     {
       "id": "28bfae934991d5",
@@ -7998,10 +7956,10 @@
       ],
       "home_team": "New Orleans Pelicans",
       "home_team_id": "3",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "away_team": "Los Angeles Lakers",
       "away_team_id": "13",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
     },
     {
       "id": "0b1860db77ceee",
@@ -8023,10 +7981,10 @@
       ],
       "home_team": "Oklahoma City Thunder",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "away_team": "Miami Heat",
       "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
     },
     {
       "id": "9f7016436cb834",
@@ -8092,10 +8050,10 @@
       ],
       "home_team": "Calgary Flames",
       "home_team_id": "3",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
       "away_team": "Winnipeg Jets",
       "away_team_id": "28",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png"
     },
     {
       "id": "57d0487217f235",
@@ -8115,10 +8073,10 @@
       ],
       "home_team": "Cincinnati Bengals",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
       "away_team": "Baltimore Ravens",
       "away_team_id": "33",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
     },
     {
       "id": "3b14154c8be069",
@@ -8140,10 +8098,10 @@
       ],
       "home_team": "Phoenix Suns",
       "home_team_id": "21",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "away_team": "New York Knicks",
       "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
     },
     {
       "id": "a9065e2f44d0de",
@@ -8189,10 +8147,10 @@
       ],
       "home_team": "Dallas Stars",
       "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "away_team": "New York Rangers",
       "away_team_id": "13",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
     },
     {
       "id": "f0e9b12b684f46",
@@ -8774,10 +8732,10 @@
       ],
       "home_team": "Nashville Predators",
       "home_team_id": "27",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
       "away_team": "Florida Panthers",
       "away_team_id": "26",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
     },
     {
       "id": "24ad2d501a4a27",
@@ -8798,10 +8756,10 @@
       ],
       "home_team": "Chicago Blackhawks",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "away_team": "Boston Bruins",
       "away_team_id": "1",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
     },
     {
       "id": "49c2af4ff13eb8",
@@ -8822,7 +8780,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "away_team": "Everton",
       "away_team_id": "368",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png"
     },
     {
       "id": "74231783d6dbbd",
@@ -8892,10 +8850,10 @@
       ],
       "home_team": "Anaheim Ducks",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
       "away_team": "New Jersey Devils",
       "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
     },
     {
       "id": "7091bc3253093d",
@@ -8916,10 +8874,10 @@
       ],
       "home_team": "San Jose Sharks",
       "home_team_id": "18",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
       "away_team": "Philadelphia Flyers",
       "away_team_id": "15",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png"
     },
     {
       "id": "e0ab29979cdb17",
@@ -8965,10 +8923,10 @@
       ],
       "home_team": "Washington Wizards",
       "home_team_id": "27",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "away_team": "San Antonio Spurs",
       "away_team_id": "24",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
     },
     {
       "id": "49bb0d64d84640",
@@ -9035,10 +8993,10 @@
       ],
       "home_team": "Pittsburgh Penguins",
       "home_team_id": "16",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
       "away_team": "Minnesota Wild",
       "away_team_id": "30",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png"
     },
     {
       "id": "584be739a6c25c",
@@ -9213,10 +9171,10 @@
       ],
       "home_team": "Detroit Pistons",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "away_team": "Orlando Magic",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
     },
     {
       "id": "5fca224497fa4d",
@@ -9237,10 +9195,10 @@
       ],
       "home_team": "Toronto Raptors",
       "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "away_team": "LA Clippers",
       "away_team_id": "12",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
     },
     {
       "id": "84851c079e942b",
@@ -9285,10 +9243,10 @@
       ],
       "home_team": "Milwaukee Bucks",
       "home_team_id": "15",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "away_team": "Philadelphia 76ers",
       "away_team_id": "20",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
     },
     {
       "id": "45bdfc586e51b2",
@@ -9404,10 +9362,10 @@
       ],
       "home_team": "Houston Rockets",
       "home_team_id": "10",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "away_team": "Dallas Mavericks",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
     },
     {
       "id": "492ab9738d3d39",
@@ -9429,10 +9387,10 @@
       ],
       "home_team": "Utah Jazz",
       "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "away_team": "Boston Celtics",
       "away_team_id": "2",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
     },
     {
       "id": "48bc3ae623e953",
@@ -9540,7 +9498,7 @@
       "broadcasts": [],
       "home_team": "Dundee",
       "home_team_id": "261",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
       "away_team": "Dundee United",
       "away_team_id": "264",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png"
@@ -9736,7 +9694,7 @@
       "broadcasts": [],
       "home_team": "Liverpool",
       "home_team_id": "364",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "away_team": "Coventry City",
       "away_team_id": "388",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
@@ -10132,10 +10090,10 @@
       ],
       "home_team": "Charlotte Hornets",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "away_team": "Cleveland Cavaliers",
       "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
     },
     {
       "id": "b262a7a7ca4a57",
@@ -10201,10 +10159,10 @@
       ],
       "home_team": "Florida Panthers",
       "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "away_team": "Montreal Canadiens",
       "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
     },
     {
       "id": "f27074ccb5ad08",
@@ -10556,7 +10514,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
       "away_team": "Barcelona",
       "away_team_id": "83",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png"
     },
     {
       "id": "7f030220838fa3",
@@ -10574,7 +10532,7 @@
       "broadcasts": [],
       "home_team": "AS Monaco",
       "home_team_id": "174",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/mc.svg",
       "away_team": "Nice",
       "away_team_id": "2502",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
@@ -10729,10 +10687,10 @@
       ],
       "home_team": "Detroit Red Wings",
       "home_team_id": "5",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
       "away_team": "Edmonton Oilers",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png"
     },
     {
       "id": "fb513c6c371913",
@@ -10909,10 +10867,10 @@
       ],
       "home_team": "Jacksonville Jaguars",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
       "away_team": "Washington Commanders",
       "away_team_id": "28",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
     },
     {
       "id": "606f6df8203b9c",
@@ -10955,10 +10913,10 @@
       ],
       "home_team": "Denver Nuggets",
       "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "away_team": "New York Knicks",
       "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
     },
     {
       "id": "b04c553ef695e5",
@@ -11223,10 +11181,10 @@
       ],
       "home_team": "Indiana Pacers",
       "home_team_id": "11",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "away_team": "Minnesota Timberwolves",
       "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
     },
     {
       "id": "872b4c32c0eee1",
@@ -11248,10 +11206,10 @@
       ],
       "home_team": "New Orleans Pelicans",
       "home_team_id": "3",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "away_team": "Miami Heat",
       "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
     },
     {
       "id": "5054f8dc94bd7e",
@@ -11295,10 +11253,10 @@
       ],
       "home_team": "Tampa Bay Lightning",
       "home_team_id": "20",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
       "away_team": "Buffalo Sabres",
       "away_team_id": "2",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
     },
     {
       "id": "167b5e76111632",
@@ -11318,10 +11276,10 @@
       ],
       "home_team": "Washington Capitals",
       "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "away_team": "Ottawa Senators",
       "away_team_id": "14",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png"
     },
     {
       "id": "246aee77852ec5",
@@ -11343,10 +11301,10 @@
       ],
       "home_team": "Carolina Hurricanes",
       "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
       "away_team": "Nashville Predators",
       "away_team_id": "27",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png"
     },
     {
       "id": "305b161b470198",
@@ -11367,10 +11325,10 @@
       ],
       "home_team": "Columbus Blue Jackets",
       "home_team_id": "29",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
       "away_team": "Boston Bruins",
       "away_team_id": "1",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
     },
     {
       "id": "8b1df354195d0c",
@@ -11392,10 +11350,10 @@
       ],
       "home_team": "Minnesota Wild",
       "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "away_team": "St. Louis Blues",
       "away_team_id": "19",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
     },
     {
       "id": "6a78957d8fc874",
@@ -11413,10 +11371,10 @@
       "broadcasts": [],
       "home_team": "Winnipeg Jets",
       "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "away_team": "Calgary Flames",
       "away_team_id": "3",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png"
     },
     {
       "id": "df78c5e1a681d6",
@@ -11436,10 +11394,10 @@
       ],
       "home_team": "San Jose Sharks",
       "home_team_id": "18",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
       "away_team": "Toronto Maple Leafs",
       "away_team_id": "21",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png"
     },
     {
       "id": "8e8019c6e90b45",
@@ -11681,10 +11639,10 @@
       ],
       "home_team": "Atlanta Hawks",
       "home_team_id": "1",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "away_team": "Dallas Mavericks",
       "away_team_id": "6",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
     },
     {
       "id": "e8aa39f9653668",
@@ -11704,10 +11662,10 @@
       ],
       "home_team": "Los Angeles Chargers",
       "home_team_id": "24",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
       "away_team": "Kansas City Chiefs",
       "away_team_id": "12",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
     },
     {
       "id": "5b894866445afd",
@@ -11729,10 +11687,10 @@
       ],
       "home_team": "Chicago Bulls",
       "home_team_id": "4",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "away_team": "Los Angeles Lakers",
       "away_team_id": "13",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
     },
     {
       "id": "65cd3724510155",
@@ -11756,10 +11714,10 @@
       ],
       "home_team": "Oklahoma City Thunder",
       "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "away_team": "Utah Jazz",
       "away_team_id": "26",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
     },
     {
       "id": "50a27d606cbdb4",
@@ -11849,10 +11807,10 @@
       ],
       "home_team": "Dallas Stars",
       "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "away_team": "Chicago Blackhawks",
       "away_team_id": "4",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
     },
     {
       "id": "6c0e9d9447c73b",
@@ -11894,10 +11852,10 @@
       ],
       "home_team": "Golden State Warriors",
       "home_team_id": "9",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
       "away_team": "Brooklyn Nets",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
     },
     {
       "id": "8d4be1383c68e5",
@@ -11942,10 +11900,10 @@
       ],
       "home_team": "Phoenix Suns",
       "home_team_id": "21",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "away_team": "Sacramento Kings",
       "away_team_id": "23",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
     },
     {
       "id": "0d0e5879f7849a",
@@ -11966,10 +11924,10 @@
       ],
       "home_team": "Los Angeles Kings",
       "home_team_id": "8",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
       "away_team": "New Jersey Devils",
       "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
     },
     {
       "id": "f7138ba61a7a14",
@@ -11991,10 +11949,10 @@
       ],
       "home_team": "Portland Trail Blazers",
       "home_team_id": "22",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "away_team": "Boston Celtics",
       "away_team_id": "2",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
     },
     {
       "id": "f2c479ae51b4de",
@@ -12015,10 +11973,10 @@
       ],
       "home_team": "Utah Mammoth",
       "home_team_id": "129764",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
       "away_team": "Vancouver Canucks",
       "away_team_id": "22",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png"
     },
     {
       "id": "e8135330e1990a",
@@ -12039,10 +11997,10 @@
       ],
       "home_team": "Vegas Golden Knights",
       "home_team_id": "37",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
       "away_team": "Colorado Avalanche",
       "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
     },
     {
       "id": "1df883f628c5fb",
@@ -12064,10 +12022,10 @@
       ],
       "home_team": "Seattle Kraken",
       "home_team_id": "124292",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
       "away_team": "New York Islanders",
       "away_team_id": "12",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
     },
     {
       "id": "87c62590b00d0c",
