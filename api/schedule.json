@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-27T18:30:55.652Z",
-  "total_upcoming": 513,
+  "generated_at": "2026-12-27T19:01:29.850Z",
+  "total_upcoming": 512,
   "events": [
-    {
-      "id": "37fc061fc52058",
-      "sport": "mma",
-      "league": "College GameDay",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/college-gameday.svg?v=0f20aa82",
-      "start_time_utc": "2026-12-26T16:00:00.000Z",
-      "name": "College GameDay Vs College GameDay",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAZLm4MEGcVg2M3e1d9NInswFDpDuffYBVGKPQbhlIw&s=10"
-    },
     {
       "id": "ad0dabee711927",
       "sport": "soccer",
@@ -2186,7 +2165,7 @@
       "name": "Cleary University Cougars at Duquesne Dukes",
       "short_name": "CLRY @ DUQ",
       "venue": "UPMC Cooper Fieldhouse",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2209,7 +2188,7 @@
       "name": "Arsenal at Crystal Palace",
       "short_name": "ARS @ CRY",
       "venue": "Selhurst Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
