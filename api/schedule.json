@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:31:05.237Z",
-  "total_upcoming": 570,
+  "generated_at": "2026-12-28T01:01:02.140Z",
+  "total_upcoming": 569,
   "events": [
-    {
-      "id": "15ce468220f217",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-26T22:00Z",
-      "name": "Indiana Pacers at Utah Jazz",
-      "short_name": "IND @ UTAH",
-      "venue": "Delta Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA League Pass",
-        "DAZN IND",
-        "KJZZ-TV",
-        "Jazz+"
-      ],
-      "home_team": "Utah Jazz",
-      "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-      "away_team": "Indiana Pacers",
-      "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-    },
     {
       "id": "d8d2eb67acc7b6",
       "sport": "football",
