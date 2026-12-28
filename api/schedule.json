@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T11:01:36.627Z",
-  "total_upcoming": 552,
+  "generated_at": "2026-12-28T11:30:59.653Z",
+  "total_upcoming": 551,
   "events": [
     {
       "id": "00d06840e7aa8e",
@@ -30,27 +30,6 @@
       "away_team": "England",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
-    },
-    {
-      "id": "5007ccd85b64e4",
-      "sport": "cricket",
-      "league": "Big Bash League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/big-bash-league.svg?v=1791f57c",
-      "start_time_utc": "2026-12-27T08:15:00.000Z",
-      "name": "Sydney Thunder Vs Melbourne Renegades",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Sydney Thunder",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/187758/image",
-      "away_team": "Melbourne Renegades",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/187761/image"
     },
     {
       "id": "095d46e096ba06",
@@ -1938,7 +1917,7 @@
       "name": "Darts",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
