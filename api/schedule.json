@@ -1,39 +1,7 @@
 {
-  "generated_at": "2026-12-28T04:01:05.878Z",
-  "total_upcoming": 550,
+  "generated_at": "2026-12-28T04:31:01.662Z",
+  "total_upcoming": 549,
   "events": [
-    {
-      "id": "dd5003d0834a02",
-      "sport": "cricket",
-      "league": "Trans-Tasman Trophy",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/trans-tasman-trophy.svg?v=9c29842d",
-      "start_time_utc": "2026-12-27T00:30:00.000Z",
-      "name": "Australia vs New Zealand",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "WILLOW - AQ",
-        "TNT SPORTS - AQ",
-        "FANCODE AQ",
-        "AUSTRALIA TV - AQ",
-        "TAPMAD - AQ [50 FPS]",
-        "WILLOW SPORTS AQ",
-        "TEN SPORTS HD",
-        "PTV SPORTS HD",
-        "FANCODE [IND]",
-        "SD STREAM"
-      ],
-      "home_team": "Australia",
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/au.svg",
-      "away_team": "New Zealand",
-      "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
-    },
     {
       "id": "ab4c33ecb6b1fd",
       "sport": "soccer",
