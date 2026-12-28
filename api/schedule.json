@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:30:59.111Z",
-  "total_upcoming": 551,
+  "generated_at": "2026-12-28T11:01:36.627Z",
+  "total_upcoming": 552,
   "events": [
     {
       "id": "00d06840e7aa8e",
@@ -1927,6 +1927,33 @@
       "away_team": "Adelaide Strikers",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/187763/image"
+    },
+    {
+      "id": "3fc6e52dc24396",
+      "sport": "football",
+      "league": "Darts Live - WM",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "start_time_utc": "2026-12-28T12:45:00.000Z",
+      "name": "Darts",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SPORT 1 DE AQ",
+        "NOVA SPORT CZ AQ",
+        "SKY SPORTS DARTS FHD",
+        "PDC.TV [FHD]",
+        "SD STREAM"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png"
     },
     {
       "id": "4f981bc88c39d0",
