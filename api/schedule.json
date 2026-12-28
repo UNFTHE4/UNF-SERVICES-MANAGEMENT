@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:30:59.672Z",
+  "generated_at": "2026-12-28T15:01:07.750Z",
   "total_upcoming": 550,
   "events": [
-    {
-      "id": "a2abb4b0913a92",
-      "sport": "soccer",
-      "league": "Scottish Premiership",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/scottish-premiership.svg?v=65b16af7",
-      "start_time_utc": "2026-12-27T12:00Z",
-      "name": "Hibernian at Heart of Midlothian",
-      "short_name": "HIBS @ HOM",
-      "venue": "Tynecastle Park",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Heart of Midlothian",
-      "home_team_id": "262",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-      "away_team": "Hibernian",
-      "away_team_id": "258",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png"
-    },
     {
       "id": "e2d88a90df1468",
       "sport": "soccer",
@@ -1902,6 +1881,31 @@
       "away_team": "Ghazl El Mahalla FC",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/58319/image"
+    },
+    {
+      "id": "d4e0cb91be2eb0",
+      "sport": "football",
+      "league": "Globe Soccer Awards",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/globe-soccer-awards.svg?v=e9a0caa2",
+      "start_time_utc": "2026-12-28T15:00:00.000Z",
+      "name": "Globe Soccer Awards",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "beIN ENGLISH FHD",
+        "beIN SPORTS FHD",
+        "beIN ESPNAOL FHD"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png"
     },
     {
       "id": "6111f880145f87",
@@ -8445,7 +8449,6 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN Deportes",
         "ESPN+"
       ],
       "home_team": "Real Sociedad",
@@ -8911,6 +8914,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN Deportes",
         "ESPN+"
       ],
       "home_team": "Espanyol",
