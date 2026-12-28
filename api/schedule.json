@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-28T03:01:07.396Z",
-  "total_upcoming": 556,
+  "generated_at": "2026-12-28T03:30:56.321Z",
+  "total_upcoming": 555,
   "events": [
-    {
-      "id": "7379373cd8da21",
-      "sport": "football",
-      "league": "NCAA - Football",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=2f851bab",
-      "start_time_utc": "2026-12-27T00:30Z",
-      "name": "Minnesota Golden Gophers at UCF Knights",
-      "short_name": "MINN VS UCF",
-      "venue": "Mountain America Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ABC",
-        "ERADM"
-      ],
-      "home_team": "UCF Knights",
-      "home_team_id": "2116",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-      "away_team": "Minnesota Golden Gophers",
-      "away_team_id": "135",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png"
-    },
     {
       "id": "dd5003d0834a02",
       "sport": "cricket",
