@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:31:32.023Z",
+  "generated_at": "2026-12-28T14:01:05.350Z",
   "total_upcoming": 549,
   "events": [
     {
@@ -70,7 +70,7 @@
       "sport": "football",
       "league": "Darts Live - WM",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=155daebb",
       "start_time_utc": "2026-12-27T12:45:00.000Z",
       "name": "Darts",
       "short_name": "",
@@ -1858,7 +1858,7 @@
       "sport": "football",
       "league": "Darts Live - WM",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=155daebb",
       "start_time_utc": "2026-12-28T12:45:00.000Z",
       "name": "Darts",
       "short_name": "",
