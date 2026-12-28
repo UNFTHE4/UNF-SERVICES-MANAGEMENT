@@ -1,52 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:00:55.839Z",
-  "total_upcoming": 530,
+  "generated_at": "2026-12-28T19:30:50.787Z",
+  "total_upcoming": 528,
   "events": [
-    {
-      "id": "521b7cc09917af",
-      "sport": "soccer",
-      "league": "Italian Serie B",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/italian-serie-b.svg?v=010d56ca",
-      "start_time_utc": "2026-12-27T16:15Z",
-      "name": "Pisa at Cesena",
-      "short_name": "PIS @ CES",
-      "venue": "Estadio Dino Manuzzi",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Cesena",
-      "home_team_id": "3337",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-      "away_team": "Pisa",
-      "away_team_id": "3956",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png"
-    },
-    {
-      "id": "b9a31058fa485d",
-      "sport": "soccer",
-      "league": "English Premier League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/english-premier-league.svg?v=daeff50f",
-      "start_time_utc": "2026-12-27T16:30Z",
-      "name": "Nottingham Forest at Manchester United",
-      "short_name": "NFO @ MAN",
-      "venue": "Old Trafford",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "USA Net",
-        "Tele"
-      ],
-      "home_team": "Manchester United",
-      "home_team_id": "360",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "away_team": "Nottingham Forest",
-      "away_team_id": "393",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-    },
     {
       "id": "4f33c72e1001f1",
       "sport": "soccer",
@@ -1530,8 +1485,11 @@
       "venue": "Estádio Cidade de Barcelos",
       "status": "LIVE",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "HD SERVER",
+        "SD STREAM"
+      ],
       "home_team": "Gil Vicente",
       "home_team_id": "3699",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
@@ -5665,7 +5623,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN"
+        "ESPN",
+        "ERADM"
       ],
       "home_team": "Ole Miss Rebels",
       "home_team_id": "145",
@@ -6587,7 +6546,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "TNT"
+        "TNT",
+        "ERADM"
       ],
       "home_team": "Notre Dame Fighting Irish",
       "home_team_id": "87",
@@ -7186,7 +7146,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN"
+        "ESPN",
+        "ERADM"
       ],
       "home_team": "Wake Forest Demon Deacons",
       "home_team_id": "154",
