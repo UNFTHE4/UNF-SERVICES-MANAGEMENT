@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T17:30:58.095Z",
-  "total_upcoming": 539,
+  "generated_at": "2026-12-28T17:59:45.750Z",
+  "total_upcoming": 540,
   "events": [
     {
       "id": "1ae123b6bd9254",
@@ -11352,6 +11352,27 @@
       "away_team": "St. Lawrence Saints",
       "away_team_id": "2779",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png"
+    },
+    {
+      "id": "702e4657326c49",
+      "sport": "hockey",
+      "league": "NCAA Men's Ice Hockey",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b",
+      "start_time_utc": "2027-01-03T21:00Z",
+      "name": "Guelph GUELPH at Quinnipiac Bobcats",
+      "short_name": "GUE @ QUIN",
+      "venue": "M&T Bank Arena",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Quinnipiac Bobcats",
+      "home_team_id": "2514",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+      "away_team": "Guelph GUELPH",
+      "away_team_id": "130105",
+      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b"
     },
     {
       "id": "74229501360fb1",
