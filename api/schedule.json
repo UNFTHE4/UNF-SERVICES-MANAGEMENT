@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:00:59.813Z",
+  "generated_at": "2026-12-28T22:30:58.018Z",
   "total_upcoming": 529,
   "events": [
     {
@@ -8270,8 +8270,10 @@
       "venue": "Petersen Events Center",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN2"
+      ],
       "home_team": "Pittsburgh Panthers",
       "home_team_id": "221",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
@@ -8987,8 +8989,10 @@
       "venue": "John Paul Jones Arena",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN2"
+      ],
       "home_team": "Virginia Cavaliers",
       "home_team_id": "258",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
