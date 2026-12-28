@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-28T08:31:05.567Z",
-  "total_upcoming": 553,
+  "generated_at": "2026-12-28T09:01:21.685Z",
+  "total_upcoming": 552,
   "events": [
-    {
-      "id": "4aebb6cf6282d2",
-      "sport": "football",
-      "league": "A-League Women",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/a-league-women.svg?v=74d503d4",
-      "start_time_utc": "2026-12-27T05:50:00.000Z",
-      "name": "Adelaide United Vs Central Coast Mariners",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Adelaide United",
-      "home_team_id": null,
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
-      "away_team": "Central Coast Mariners",
-      "away_team_id": null,
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png"
-    },
     {
       "id": "83d927c0a33a93",
       "sport": "soccer",
@@ -2702,7 +2681,7 @@
       "name": "Australia vs New Zealand",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
