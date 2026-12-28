@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:30:53.673Z",
-  "total_upcoming": 549,
+  "generated_at": "2026-12-28T08:01:09.000Z",
+  "total_upcoming": 552,
   "events": [
     {
       "id": "4aebb6cf6282d2",
@@ -193,7 +193,7 @@
       "sport": "football",
       "league": "Darts Live - WM",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=155daebb",
       "start_time_utc": "2026-12-27T12:45:00.000Z",
       "name": "Darts",
       "short_name": "",
@@ -1912,7 +1912,7 @@
       "name": "Macarthur FC at Sydney FC",
       "short_name": "MAC @ SYD",
       "venue": "Allianz Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3133,6 +3133,27 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png"
     },
     {
+      "id": "ff352b064248e0",
+      "sport": "basketball",
+      "league": "Euroleague",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/euroleague.svg?v=0755b344",
+      "start_time_utc": "2026-12-29T19:00:00.000Z",
+      "name": "Hapoel Tel-Aviv vs Maccabi Tel Aviv",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Hapoel Tel-Aviv",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/82179/image",
+      "away_team": "Maccabi Tel Aviv",
+      "away_team_id": null,
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/524.png"
+    },
+    {
       "id": "126bc0e8ce1988",
       "sport": "soccer",
       "league": "English Premier League",
@@ -3177,6 +3198,27 @@
       "away_team": "Brighton & Hove Albion",
       "away_team_id": "331",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+    },
+    {
+      "id": "bceb6a70fd8c42",
+      "sport": "basketball",
+      "league": "Euroleague",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/euroleague.svg?v=0755b344",
+      "start_time_utc": "2026-12-29T19:30:00.000Z",
+      "name": "Kosner Baskonia vs Valencia Basket",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Kosner Baskonia",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/3553/image",
+      "away_team": "Valencia Basket",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/3545/image"
     },
     {
       "id": "ea2b01dc303ec8",
@@ -3452,6 +3494,27 @@
       "away_team": "Cardiff City",
       "away_team_id": "347",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+    },
+    {
+      "id": "058776b7165d94",
+      "sport": "basketball",
+      "league": "Euroleague",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/euroleague.svg?v=0755b344",
+      "start_time_utc": "2026-12-29T20:00:00.000Z",
+      "name": "Real Madrid vs BC Dubai",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Real Madrid",
+      "home_team_id": null,
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "away_team": "BC Dubai",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/526165/image"
     },
     {
       "id": "ed92eb6ed7f07f",
