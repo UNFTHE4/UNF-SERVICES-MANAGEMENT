@@ -324,6 +324,11 @@
       "Boise State Broncos"
     ]
   },
+  "71": {
+    "names": [
+      "Bradley Braves"
+    ]
+  },
   "77": {
     "names": [
       "Northwestern Wildcats"
@@ -389,7 +394,8 @@
   },
   "93": {
     "names": [
-      "Athletic Club"
+      "Athletic Club",
+      "Murray State Racers"
     ]
   },
   "94": {
@@ -417,7 +423,8 @@
   },
   "98": {
     "names": [
-      "Las Palmas"
+      "Las Palmas",
+      "Western Kentucky Lady Toppers"
     ]
   },
   "99": {
@@ -1699,9 +1706,15 @@
       "Akron Zips"
     ]
   },
+  "2010": {
+    "names": [
+      "Alabama A&M Bulldogs"
+    ]
+  },
   "2011": {
     "names": [
-      "Alabama State Lady Hornets"
+      "Alabama State Lady Hornets",
+      "Alabama State Hornets"
     ]
   },
   "2016": {
@@ -1713,6 +1726,11 @@
   "2026": {
     "names": [
       "App State Mountaineers"
+    ]
+  },
+  "2029": {
+    "names": [
+      "Arkansas-Pine Bluff Golden Lions"
     ]
   },
   "2031": {
@@ -1774,6 +1792,11 @@
   "2099": {
     "names": [
       "Canisius Golden Griffins"
+    ]
+  },
+  "2115": {
+    "names": [
+      "Central Connecticut Blue Devils"
     ]
   },
   "2116": {
@@ -1851,6 +1874,11 @@
       "Florida Atlantic Owls"
     ]
   },
+  "2229": {
+    "names": [
+      "Florida International Panthers"
+    ]
+  },
   "2230": {
     "names": [
       "Fordham Rams"
@@ -1900,6 +1928,11 @@
   "2276": {
     "names": [
       "Al Ittihad"
+    ]
+  },
+  "2277": {
+    "names": [
+      "Houston Christian Huskies"
     ]
   },
   "2287": {
@@ -2131,7 +2164,8 @@
   },
   "2504": {
     "names": [
-      "Prairie View A&M Panthers"
+      "Prairie View A&M Panthers",
+      "Prairie View A&M Lady Panthers"
     ]
   },
   "2506": {
@@ -2297,6 +2331,11 @@
   "2619": {
     "names": [
       "Stony Brook Seawolves"
+    ]
+  },
+  "2623": {
+    "names": [
+      "Missouri State Lady Bears"
     ]
   },
   "2628": {
@@ -4023,6 +4062,11 @@
   "111943": {
     "names": [
       "Mount Aloysius Mounties"
+    ]
+  },
+  "111998": {
+    "names": [
+      "SUNY New Paltz Hawks"
     ]
   },
   "112358": {
