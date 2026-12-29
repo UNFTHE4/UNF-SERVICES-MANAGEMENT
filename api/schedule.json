@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-12-29T22:31:32.522Z",
-  "total_upcoming": 543,
+  "generated_at": "2026-12-29T23:01:06.506Z",
+  "total_upcoming": 541,
   "events": [
-    {
-      "id": "dd028e165a3172",
-      "sport": "hockey",
-      "league": "NCAA Men's Ice Hockey",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b",
-      "start_time_utc": "2026-12-28T20:00Z",
-      "name": "Ferris State Bulldogs at St. Lawrence Saints",
-      "short_name": "FRST @ USL",
-      "venue": "UBS Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "St. Lawrence Saints",
-      "home_team_id": "2779",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png",
-      "away_team": "Ferris State Bulldogs",
-      "away_team_id": "2222",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2222.png"
-    },
-    {
-      "id": "7a003a58aa0028",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-28T20:00Z",
-      "name": "Kent State Golden Flashes at Kentucky Wildcats",
-      "short_name": "KENT @ UK",
-      "venue": "Memorial Coliseum (KY)",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Kentucky Wildcats",
-      "home_team_id": "96",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-      "away_team": "Kent State Golden Flashes",
-      "away_team_id": "2309",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png"
-    },
     {
       "id": "cf757232b59c0d",
       "sport": "hockey",
@@ -1989,7 +1945,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN",
+        "ESPN2",
         "ERADM"
       ],
       "home_team": "Clemson Tigers",
@@ -2009,7 +1965,7 @@
       "name": "Long Island University Sharks at Florida Gators",
       "short_name": "LIU @ FLA",
       "venue": "Tower Hill Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2032,7 +1988,7 @@
       "name": "Michigan State Spartans at Michigan Wolverines",
       "short_name": "MSU @ MICH",
       "venue": "Crisler Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
