@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:31:04.920Z",
+  "generated_at": "2026-12-29T19:01:04.015Z",
   "total_upcoming": 553,
   "events": [
     {
@@ -1512,10 +1512,15 @@
       "name": "FC Famalicao at Casa Pia",
       "short_name": "FCF @ CPAC",
       "venue": "Estádio Municipal de Rio Maior",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "HD SERVER",
+        "PlayZ TV Live",
+        "HD STREAM [BK]",
+        "SD STREAM"
+      ],
       "home_team": "Casa Pia",
       "home_team_id": "21581",
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
@@ -1533,7 +1538,7 @@
       "name": "East Carolina Pirates at South Carolina Gamecocks",
       "short_name": "ECU VS SC",
       "venue": "Protective Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1556,7 +1561,7 @@
       "name": "Texas A&M-Corpus Christi Islanders at Houston Cougars",
       "short_name": "AMCC @ HOU",
       "venue": "Fertitta Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3360,7 +3365,9 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN+"
+        "ESPN+",
+        "TNT SPORTS - AQ",
+        "SPORTDIGITAL FUSSBALL - AQ"
       ],
       "home_team": "Brisbane Roar FC",
       "home_team_id": "5326",
@@ -3695,7 +3702,8 @@
       "has_video": true,
       "broadcasts": [
         "USA Net",
-        "Universo"
+        "Universo",
+        "SKY SPORTS PL - AQ"
       ],
       "home_team": "Aston Villa",
       "home_team_id": "362",
