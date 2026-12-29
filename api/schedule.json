@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:01:06.506Z",
-  "total_upcoming": 541,
+  "generated_at": "2026-12-29T23:31:00.332Z",
+  "total_upcoming": 540,
   "events": [
-    {
-      "id": "cf757232b59c0d",
-      "sport": "hockey",
-      "league": "World Junior Ice Hockey Championships",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/world-junior-ice-hockey-championships.svg?v=28f4128a",
-      "start_time_utc": "2026-12-28T20:30:00.000Z",
-      "name": "Slovakia U20 vs USA U20",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "U20",
-      "has_video": true,
-      "broadcasts": [],
-      "home_team": "Slovakia U20",
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/sk.svg",
-      "away_team": "USA U20",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/39515/image"
-    },
     {
       "id": "27c274a68d8b5f",
       "sport": "soccer",
@@ -1945,7 +1924,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN2",
+        "ESPN",
         "ERADM"
       ],
       "home_team": "Clemson Tigers",
@@ -2032,7 +2011,7 @@
       "name": "Oregon Ducks at Ohio State Buckeyes",
       "short_name": "ORE @ OSU",
       "venue": "Schottenstein Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
