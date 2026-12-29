@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-29T11:31:46.572Z",
-  "total_upcoming": 552,
+  "generated_at": "2026-12-29T12:00:56.612Z",
+  "total_upcoming": 551,
   "events": [
-    {
-      "id": "6f7f14c2645b79",
-      "sport": "cricket",
-      "league": "Basil D'Oliveira Trophy",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/basil-d-oliveira-trophy.svg?v=39880d31",
-      "start_time_utc": "2026-12-28T08:00:00.000Z",
-      "name": "South Africa vs England",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "WILLOW AQ",
-        "FANCODE - AQ",
-        "SKY CRICKET - AQ",
-        "WILLOW S2 - AQ",
-        "EUROSPORT EN AQ",
-        "TAPMAD - AQ",
-        "SD STREAM",
-        "FANCODE AQ (IND)"
-      ],
-      "home_team": "South Africa",
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/za.svg",
-      "away_team": "England",
-      "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
-    },
     {
       "id": "3fc6e52dc24396",
       "sport": "football",
