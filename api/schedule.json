@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:00:57.271Z",
+  "generated_at": "2026-12-29T14:31:22.633Z",
   "total_upcoming": 552,
   "events": [
     {
@@ -1204,9 +1204,9 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "T SPORTS - AQ",
         "T SPORTS FHD",
         "T SPORTS HD",
-        "T SPORTS - AQ",
         "FANCODE [IND]"
       ],
       "home_team": null,
@@ -8012,7 +8012,7 @@
       "name": "Maryville (Mo) Saints at Quinnipiac Bobcats",
       "short_name": "MAR @ QUIN",
       "venue": "M&T Bank Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
