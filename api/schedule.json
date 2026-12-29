@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:01:04.015Z",
+  "generated_at": "2026-12-29T19:30:58.768Z",
   "total_upcoming": 553,
   "events": [
     {
@@ -1626,7 +1626,7 @@
       "name": "Leeds United at Hull City",
       "short_name": "LEE @ HUL",
       "venue": "The MKM Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1649,7 +1649,7 @@
       "name": "Brighton & Hove Albion at Tottenham Hotspur",
       "short_name": "BHA @ TOT",
       "venue": "Tottenham Hotspur Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2442,7 +2442,10 @@
       "has_video": true,
       "broadcasts": [
         "ESPN+",
-        "CBJNHL"
+        "CBJNHL",
+        "PREMIER SPORTS AQ",
+        "SKY SPORTS MIX DE AQ",
+        "SKY TOP EVENT DE AQ"
       ],
       "home_team": "Montreal Canadiens",
       "home_team_id": "10",
