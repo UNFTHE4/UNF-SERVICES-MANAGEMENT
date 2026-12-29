@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T11:01:02.536Z",
-  "total_upcoming": 553,
+  "generated_at": "2026-12-29T11:31:46.572Z",
+  "total_upcoming": 552,
   "events": [
     {
       "id": "6f7f14c2645b79",
@@ -31,27 +31,6 @@
       "away_team": "England",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
-    },
-    {
-      "id": "9c21c3af970320",
-      "sport": "cricket",
-      "league": "Big Bash League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/big-bash-league.svg?v=1791f57c",
-      "start_time_utc": "2026-12-28T08:15:00.000Z",
-      "name": "Brisbane Heat Vs Adelaide Strikers",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Brisbane Heat",
-      "home_team_id": null,
-      "home_logo": "https://img.sofascore.com/api/v1/team/187736/image",
-      "away_team": "Adelaide Strikers",
-      "away_team_id": null,
-      "away_logo": "https://img.sofascore.com/api/v1/team/187763/image"
     },
     {
       "id": "3fc6e52dc24396",
@@ -1277,7 +1256,7 @@
       "name": "Darts",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
