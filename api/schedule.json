@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T05:41:50.092Z",
-  "total_upcoming": 552,
+  "generated_at": "2026-12-29T06:01:07.781Z",
+  "total_upcoming": 553,
   "events": [
     {
       "id": "3c9ad915bd95bb",
@@ -107,7 +107,7 @@
       "sport": "football",
       "league": "Darts Live - WM",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=155daebb",
       "start_time_utc": "2026-12-28T12:45:00.000Z",
       "name": "Darts",
       "short_name": "",
@@ -10972,27 +10972,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
     },
     {
-      "id": "728f1c57a066ee",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2027-01-04T05:00Z",
-      "name": "Grambling Tigers at Texas Southern Tigers",
-      "short_name": "GRAM @ TXSO",
-      "venue": "H&PE Arena",
-      "status": "SCHEDULED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Texas Southern Tigers",
-      "home_team_id": "2640",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
-      "away_team": "Grambling Tigers",
-      "away_team_id": "2755",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
-    },
-    {
       "id": "ff2ace53259849",
       "sport": "tennis",
       "league": "WTA",
@@ -11054,6 +11033,27 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/ESPN-icon-tennis.png"
+    },
+    {
+      "id": "728f1c57a066ee",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
+      "start_time_utc": "2027-01-04T05:00Z",
+      "name": "Grambling Tigers at Texas Southern Tigers",
+      "short_name": "GRAM @ TXSO",
+      "venue": "H&PE Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Texas Southern Tigers",
+      "home_team_id": "2640",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+      "away_team": "Grambling Tigers",
+      "away_team_id": "2755",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
     },
     {
       "id": "47095ded744911",
@@ -11992,6 +11992,27 @@
       "away_team": "Houston Texans",
       "away_team_id": "34",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
+    },
+    {
+      "id": "b423ddebd28953",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
+      "start_time_utc": "2027-01-05T01:30Z",
+      "name": "Grambling Tigers at Texas Southern Tigers",
+      "short_name": "GRAM @ TXSO",
+      "venue": "H&PE Arena",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Texas Southern Tigers",
+      "home_team_id": "2640",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+      "away_team": "Grambling Tigers",
+      "away_team_id": "2755",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
     },
     {
       "id": "4ebae8c1b320e7",
