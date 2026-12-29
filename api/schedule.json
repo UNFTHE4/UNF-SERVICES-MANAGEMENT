@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T14:31:22.633Z",
-  "total_upcoming": 552,
+  "generated_at": "2026-12-29T15:01:10.112Z",
+  "total_upcoming": 557,
   "events": [
     {
       "id": "3fc6e52dc24396",
@@ -1585,6 +1585,27 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/43560/image"
     },
     {
+      "id": "a5b8a0bfe549fb",
+      "sport": "hockey",
+      "league": "World Junior Ice Hockey Championships",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/world-junior-ice-hockey-championships.svg?v=28f4128a",
+      "start_time_utc": "2026-12-29T18:00:00.000Z",
+      "name": "Switzerland U20 vs Czechia U20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "U20",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Switzerland U20",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/ch.svg",
+      "away_team": "Czechia U20",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/cz.svg"
+    },
+    {
       "id": "840d4875331895",
       "sport": "soccer",
       "league": "Portuguese Primeira Liga",
@@ -2165,6 +2186,27 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
     },
     {
+      "id": "8a4e5cdb4ab1d1",
+      "sport": "hockey",
+      "league": "World Junior Ice Hockey Championships",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/world-junior-ice-hockey-championships.svg?v=28f4128a",
+      "start_time_utc": "2026-12-29T20:30:00.000Z",
+      "name": "Finland U20 vs USA U20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "U20",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Finland U20",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/fi.svg",
+      "away_team": "USA U20",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/39515/image"
+    },
+    {
       "id": "856358a6fefcce",
       "sport": "hockey",
       "league": "NCAA Men's Ice Hockey",
@@ -2321,6 +2363,27 @@
       "away_team": "Michigan State Spartans",
       "away_team_id": "127",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+    },
+    {
+      "id": "7a0edb06f699b3",
+      "sport": "hockey",
+      "league": "World Junior Ice Hockey Championships",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/world-junior-ice-hockey-championships.svg?v=28f4128a",
+      "start_time_utc": "2026-12-29T23:00:00.000Z",
+      "name": "Norway U20 vs Canada U20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "U20",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Norway U20",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/no.svg",
+      "away_team": "Canada U20",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/ca.svg"
     },
     {
       "id": "050d7c32535a9d",
@@ -3073,6 +3136,27 @@
       "away_team": "Northern Michigan Wildcats",
       "away_team_id": "128",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/128.png"
+    },
+    {
+      "id": "b999dbadb6f148",
+      "sport": "hockey",
+      "league": "World Junior Ice Hockey Championships",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/world-junior-ice-hockey-championships.svg?v=28f4128a",
+      "start_time_utc": "2026-12-30T01:30:00.000Z",
+      "name": "Sweden U20 vs Germany U20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "U20",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Sweden U20",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/se.svg",
+      "away_team": "Germany U20",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/de.svg"
     },
     {
       "id": "1f610c78a13635",
@@ -7099,7 +7183,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ABC"
+        "ABC",
+        "ERADM"
       ],
       "home_team": "Wisconsin Badgers",
       "home_team_id": "275",
@@ -8796,7 +8881,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ABC"
+        "ABC",
+        "ERADM"
       ],
       "home_team": "LSU Tigers",
       "home_team_id": "99",
@@ -9310,6 +9396,38 @@
       "away_team": "Perth Glory FC",
       "away_team_id": "5322",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png"
+    },
+    {
+      "id": "a30ea932320093",
+      "sport": "cricket",
+      "league": "Basil D'Oliveira Trophy",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/basil-d-oliveira-trophy.svg?v=39880d31",
+      "start_time_utc": "2027-01-03T08:30:00.000Z",
+      "name": "South Africa vs England",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "WILLOW - AQ",
+        "FANCODE - AQ",
+        "SKY CRICKET - AQ",
+        "TAPMAD AQ",
+        "WILLOW S2 - AQ",
+        "EUROSPORT EN AQ",
+        "A SPORTS HD",
+        "SD STREAM",
+        "FANCODE [IND]",
+        "SD STREAM"
+      ],
+      "home_team": "South Africa",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/za.svg",
+      "away_team": "England",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/gb-eng.svg"
     },
     {
       "id": "ade9eec7affcf4",
@@ -10393,7 +10511,7 @@
       "name": "Guelph GUELPH at Quinnipiac Bobcats",
       "short_name": "GUE @ QUIN",
       "venue": "M&T Bank Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -10670,7 +10788,7 @@
       "name": "Maryville (Mo) Saints at Holy Cross Crusaders",
       "short_name": "MAR @ HC",
       "venue": "Hart Center Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -11034,29 +11152,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
     },
     {
-      "id": "47095ded744911",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2027-01-04T18:00Z",
-      "name": "Long Island University Sharks at New Haven Chargers",
-      "short_name": "LIU @ NHVN",
-      "venue": "Jeffery P. Hazell Athletics Center",
-      "status": "SCHEDULED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NEC Front Row"
-      ],
-      "home_team": "New Haven Chargers",
-      "home_team_id": "2441",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-      "away_team": "Long Island University Sharks",
-      "away_team_id": "112358",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png"
-    },
-    {
       "id": "327160ddf6e6b4",
       "sport": "soccer",
       "league": "Spanish LALIGA 2",
@@ -11356,7 +11451,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "NBCSN"
+        "NBCSN",
+        "Peacock"
       ],
       "home_team": "Indiana Pacers",
       "home_team_id": "11",
@@ -11456,6 +11552,29 @@
       "away_team": "SE Louisiana Lions",
       "away_team_id": "2545",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png"
+    },
+    {
+      "id": "c0c69630d8abce",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
+      "start_time_utc": "2027-01-05T00:00Z",
+      "name": "Long Island University Sharks at New Haven Chargers",
+      "short_name": "LIU @ NHVN",
+      "venue": "Jeffery P. Hazell Athletics Center",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "NEC Front Row"
+      ],
+      "home_team": "New Haven Chargers",
+      "home_team_id": "2441",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+      "away_team": "Long Island University Sharks",
+      "away_team_id": "112358",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png"
     },
     {
       "id": "d054a9e749c517",
