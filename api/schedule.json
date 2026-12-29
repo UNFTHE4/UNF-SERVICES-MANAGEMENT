@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-29T00:31:01.264Z",
-  "total_upcoming": 572,
+  "generated_at": "2026-12-29T01:01:02.265Z",
+  "total_upcoming": 571,
   "events": [
-    {
-      "id": "ff088f79a8f224",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=dade071e",
-      "start_time_utc": "2026-12-27T22:00Z",
-      "name": "New York Rangers at St. Louis Blues",
-      "short_name": "NYR @ STL",
-      "venue": "Enterprise Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "MSG2",
-        "Blues App",
-        "BN+"
-      ],
-      "home_team": "St. Louis Blues",
-      "home_team_id": "19",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
-      "away_team": "New York Rangers",
-      "away_team_id": "13",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png"
-    },
     {
       "id": "467ab636184d93",
       "sport": "basketball",
