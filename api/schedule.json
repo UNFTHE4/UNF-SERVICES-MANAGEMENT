@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:01:07.056Z",
+  "generated_at": "2026-12-29T02:31:19.561Z",
   "total_upcoming": 564,
   "events": [
     {
@@ -6243,6 +6243,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports"
       ],
       "home_team": "Nashville Predators",
@@ -6266,6 +6267,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "CHSN",
         "NESN"
       ],
@@ -6358,6 +6360,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSGSN",
         "KCOP",
         "Prime Video (Local)",
@@ -6384,6 +6387,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "NBC Sports Phil",
         "NBC Sports BA"
       ],
@@ -7669,6 +7673,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports"
       ],
       "home_team": "Florida Panthers",
@@ -8179,7 +8184,9 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "DSN"
+        "ESPN+",
+        "DSN",
+        "ABC32"
       ],
       "home_team": "Detroit Red Wings",
       "home_team_id": "5",
@@ -8746,6 +8753,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSGB",
         "The Spot - MTN"
       ],
@@ -8770,6 +8778,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MNMT"
       ],
       "home_team": "Washington Capitals",
@@ -8793,6 +8802,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports",
         "CARNHL",
         "WRAL-TV"
@@ -8818,6 +8828,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "CBJNHL",
         "NESN"
       ],
@@ -8842,6 +8853,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Blues App",
         "BN+",
         "MINNHL"
@@ -8865,8 +8877,10 @@
       "venue": "Canada Life Centre",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN+"
+      ],
       "home_team": "Winnipeg Jets",
       "home_team_id": "28",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
@@ -8888,6 +8902,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "NBC Sports BA"
       ],
       "home_team": "San Jose Sharks",
@@ -9321,6 +9336,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "CHSN",
         "Prime Video (Local)"
       ],
@@ -9466,6 +9482,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSG",
         "ABTV"
       ],
@@ -9515,6 +9532,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Utah 16",
         "Mammoth+"
       ],
@@ -9539,6 +9557,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports",
         "Altitude Sports"
       ],
@@ -9563,6 +9582,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSGSN",
         "KONG",
         "Prime Video (Local)"
@@ -10479,8 +10499,10 @@
       "venue": "PPG Paints Arena",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN+"
+      ],
       "home_team": "Pittsburgh Penguins",
       "home_team_id": "16",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
@@ -10954,6 +10976,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSG",
         "CBJNHL"
       ],
@@ -11098,6 +11121,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Blues App",
         "BN+"
       ],
@@ -11191,6 +11215,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "NBC Sports Phil",
         "KCOP",
         "Prime Video (Local)",
@@ -11217,6 +11242,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "KONG",
         "Prime Video (Local)"
       ],
@@ -12092,6 +12118,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSGB"
       ],
       "home_team": "Buffalo Sabres",
@@ -12115,6 +12142,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "CHSN"
       ],
       "home_team": "Montreal Canadiens",
@@ -12138,6 +12166,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MNMT"
       ],
       "home_team": "Washington Capitals",
@@ -12234,6 +12263,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "DSN",
         "KDFI",
         "Prime Video (Local)"
@@ -12356,6 +12386,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "Scripps Sports",
         "Altitude Sports"
       ],
@@ -12405,6 +12436,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "NBC Sports Phil +",
         "ABTV"
       ],
@@ -12429,6 +12461,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
+        "ESPN+",
         "MSGSN",
         "NBC Sports BA"
       ],
