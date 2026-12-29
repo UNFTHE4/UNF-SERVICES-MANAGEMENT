@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T09:30:56.640Z",
-  "total_upcoming": 553,
+  "generated_at": "2026-12-29T10:00:58.187Z",
+  "total_upcoming": 554,
   "events": [
     {
       "id": "3c9ad915bd95bb",
@@ -2760,6 +2760,35 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png"
+    },
+    {
+      "id": "4e93737ec98280",
+      "sport": "cricket",
+      "league": "Trans-Tasman Trophy",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/trans-tasman-trophy.svg?v=9c29842d",
+      "start_time_utc": "2026-12-30T00:30:00.000Z",
+      "name": "Australia vs New Zealand",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "WILLOW",
+        "TNT SPORTS - AQ",
+        "FANCODE AQ",
+        "TAPMAD - AQ [50 FPS]",
+        "WILLOW SPORTS AQ",
+        "TEN SPORTS HD",
+        "PTV SPORTS HD"
+      ],
+      "home_team": "Australia",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/au.svg",
+      "away_team": "New Zealand",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
     },
     {
       "id": "70a079fbccbb8c",
