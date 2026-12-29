@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:01:10.112Z",
+  "generated_at": "2026-12-29T15:30:56.021Z",
   "total_upcoming": 557,
   "events": [
     {
@@ -1594,7 +1594,7 @@
       "name": "Switzerland U20 vs Czechia U20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "U20",
       "has_video": true,
       "broadcasts": [],
@@ -2195,7 +2195,7 @@
       "name": "Finland U20 vs USA U20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "U20",
       "has_video": true,
       "broadcasts": [],
@@ -2374,7 +2374,7 @@
       "name": "Norway U20 vs Canada U20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "U20",
       "has_video": true,
       "broadcasts": [],
@@ -3147,7 +3147,7 @@
       "name": "Sweden U20 vs Germany U20",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "U20",
       "has_video": true,
       "broadcasts": [],
@@ -9407,7 +9407,7 @@
       "name": "South Africa vs England",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -11415,6 +11415,27 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png"
     },
     {
+      "id": "fd638110cba550",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
+      "start_time_utc": "2027-01-04T23:30Z",
+      "name": "Grambling Lady Tigers at Texas Southern Tigers",
+      "short_name": "GRAM @ TXSO",
+      "venue": "H&PE Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Texas Southern Tigers",
+      "home_team_id": "2640",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+      "away_team": "Grambling Lady Tigers",
+      "away_team_id": "2755",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
+    },
+    {
       "id": "5020f4662f5ae5",
       "sport": "basketball",
       "league": "NCAA Women's Basketball",
@@ -11563,7 +11584,7 @@
       "name": "Long Island University Sharks at New Haven Chargers",
       "short_name": "LIU @ NHVN",
       "venue": "Jeffery P. Hazell Athletics Center",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -11669,27 +11690,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png"
     },
     {
-      "id": "3d70ccd84c2309",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2027-01-05T00:00Z",
-      "name": "Grambling Lady Tigers at Texas Southern Tigers",
-      "short_name": "GRAM @ TXSO",
-      "venue": "H&PE Arena",
-      "status": "SCHEDULED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Texas Southern Tigers",
-      "home_team_id": "2640",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
-      "away_team": "Grambling Lady Tigers",
-      "away_team_id": "2755",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
-    },
-    {
       "id": "d8fcb786c0559c",
       "sport": "basketball",
       "league": "NCAA Women's Basketball",
@@ -11757,29 +11757,6 @@
       "away_team": "Northwestern State Demons",
       "away_team_id": "2466",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png"
-    },
-    {
-      "id": "c887db7a2edd5c",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2027-01-05T00:30Z",
-      "name": "Stephen F. Austin Lumberjacks at McNeese Cowboys",
-      "short_name": "SFA @ MCN",
-      "venue": "Townsley Law Arena",
-      "status": "SCHEDULED",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "CBSSN"
-      ],
-      "home_team": "McNeese Cowboys",
-      "home_team_id": "2377",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
-      "away_team": "Stephen F. Austin Lumberjacks",
-      "away_team_id": "2617",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png"
     },
     {
       "id": "9ef024d9a9d37a",
@@ -12209,6 +12186,29 @@
       "away_team": "Vegas Golden Knights",
       "away_team_id": "37",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png"
+    },
+    {
+      "id": "b4ada1adaf414d",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
+      "start_time_utc": "2027-01-05T02:30Z",
+      "name": "Stephen F. Austin Lumberjacks at McNeese Cowboys",
+      "short_name": "SFA @ MCN",
+      "venue": "Townsley Law Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "CBSSN"
+      ],
+      "home_team": "McNeese Cowboys",
+      "home_team_id": "2377",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+      "away_team": "Stephen F. Austin Lumberjacks",
+      "away_team_id": "2617",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png"
     },
     {
       "id": "a5e7aaeb538f1a",
