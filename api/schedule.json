@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:31:00.704Z",
-  "total_upcoming": 559,
+  "generated_at": "2026-12-29T04:01:07.750Z",
+  "total_upcoming": 557,
   "events": [
     {
       "id": "acce6f2076fcc6",
@@ -33,56 +33,6 @@
       "away_team": "New Zealand",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
-    },
-    {
-      "id": "35ae9d8f6e9539",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-28T01:00Z",
-      "name": "Indiana Pacers at Denver Nuggets",
-      "short_name": "IND @ DEN",
-      "venue": "Ball Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA League Pass",
-        "DAZN IND"
-      ],
-      "home_team": "Denver Nuggets",
-      "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "away_team": "Indiana Pacers",
-      "away_team_id": "11",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-    },
-    {
-      "id": "64dc1464878ca7",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=dade071e",
-      "start_time_utc": "2026-12-28T01:00Z",
-      "name": "Colorado Avalanche at Anaheim Ducks",
-      "short_name": "COL @ ANA",
-      "venue": "Honda Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "KTTV",
-        "Prime Video (Local)",
-        "Altitude 2 Sports"
-      ],
-      "home_team": "Anaheim Ducks",
-      "home_team_id": "25",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
-      "away_team": "Colorado Avalanche",
-      "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
     },
     {
       "id": "c4c48c66348f31",
