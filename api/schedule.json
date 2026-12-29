@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:01:05.134Z",
+  "generated_at": "2026-12-29T20:31:21.240Z",
   "total_upcoming": 552,
   "events": [
     {
@@ -1894,27 +1894,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
     },
     {
-      "id": "2c3540409f0b8d",
-      "sport": "hockey",
-      "league": "NCAA Men's Ice Hockey",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b",
-      "start_time_utc": "2026-12-29T20:00Z",
-      "name": "Army Black Knights at St. Lawrence Saints",
-      "short_name": "ARMY @ USL",
-      "venue": "UBS Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "St. Lawrence Saints",
-      "home_team_id": "2779",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png",
-      "away_team": "Army Black Knights",
-      "away_team_id": "349",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
-    },
-    {
       "id": "071942e67f17f4",
       "sport": "basketball",
       "league": "NCAA Women's Basketball",
@@ -1936,6 +1915,27 @@
       "away_team": "USC Trojans",
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+    },
+    {
+      "id": "2c3540409f0b8d",
+      "sport": "hockey",
+      "league": "NCAA Men's Ice Hockey",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b",
+      "start_time_utc": "2026-12-29T20:00Z",
+      "name": "Army Black Knights at St. Lawrence Saints",
+      "short_name": "ARMY @ USL",
+      "venue": "UBS Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "St. Lawrence Saints",
+      "home_team_id": "2779",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png",
+      "away_team": "Army Black Knights",
+      "away_team_id": "349",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
     },
     {
       "id": "cd10194a7ee24c",
@@ -2031,7 +2031,7 @@
       "name": "Manchester City at Everton",
       "short_name": "MNC @ EVE",
       "venue": "Hill Dickinson Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2055,7 +2055,7 @@
       "name": "West Ham United at Southampton",
       "short_name": "WHU @ SOU",
       "venue": "St. Mary's Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -7138,8 +7138,10 @@
       "venue": "Lloyd Noble Center",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN"
+      ],
       "home_team": "Oklahoma Sooners",
       "home_team_id": "201",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
@@ -7514,7 +7516,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN2"
+        "ESPN"
       ],
       "home_team": "Pittsburgh Panthers",
       "home_team_id": "221",
@@ -8939,8 +8941,11 @@
       "venue": "Food City Center",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
+      "has_video": true,
+      "broadcasts": [
+        "ESPN",
+        "Disney+"
+      ],
       "home_team": "Tennessee Volunteers",
       "home_team_id": "2633",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
