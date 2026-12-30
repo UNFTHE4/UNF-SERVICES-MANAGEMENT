@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-30T19:00:57.693Z",
-  "total_upcoming": 584,
+  "generated_at": "2026-12-30T19:31:03.160Z",
+  "total_upcoming": 583,
   "events": [
-    {
-      "id": "81596da4eefb99",
-      "sport": "mma",
-      "league": "OKTAGON 100",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/oktagon-100.svg?v=ec14c299",
-      "start_time_utc": "2026-12-29T16:30:00.000Z",
-      "name": "JOTKO vs MURADOV",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "JOTKO",
-      "home_team_id": null,
-      "home_logo": "https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/mixed-martial-arts.svg?v=1797343258707",
-      "away_team": "MURADOV",
-      "away_team_id": null,
-      "away_logo": "https://rawcdn.githack.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/mixed-martial-arts.svg?v=1797343258707"
-    },
     {
       "id": "3eedbbabc49648",
       "sport": "basketball",
@@ -2434,7 +2413,7 @@
       "name": "Brentford at Coventry City",
       "short_name": "BRE @ COV",
       "venue": "Coventry Building Society Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2457,11 +2436,14 @@
       "name": "AFC Bournemouth at Crystal Palace",
       "short_name": "BOU @ CRY",
       "venue": "Selhurst Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "Peacock"
+        "Peacock",
+        "FUBO SPORTS - AQ",
+        "PlayZTV Live",
+        "MYCO BD - AQ"
       ],
       "home_team": "Crystal Palace",
       "home_team_id": "384",
@@ -2480,7 +2462,7 @@
       "name": "Arsenal at Fulham",
       "short_name": "ARS @ FUL",
       "venue": "Craven Cottage",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2503,7 +2485,7 @@
       "name": "Sunderland at Manchester United",
       "short_name": "SUN @ MAN",
       "venue": "Old Trafford",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2526,7 +2508,7 @@
       "name": "Nottingham Forest at Newcastle United",
       "short_name": "NFO @ NEW",
       "venue": "St. James' Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
