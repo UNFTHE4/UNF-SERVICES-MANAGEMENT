@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:01:24.349Z",
+  "generated_at": "2026-12-30T16:30:54.548Z",
   "total_upcoming": 589,
   "events": [
-    {
-      "id": "6ebb7c41f507fa",
-      "sport": "cricket",
-      "league": "D3 Trophy T20 2026",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=1ec78a63",
-      "start_time_utc": "2026-12-29T12:30:00.000Z",
-      "name": "D3 Trophy T20",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "T SPORTS - AQ",
-        "T SPORTS FHD",
-        "T SPORTS HD",
-        "FANCODE [IND]"
-      ],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
-    },
     {
       "id": "a8ad0e4dbec80e",
       "sport": "football",
@@ -2414,7 +2388,7 @@
       "name": "Louisville Cardinals at Auburn Tigers",
       "short_name": "LOU VS AUB",
       "venue": "EverBank Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -3970,6 +3944,32 @@
       "away_team": "Rockets",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/3412/image"
+    },
+    {
+      "id": "90a582c11c1838",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=1ec78a63",
+      "start_time_utc": "2026-12-31T06:30:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "T SPORTS"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
     },
     {
       "id": "a764bd3b39f0b4",
