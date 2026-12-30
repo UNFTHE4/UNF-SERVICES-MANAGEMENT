@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:01:02.769Z",
+  "generated_at": "2026-12-30T20:31:02.265Z",
   "total_upcoming": 582,
   "events": [
     {
@@ -2790,14 +2790,21 @@
       "name": "Liverpool at Aston Villa",
       "short_name": "LIV @ AVL",
       "venue": "Villa Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
         "USA Net",
         "Universo",
+        "FUBO SPORTS - AQ",
+        "FUBO SPORTS FHD",
+        "SKY SPORTS PL - AQ",
+        "STAN SPORTS FHD",
+        "MYCO BD - AQ",
         "PlayZTV Live",
-        "SKY SPORTS PL - AQ"
+        "BeIN Arabic HD",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "home_team": "Aston Villa",
       "home_team_id": "362",
@@ -2816,7 +2823,7 @@
       "name": "Chelsea at Ipswich Town",
       "short_name": "CHE @ IPS",
       "venue": "Portman Road",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2839,7 +2846,7 @@
       "name": "Alverca at Estoril",
       "short_name": "ALV @ EPF",
       "venue": "Estádio António Coimbra da Mota",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -2881,7 +2888,7 @@
       "name": "Lindenwood Lions at Michigan Tech Huskies",
       "short_name": "LIN @ MTU",
       "venue": "Van Andel Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
