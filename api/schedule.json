@@ -1,57 +1,7 @@
 {
-  "generated_at": "2026-12-30T04:31:18.941Z",
-  "total_upcoming": 566,
+  "generated_at": "2026-12-30T05:01:16.796Z",
+  "total_upcoming": 564,
   "events": [
-    {
-      "id": "398e9ce96a8a1a",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-29T02:00Z",
-      "name": "Golden State Warriors at Phoenix Suns",
-      "short_name": "GS @ PHX",
-      "venue": "Mortgage Matchup Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA League Pass",
-        "Arizona's Family CBS5",
-        "Suns Live",
-        "KPHE",
-        "KPHO"
-      ],
-      "home_team": "Phoenix Suns",
-      "home_team_id": "21",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "away_team": "Golden State Warriors",
-      "away_team_id": "9",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
-    },
-    {
-      "id": "89d88269e62712",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-29T02:00Z",
-      "name": "Incarnate Word Cardinals at Arizona Wildcats",
-      "short_name": "UIW @ ARIZ",
-      "venue": "McKale Center at ALKEME Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "truTV"
-      ],
-      "home_team": "Arizona Wildcats",
-      "home_team_id": "12",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-      "away_team": "Incarnate Word Cardinals",
-      "away_team_id": "2916",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png"
-    },
     {
       "id": "d6aca0253244f8",
       "sport": "hockey",
