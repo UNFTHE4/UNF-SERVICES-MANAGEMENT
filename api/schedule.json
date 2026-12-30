@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:01:04.811Z",
-  "total_upcoming": 575,
+  "generated_at": "2026-12-30T21:31:02.887Z",
+  "total_upcoming": 577,
   "events": [
     {
       "id": "840d4875331895",
@@ -2811,8 +2811,7 @@
       "has_video": true,
       "broadcasts": [
         "ESPN+",
-        "MSGSN",
-        "MNMT"
+        "MSGSN"
       ],
       "home_team": "New York Islanders",
       "home_team_id": "12",
@@ -3706,7 +3705,8 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN+"
+        "ESPN+",
+        "TNT SPORTS - AQ"
       ],
       "home_team": "Central Coast Mariners FC",
       "home_team_id": "5325",
@@ -3756,6 +3756,27 @@
       "away_team": "STA",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/187762/image"
+    },
+    {
+      "id": "e87f378fddb5ca",
+      "sport": "football",
+      "league": "Taça de Portugal",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ta-a-de-portugal.svg?v=433f6389",
+      "start_time_utc": "2026-12-31T11:00:00.000Z",
+      "name": "Felgueiras vs CF Estrela Amadora",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [],
+      "home_team": "Felgueiras",
+      "home_team_id": null,
+      "home_logo": "https://img.sofascore.com/api/v1/team/3030/image",
+      "away_team": "CF Estrela Amadora",
+      "away_team_id": null,
+      "away_logo": "https://img.sofascore.com/api/v1/team/3035/image"
     },
     {
       "id": "57f8fd57d27db0",
@@ -10099,6 +10120,35 @@
       "away_team": "Maryville (Mo) Saints",
       "away_team_id": "132633",
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-ice-hockey.svg?v=943a229b"
+    },
+    {
+      "id": "a84b1cb8548ce7",
+      "sport": "cricket",
+      "league": "Trans-Tasman Trophy",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/trans-tasman-trophy.svg?v=9c29842d",
+      "start_time_utc": "2027-01-03T23:30:00.000Z",
+      "name": "Australia vs New Zealand",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "TNT SPORTS - AQ",
+        "FANCODE AQ",
+        "TAPMAD - AQ [50 FPS]",
+        "WILLOW SPORTS AQ",
+        "TEN SPORTS HD",
+        "PTV SPORTS HD",
+        "SD STREAM"
+      ],
+      "home_team": "Australia",
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/au.svg",
+      "away_team": "New Zealand",
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
     },
     {
       "id": "f46c97f8993e7a",
