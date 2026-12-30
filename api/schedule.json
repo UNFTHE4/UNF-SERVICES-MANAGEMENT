@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:30:56.502Z",
-  "total_upcoming": 571,
+  "generated_at": "2026-12-30T04:01:04.434Z",
+  "total_upcoming": 566,
   "events": [
     {
       "id": "c05e28442f9dde",
@@ -30,125 +30,6 @@
       "away_team": "New Zealand",
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/nz.svg"
-    },
-    {
-      "id": "54f1d9d5580b1d",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-29T01:00Z",
-      "name": "Cleveland Cavaliers at Boston Celtics",
-      "short_name": "CLE @ BOS",
-      "venue": "TD Garden",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBC"
-      ],
-      "home_team": "Boston Celtics",
-      "home_team_id": "2",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "away_team": "Cleveland Cavaliers",
-      "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
-    },
-    {
-      "id": "b4ee2db7012e3d",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=3731bc24",
-      "start_time_utc": "2026-12-29T01:00Z",
-      "name": "Washington State Cougars at LSU Tigers",
-      "short_name": "WSU @ LSU",
-      "venue": "Pete Maravich Assembly Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "LSU Tigers",
-      "home_team_id": "99",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
-      "away_team": "Washington State Cougars",
-      "away_team_id": "265",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png"
-    },
-    {
-      "id": "5234f018d58f1f",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-29T01:00Z",
-      "name": "Harvard Crimson at Texas Longhorns",
-      "short_name": "HARV @ TEX",
-      "venue": "Moody Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Texas Longhorns",
-      "home_team_id": "251",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-      "away_team": "Harvard Crimson",
-      "away_team_id": "108",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png"
-    },
-    {
-      "id": "c874ef87b88df8",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=dade071e",
-      "start_time_utc": "2026-12-29T01:00Z",
-      "name": "San Jose Sharks at Winnipeg Jets",
-      "short_name": "SJ @ WPG",
-      "venue": "Canada Life Centre",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "NBC Sports BA"
-      ],
-      "home_team": "Winnipeg Jets",
-      "home_team_id": "28",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
-      "away_team": "San Jose Sharks",
-      "away_team_id": "18",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
-    },
-    {
-      "id": "afba9fede73eca",
-      "sport": "fight",
-      "league": "WWE Monday Night RAW",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/wwe-monday-night-raw.svg?v=7d26923e",
-      "start_time_utc": "2026-12-29T01:00:00.000Z",
-      "name": "WWE RAW",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "PLAYZ TV",
-        "SD STREAM",
-        "SD STREAM BK",
-        "HD SERVER"
-      ],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg"
     },
     {
       "id": "bdb0b6d7a2d6c0",
