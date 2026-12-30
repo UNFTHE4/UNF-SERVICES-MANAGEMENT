@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-30T06:01:08.208Z",
-  "total_upcoming": 563,
+  "generated_at": "2026-12-30T06:31:08.747Z",
+  "total_upcoming": 562,
   "events": [
-    {
-      "id": "308e5c228a503e",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=b684030e",
-      "start_time_utc": "2026-12-29T03:30Z",
-      "name": "Minnesota Timberwolves at Denver Nuggets",
-      "short_name": "MIN @ DEN",
-      "venue": "Ball Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBC",
-        "DAZN MIN"
-      ],
-      "home_team": "Denver Nuggets",
-      "home_team_id": "7",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "away_team": "Minnesota Timberwolves",
-      "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
-    },
     {
       "id": "bcd6667c7f4c8b",
       "sport": "cricket",
@@ -195,7 +171,7 @@
       "sport": "football",
       "league": "Darts Live - WM",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=155daebb",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
       "start_time_utc": "2026-12-29T12:45:00.000Z",
       "name": "Darts",
       "short_name": "",
