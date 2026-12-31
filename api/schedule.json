@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:30:51.658Z",
+  "generated_at": "2026-12-31T21:00:54.939Z",
   "total_upcoming": 500,
   "events": [
     {
@@ -2068,29 +2068,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
     },
     {
-      "id": "b6dc13e6c1efd4",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Virginia Tech Hokies at Pittsburgh Panthers",
-      "short_name": "VT @ PITT",
-      "venue": "Petersen Events Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home_team": "Pittsburgh Panthers",
-      "home_team_id": "221",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-      "away_team": "Virginia Tech Hokies",
-      "away_team_id": "259",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
-    },
-    {
       "id": "bd15c0d94e5bd7",
       "sport": "hockey",
       "league": "National Hockey League",
@@ -2186,6 +2163,29 @@
       "away_team": "Washington Capitals",
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+      "id": "b6dc13e6c1efd4",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
+      "start_time_utc": "2026-12-31T19:00Z",
+      "name": "Virginia Tech Hokies at Pittsburgh Panthers",
+      "short_name": "VT @ PITT",
+      "venue": "Petersen Events Center",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ACCNX"
+      ],
+      "home_team": "Pittsburgh Panthers",
+      "home_team_id": "221",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+      "away_team": "Virginia Tech Hokies",
+      "away_team_id": "259",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
     },
     {
       "id": "aa74c3efd800b9",
@@ -2320,7 +2320,7 @@
       "name": "USC Trojans at Ole Miss Rebels",
       "short_name": "USC VS MISS",
       "venue": "Allegiant Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2344,7 +2344,7 @@
       "name": "Denver Nuggets at Minnesota Timberwolves",
       "short_name": "DEN @ MIN",
       "venue": "Target Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
