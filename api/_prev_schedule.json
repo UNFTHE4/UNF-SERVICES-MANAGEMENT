@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:01:32.624Z",
+  "generated_at": "2026-12-31T20:30:51.658Z",
   "total_upcoming": 500,
   "events": [
     {
@@ -813,7 +813,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/05ba2cb24e8bfdac9f10193b0972261a.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "95c439649bd415",
@@ -838,7 +838,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/5a4a12c7256c7bcf760d1c668e21b5d8.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.493Z"
+      "first_seen_utc": "2026-12-31T20:30:52.351Z"
     },
     {
       "id": "3d5b20cc15a22f",
@@ -1027,7 +1027,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "8bd92b093b7737",
@@ -1106,7 +1106,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "0e00859cc0e00c",
@@ -1181,7 +1181,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/1f0a218b621362614a5372ed31e08aa0.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "7f35991cb95c3f",
@@ -1316,7 +1316,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/9d9f49c182f05d684f38fbb480eba34b.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "9bcc3030a3c227",
@@ -1370,7 +1370,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/1b4782d3847442e1a2f9b5efd1666680.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "92bcf0cd724d4a",
@@ -1450,7 +1450,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/bcfe797437f18526ff4e62177021f638.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "0b5d2f98f141a7",
@@ -1475,7 +1475,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/basketball/team/ec574123d1bc7251652a23ed17d2a3a6.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.344Z"
+      "first_seen_utc": "2026-12-31T20:30:52.260Z"
     },
     {
       "id": "316e571bb1a4de",
@@ -1500,7 +1500,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/555af987283a47f9a916b3e530061e8b.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "554ba07586df94",
@@ -1525,7 +1525,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/d5be0d57ed62cf5ea1f956dfd36a6b2c.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.493Z"
+      "first_seen_utc": "2026-12-31T20:30:52.351Z"
     },
     {
       "id": "d3ae6ac6715d81",
@@ -1550,7 +1550,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/6d2cab607ba1b908c2c71225581b06ee.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "fe8222e54bc7ba",
@@ -1575,7 +1575,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.493Z"
+      "first_seen_utc": "2026-12-31T20:30:52.351Z"
     },
     {
       "id": "d3262d0e211829",
@@ -1600,7 +1600,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/ba105bb9a083cf2bc6398b7d1791df08.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "bcf76b4f204204",
@@ -1625,7 +1625,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.013Z"
+      "first_seen_utc": "2026-12-31T20:30:52.022Z"
     },
     {
       "id": "43433980fccd3a",
@@ -1650,7 +1650,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/02a2769071ef27e235b29ed0605b2aca.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.128Z"
     },
     {
       "id": "a764bd3b39f0b4",
@@ -1706,7 +1706,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/c24f327d053d80fe6584b4c42d5cca13.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "4f9dd6942b4fc3",
@@ -1731,7 +1731,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/657bb55705593b35728c9311213ea6a4.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.014Z"
+      "first_seen_utc": "2026-12-31T20:30:52.022Z"
     },
     {
       "id": "071862d2f259f9",
@@ -1756,7 +1756,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "4989fc7855087a",
@@ -1781,7 +1781,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/a416c453833944746179a6292d07aa67.jfif",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "219acce1729807",
@@ -1806,7 +1806,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/797c949e3b8712c039209e7430d551ed.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.493Z"
+      "first_seen_utc": "2026-12-31T20:30:52.351Z"
     },
     {
       "id": "c1f0206f27d7cf",
@@ -1831,7 +1831,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/bb077528cec52d3eed5b35af78dab975.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.493Z"
+      "first_seen_utc": "2026-12-31T20:30:52.351Z"
     },
     {
       "id": "a8a374c2312cfd",
@@ -1856,7 +1856,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/8fc79459da5c0ccd8a5a37d8404cc026.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "9a4c15bc450546",
@@ -1881,7 +1881,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/606eca9e363f1c1e62542f8b23fdc71a.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "bd706aa0abab9f",
@@ -1906,7 +1906,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/b91a30ad7ae7390c8c7d39e8c292fcc4.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "d44ee210952ead",
@@ -1931,7 +1931,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "95bc8bdbb4ef00",
@@ -1956,7 +1956,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/f1cceaefc3c4c04dcf1382e54c92e086.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "34597fea2db4f3",
@@ -1981,7 +1981,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/a02a79665d2cb24f23318ad04f04b2fd.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "efe715feff3809",
@@ -2006,7 +2006,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.014Z"
+      "first_seen_utc": "2026-12-31T20:30:52.023Z"
     },
     {
       "id": "5620d19f070075",
@@ -2031,7 +2031,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/29a81ff75ef797218433ef76dd4e4d19.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "e7b393fdcb30db",
@@ -2056,7 +2056,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/ff21a5b966039a14fa4cd721d29b40ee.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "c11e553146652e",
@@ -2081,7 +2081,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/0a5adb340afbc047c2bc254ab7375d63.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "d154be7a372da9",
@@ -2106,7 +2106,7 @@
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "57f8fd57d27db0",
@@ -2156,7 +2156,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/2b0b85fcec97994a4758002512957d7a.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "be380ebd8570dd",
@@ -2181,7 +2181,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/0aacd83d44fdd8d10edd99a4d1202af6.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "6b122354a1bc71",
@@ -2206,7 +2206,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/4058ffca517a2764a216c54cafc93365.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "18ecf55d66dc49",
@@ -2231,7 +2231,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/fb424377a502c0ba91d1563d0fd95c46.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "a6ed613a1df36e",
@@ -2281,7 +2281,7 @@
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/football/team/a2246a99fffe73bb4274e59b10d95f2d.png",
       "source": "sportscore",
-      "first_seen_utc": "2026-12-31T20:01:33.174Z"
+      "first_seen_utc": "2026-12-31T20:30:52.129Z"
     },
     {
       "id": "deb4f64a98d110",
@@ -2308,7 +2308,7 @@
       "away_team_id": "57",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.965Z"
+      "first_seen_utc": "2026-12-31T20:30:40.302Z"
     },
     {
       "id": "4a2eac3a2d56ff",
@@ -2387,7 +2387,8 @@
       "away_team_id": "24",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.968Z"
+      "first_seen_utc": "2026-12-31T20:00:55.968Z",
+      "_preserved": true
     },
     {
       "id": "9b09642f87a1f1",
@@ -2413,7 +2414,7 @@
       "away_team_id": "2567",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.965Z"
+      "first_seen_utc": "2026-12-31T20:30:40.302Z"
     },
     {
       "id": "946d5b71d2d6c8",
@@ -2439,7 +2440,7 @@
       "away_team_id": "251",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "b6dc13e6c1efd4",
@@ -2465,7 +2466,7 @@
       "away_team_id": "259",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "bd15c0d94e5bd7",
@@ -2491,7 +2492,7 @@
       "away_team_id": "16",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "fa1f8b905c4633",
@@ -2519,7 +2520,7 @@
       "away_team_id": "7",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "d6cd2d1e7608d4",
@@ -2546,7 +2547,7 @@
       "away_team_id": "10",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "4462d3642675a0",
@@ -2574,7 +2575,7 @@
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "aa74c3efd800b9",
@@ -2602,8 +2603,7 @@
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T19:30:42.367Z",
-      "_preserved": true
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "79b8d5cdf69b91",
@@ -2631,8 +2631,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T19:30:42.367Z",
-      "_preserved": true
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "85267c63b9b9d9",
@@ -2658,8 +2657,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T19:30:42.367Z",
-      "_preserved": true
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "59bfb0048c6fc8",
@@ -2685,8 +2683,7 @@
       "away_team_id": "96",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T19:30:43.035Z",
-      "_preserved": true
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "53280b5637d518",
@@ -2716,8 +2713,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T19:30:43.050Z",
-      "_preserved": true
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "6345703ac4ad32",
@@ -2744,7 +2740,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.965Z"
+      "first_seen_utc": "2026-12-31T20:30:40.302Z"
     },
     {
       "id": "6c73ff75dc5ab8",
@@ -2770,7 +2766,7 @@
       "away_team_id": "7",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.969Z"
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "711d2971005a0b",
@@ -2796,7 +2792,7 @@
       "away_team_id": "25",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "1e694daf732f68",
@@ -2822,7 +2818,7 @@
       "away_team_id": "41",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "85c7f15a6de8b0",
@@ -2849,7 +2845,7 @@
       "away_team_id": "17",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.969Z"
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "e07b7b7c3c2cb2",
@@ -2876,7 +2872,7 @@
       "away_team_id": "17",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "28bfae934991d5",
@@ -2902,7 +2898,7 @@
       "away_team_id": "41",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.012Z"
+      "first_seen_utc": "2026-12-31T20:30:40.303Z"
     },
     {
       "id": "639ef6f53b6b90",
@@ -2928,7 +2924,7 @@
       "away_team_id": "333",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "bf65ff6ad21ee7",
@@ -2954,7 +2950,7 @@
       "away_team_id": "99",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "03b5dd53745918",
@@ -2980,7 +2976,7 @@
       "away_team_id": "315",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.752Z"
+      "first_seen_utc": "2026-12-31T20:30:40.890Z"
     },
     {
       "id": "e0de5999bb83ac",
@@ -3006,7 +3002,7 @@
       "away_team_id": "239",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.965Z"
+      "first_seen_utc": "2026-12-31T20:30:40.302Z"
     },
     {
       "id": "4bf351ef21d378",
@@ -3036,7 +3032,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.969Z"
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "0b1860db77ceee",
@@ -3064,7 +3060,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.969Z"
+      "first_seen_utc": "2026-12-31T20:30:40.307Z"
     },
     {
       "id": "9f7016436cb834",
@@ -3090,7 +3086,7 @@
       "away_team_id": "150",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "45df8fce0d9028",
@@ -3116,7 +3112,7 @@
       "away_team_id": "201",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "cd4ecbf9f1f0d4",
@@ -3142,7 +3138,7 @@
       "away_team_id": "28",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "57d0487217f235",
@@ -3168,7 +3164,7 @@
       "away_team_id": "33",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.889Z"
+      "first_seen_utc": "2026-12-31T20:30:40.297Z"
     },
     {
       "id": "3b14154c8be069",
@@ -3196,7 +3192,7 @@
       "away_team_id": "18",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.969Z"
+      "first_seen_utc": "2026-12-31T20:30:40.308Z"
     },
     {
       "id": "a9065e2f44d0de",
@@ -3222,7 +3218,7 @@
       "away_team_id": "8",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.604Z"
+      "first_seen_utc": "2026-12-31T20:30:40.905Z"
     },
     {
       "id": "897fa812fc0b58",
@@ -3251,7 +3247,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.447Z"
+      "first_seen_utc": "2026-12-31T20:30:40.839Z"
     },
     {
       "id": "f0e9b12b684f46",
@@ -3275,7 +3271,7 @@
       "away_team_id": "2144",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2144.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.752Z"
+      "first_seen_utc": "2026-12-31T20:30:40.890Z"
     },
     {
       "id": "6074125777b9ce",
@@ -3301,7 +3297,7 @@
       "away_team_id": "5321",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.559Z"
+      "first_seen_utc": "2026-12-31T20:30:49.115Z"
     },
     {
       "id": "fe8ff1c6cbd01b",
@@ -3327,7 +3323,7 @@
       "away_team_id": "19340",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.694Z"
+      "first_seen_utc": "2026-12-31T20:30:49.188Z"
     },
     {
       "id": "340417984bfe7c",
@@ -3353,7 +3349,7 @@
       "away_team_id": "380",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "3f27080d5d9efb",
@@ -3377,7 +3373,7 @@
       "away_team_id": "13033",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.685Z"
+      "first_seen_utc": "2026-12-31T20:30:49.199Z"
     },
     {
       "id": "c89f596f42b9dc",
@@ -3401,7 +3397,7 @@
       "away_team_id": "8346",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.685Z"
+      "first_seen_utc": "2026-12-31T20:30:49.199Z"
     },
     {
       "id": "4fc6d54a307974",
@@ -3427,7 +3423,7 @@
       "away_team_id": "385",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "fec16049e6bb0e",
@@ -3453,7 +3449,7 @@
       "away_team_id": "371",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "098efeca579d44",
@@ -3477,7 +3473,7 @@
       "away_team_id": "365",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "6a7e9bc06cb64e",
@@ -3503,7 +3499,7 @@
       "away_team_id": "394",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "159a4790ed228e",
@@ -3527,7 +3523,7 @@
       "away_team_id": "314",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "414e125481f600",
@@ -3551,7 +3547,7 @@
       "away_team_id": "347",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "70e3137e8c4e66",
@@ -3575,7 +3571,7 @@
       "away_team_id": "372",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "6d546f9c019f67",
@@ -3599,7 +3595,7 @@
       "away_team_id": "334",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "4949da8ae53d07",
@@ -3623,7 +3619,7 @@
       "away_team_id": "336",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "c5dc0f598db1b1",
@@ -3649,7 +3645,7 @@
       "away_team_id": "358",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "f3e45083a01534",
@@ -3673,7 +3669,7 @@
       "away_team_id": "929",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.685Z"
+      "first_seen_utc": "2026-12-31T20:30:49.199Z"
     },
     {
       "id": "6519a1778db196",
@@ -3700,7 +3696,7 @@
       "away_team_id": "2294",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.367Z"
+      "first_seen_utc": "2026-12-31T20:30:40.525Z"
     },
     {
       "id": "daea8c67febee5",
@@ -3726,7 +3722,7 @@
       "away_team_id": "130",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.763Z"
+      "first_seen_utc": "2026-12-31T20:30:40.957Z"
     },
     {
       "id": "b2ae52bb9c141f",
@@ -3776,7 +3772,7 @@
       "away_team_id": "398",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:16.857Z"
+      "first_seen_utc": "2026-12-31T20:30:45.891Z"
     },
     {
       "id": "a609a501e5cd93",
@@ -3802,7 +3798,7 @@
       "away_team_id": "2294",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.763Z"
+      "first_seen_utc": "2026-12-31T20:30:40.957Z"
     },
     {
       "id": "b2943b5cf42a13",
@@ -3829,7 +3825,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.483Z"
+      "first_seen_utc": "2026-12-31T20:30:40.867Z"
     },
     {
       "id": "24ad2d501a4a27",
@@ -3857,7 +3853,7 @@
       "away_team_id": "1",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.483Z"
+      "first_seen_utc": "2026-12-31T20:30:40.867Z"
     },
     {
       "id": "49c2af4ff13eb8",
@@ -3884,7 +3880,7 @@
       "away_team_id": "368",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4129.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:05.996Z"
+      "first_seen_utc": "2026-12-31T20:30:42.546Z"
     },
     {
       "id": "74231783d6dbbd",
@@ -3911,7 +3907,7 @@
       "away_team_id": "252",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.367Z"
+      "first_seen_utc": "2026-12-31T20:30:40.525Z"
     },
     {
       "id": "89fcf5476647d7",
@@ -3937,7 +3933,7 @@
       "away_team_id": "224",
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=4d82fbdc",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.363Z"
+      "first_seen_utc": "2026-12-31T20:30:40.332Z"
     },
     {
       "id": "58452801546361",
@@ -3967,7 +3963,7 @@
       "away_team_id": "11",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.483Z"
+      "first_seen_utc": "2026-12-31T20:30:40.867Z"
     },
     {
       "id": "7091bc3253093d",
@@ -3995,7 +3991,7 @@
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.483Z"
+      "first_seen_utc": "2026-12-31T20:30:40.867Z"
     },
     {
       "id": "e0ab29979cdb17",
@@ -4050,7 +4046,7 @@
       "away_team_id": "24",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "49bb0d64d84640",
@@ -4076,7 +4072,7 @@
       "away_team_id": "2060",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2060.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "d8b2ce212c1365",
@@ -4102,7 +4098,7 @@
       "away_team_id": "2900",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "e4f73affbec1af",
@@ -4129,7 +4125,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.483Z"
+      "first_seen_utc": "2026-12-31T20:30:40.867Z"
     },
     {
       "id": "584be739a6c25c",
@@ -4153,7 +4149,7 @@
       "away_team_id": "284",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "15f7830dc92630",
@@ -4179,7 +4175,7 @@
       "away_team_id": "193",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "71ad4c933a6db1",
@@ -4205,7 +4201,7 @@
       "away_team_id": "2349",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "93555d0c4cdf93",
@@ -4229,7 +4225,7 @@
       "away_team_id": "2144",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2144.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "995f56bc8f6d4e",
@@ -4255,7 +4251,7 @@
       "away_team_id": "108",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "238417fdf68add",
@@ -4281,7 +4277,7 @@
       "away_team_id": "159",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "826287fac8fda0",
@@ -4305,7 +4301,7 @@
       "away_team_id": "2172",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "28766e9014805d",
@@ -4329,7 +4325,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "5fca224497fa4d",
@@ -4356,7 +4352,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "84851c079e942b",
@@ -4383,7 +4379,7 @@
       "away_team_id": "251",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.367Z"
+      "first_seen_utc": "2026-12-31T20:30:40.525Z"
     },
     {
       "id": "dd3839c1edf5e0",
@@ -4411,7 +4407,7 @@
       "away_team_id": "20",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "45bdfc586e51b2",
@@ -4435,7 +4431,7 @@
       "away_team_id": "298",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/298.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "b22f33a37f7d87",
@@ -4485,7 +4481,7 @@
       "away_team_id": "2137",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2137.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.062Z"
+      "first_seen_utc": "2026-12-31T20:30:40.930Z"
     },
     {
       "id": "5125d0832f2d9a",
@@ -4514,7 +4510,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "492ab9738d3d39",
@@ -4542,7 +4538,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.174Z"
+      "first_seen_utc": "2026-12-31T20:30:40.362Z"
     },
     {
       "id": "48bc3ae623e953",
@@ -4568,7 +4564,7 @@
       "away_team_id": "5323",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.694Z"
+      "first_seen_utc": "2026-12-31T20:30:49.188Z"
     },
     {
       "id": "4b3ce804fa6b15",
@@ -4619,7 +4615,7 @@
       "away_team_id": "5326",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.785Z"
+      "first_seen_utc": "2026-12-31T20:30:49.253Z"
     },
     {
       "id": "1a0d6d2cd33b35",
@@ -4645,7 +4641,7 @@
       "away_team_id": "3263",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.292Z"
+      "first_seen_utc": "2026-12-31T20:30:43.560Z"
     },
     {
       "id": "5eba62d76d2bda",
@@ -4672,7 +4668,7 @@
       "away_team_id": "360",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "a3665af2ca2d1e",
@@ -4696,7 +4692,7 @@
       "away_team_id": "264",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.607Z"
+      "first_seen_utc": "2026-12-31T20:30:43.918Z"
     },
     {
       "id": "06caf1be9aab85",
@@ -4723,7 +4719,7 @@
       "away_team_id": "1068",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.909Z"
+      "first_seen_utc": "2026-12-31T20:30:43.563Z"
     },
     {
       "id": "ad4308de6d8e80",
@@ -4747,7 +4743,7 @@
       "away_team_id": "20983",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20983.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.454Z"
+      "first_seen_utc": "2026-12-31T20:30:46.553Z"
     },
     {
       "id": "ea0381f7a3ce6d",
@@ -4771,7 +4767,7 @@
       "away_team_id": "21965",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.825Z"
+      "first_seen_utc": "2026-12-31T20:30:49.233Z"
     },
     {
       "id": "34f42724b6ca87",
@@ -4797,7 +4793,7 @@
       "away_team_id": "112",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.292Z"
+      "first_seen_utc": "2026-12-31T20:30:43.560Z"
     },
     {
       "id": "02537a9bc69466",
@@ -4823,7 +4819,7 @@
       "away_team_id": "17530",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.292Z"
+      "first_seen_utc": "2026-12-31T20:30:43.560Z"
     },
     {
       "id": "5f6354d1744387",
@@ -4847,7 +4843,7 @@
       "away_team_id": "793",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.825Z"
+      "first_seen_utc": "2026-12-31T20:30:49.233Z"
     },
     {
       "id": "375c1b7af4c3db",
@@ -4873,7 +4869,7 @@
       "away_team_id": "373",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "30d8e422c0454b",
@@ -4899,7 +4895,7 @@
       "away_team_id": "384",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "802d09d24bccb3",
@@ -4926,7 +4922,7 @@
       "away_team_id": "388",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "55ec3fc68f118f",
@@ -4952,7 +4948,7 @@
       "away_team_id": "370",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "0d9f43df7ddd3b",
@@ -4978,7 +4974,7 @@
       "away_team_id": "306",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "64cf548bc1d7f1",
@@ -5002,7 +4998,7 @@
       "away_team_id": "258",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.607Z"
+      "first_seen_utc": "2026-12-31T20:30:43.918Z"
     },
     {
       "id": "9de5a233e666ff",
@@ -5026,7 +5022,7 @@
       "away_team_id": "260",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.607Z"
+      "first_seen_utc": "2026-12-31T20:30:43.918Z"
     },
     {
       "id": "6713b3360bfe3d",
@@ -5050,7 +5046,7 @@
       "away_team_id": "267",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.607Z"
+      "first_seen_utc": "2026-12-31T20:30:43.918Z"
     },
     {
       "id": "9d75c798f791b1",
@@ -5077,7 +5073,7 @@
       "away_team_id": "94",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.909Z"
+      "first_seen_utc": "2026-12-31T20:30:43.563Z"
     },
     {
       "id": "c67f5a89565065",
@@ -5103,7 +5099,7 @@
       "away_team_id": "11487",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.454Z"
+      "first_seen_utc": "2026-12-31T20:30:46.553Z"
     },
     {
       "id": "d72b77d18b6ea4",
@@ -5129,7 +5125,7 @@
       "away_team_id": "176",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.504Z"
+      "first_seen_utc": "2026-12-31T20:30:43.540Z"
     },
     {
       "id": "654f2e0479b40d",
@@ -5153,7 +5149,7 @@
       "away_team_id": "21829",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.825Z"
+      "first_seen_utc": "2026-12-31T20:30:49.233Z"
     },
     {
       "id": "59e25adf5862b8",
@@ -5180,7 +5176,7 @@
       "away_team_id": "201",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.708Z"
+      "first_seen_utc": "2026-12-31T20:30:40.615Z"
     },
     {
       "id": "4c9d0f7e3676a8",
@@ -5206,7 +5202,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "beed11336bc658",
@@ -5232,7 +5228,7 @@
       "away_team_id": "2641",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "08c2f3b09a14ba",
@@ -5258,7 +5254,7 @@
       "away_team_id": "4057",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.292Z"
+      "first_seen_utc": "2026-12-31T20:30:43.560Z"
     },
     {
       "id": "b4abc907a88cb8",
@@ -5284,7 +5280,7 @@
       "away_team_id": "362",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.155Z"
+      "first_seen_utc": "2026-12-31T20:30:42.568Z"
     },
     {
       "id": "e15f768d21cc0f",
@@ -5310,7 +5306,7 @@
       "away_team_id": "97",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.909Z"
+      "first_seen_utc": "2026-12-31T20:30:43.563Z"
     },
     {
       "id": "ee27448cfef2ee",
@@ -5334,7 +5330,7 @@
       "away_team_id": "12597",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.454Z"
+      "first_seen_utc": "2026-12-31T20:30:46.553Z"
     },
     {
       "id": "3e4cc27841f2b1",
@@ -5360,7 +5356,7 @@
       "away_team_id": "5",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.350Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "b262a7a7ca4a57",
@@ -5386,7 +5382,7 @@
       "away_team_id": "61",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "a72273559625fa",
@@ -5412,7 +5408,7 @@
       "away_team_id": "9",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "65bcad785b3ccd",
@@ -5439,7 +5435,7 @@
       "away_team_id": "10",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "f27074ccb5ad08",
@@ -5463,7 +5459,7 @@
       "away_team_id": "10678",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "25f00297408a07",
@@ -5487,7 +5483,7 @@
       "away_team_id": "165",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "3f7c335329d6f8",
@@ -5511,7 +5507,7 @@
       "away_team_id": "7869",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7869.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "374cf6398d1b49",
@@ -5535,7 +5531,7 @@
       "away_team_id": "272",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "3aefe079231ccf",
@@ -5559,7 +5555,7 @@
       "away_team_id": "171",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/171.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "9926345da28713",
@@ -5583,7 +5579,7 @@
       "away_team_id": "11884",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.490Z"
+      "first_seen_utc": "2026-12-31T20:30:46.439Z"
     },
     {
       "id": "30e15b1881b503",
@@ -5609,7 +5605,7 @@
       "away_team_id": "277",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "9b7cefa61a4663",
@@ -5635,7 +5631,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "d9277767d2fc31",
@@ -5661,7 +5657,7 @@
       "away_team_id": "2390",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "4db7208b72b306",
@@ -5687,7 +5683,7 @@
       "away_team_id": "356",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "531e48496a681b",
@@ -5713,7 +5709,7 @@
       "away_team_id": "25",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "4772ad697e03db",
@@ -5739,7 +5735,7 @@
       "away_team_id": "103",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.292Z"
+      "first_seen_utc": "2026-12-31T20:30:43.560Z"
     },
     {
       "id": "677a3dcaa9b2db",
@@ -5765,7 +5761,7 @@
       "away_team_id": "2771",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "20ba8593707343",
@@ -5791,7 +5787,7 @@
       "away_team_id": "132",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/132.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "cef40622237911",
@@ -5818,7 +5814,7 @@
       "away_team_id": "83",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.909Z"
+      "first_seen_utc": "2026-12-31T20:30:43.563Z"
     },
     {
       "id": "7f030220838fa3",
@@ -5844,7 +5840,7 @@
       "away_team_id": "2502",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.504Z"
+      "first_seen_utc": "2026-12-31T20:30:43.540Z"
     },
     {
       "id": "e090661ad9d795",
@@ -5868,7 +5864,7 @@
       "away_team_id": "172",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.504Z"
+      "first_seen_utc": "2026-12-31T20:30:43.540Z"
     },
     {
       "id": "9505bbd31b2609",
@@ -5892,7 +5888,7 @@
       "away_team_id": "7868",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.504Z"
+      "first_seen_utc": "2026-12-31T20:30:43.540Z"
     },
     {
       "id": "af58c03220e46f",
@@ -5916,7 +5912,7 @@
       "away_team_id": "169",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.504Z"
+      "first_seen_utc": "2026-12-31T20:30:43.540Z"
     },
     {
       "id": "64a748461b23f5",
@@ -5942,7 +5938,7 @@
       "away_team_id": "6832",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.454Z"
+      "first_seen_utc": "2026-12-31T20:30:46.553Z"
     },
     {
       "id": "2e5e5a8a9fdc5a",
@@ -5968,7 +5964,7 @@
       "away_team_id": "235",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.708Z"
+      "first_seen_utc": "2026-12-31T20:30:40.615Z"
     },
     {
       "id": "3ab1e4b8f80232",
@@ -5994,7 +5990,7 @@
       "away_team_id": "2579",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "3a9bcc8682fd6c",
@@ -6022,7 +6018,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "fb513c6c371913",
@@ -6046,7 +6042,7 @@
       "away_team_id": "12215",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.355Z"
+      "first_seen_utc": "2026-12-31T20:30:43.867Z"
     },
     {
       "id": "6f52182c063110",
@@ -6072,7 +6068,7 @@
       "away_team_id": "127",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "2ecde4bdbdeafb",
@@ -6098,7 +6094,7 @@
       "away_team_id": "96",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "eaa6215275e7d4",
@@ -6124,7 +6120,7 @@
       "away_team_id": "120",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "cc372cca195d4c",
@@ -6150,7 +6146,7 @@
       "away_team_id": "2349",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "80c1d3daf488f8",
@@ -6174,7 +6170,7 @@
       "away_team_id": "284",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "4f04aadfff7aee",
@@ -6200,7 +6196,7 @@
       "away_team_id": "261",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "755320c9d60e03",
@@ -6253,7 +6249,7 @@
       "away_team_id": "28",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.959Z"
+      "first_seen_utc": "2026-12-31T20:30:40.513Z"
     },
     {
       "id": "606f6df8203b9c",
@@ -6279,7 +6275,7 @@
       "away_team_id": "195",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.708Z"
+      "first_seen_utc": "2026-12-31T20:30:40.615Z"
     },
     {
       "id": "9a1ae68274af4c",
@@ -6305,7 +6301,7 @@
       "away_team_id": "18",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "b04c553ef695e5",
@@ -6331,7 +6327,7 @@
       "away_team_id": "77",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "7b1d47a3570d0f",
@@ -6357,7 +6353,7 @@
       "away_team_id": "275",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "7b9e5666791e24",
@@ -6381,7 +6377,7 @@
       "away_team_id": "2529",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "f84a0088d965cd",
@@ -6407,7 +6403,7 @@
       "away_team_id": "2900",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "e7b3de3dda8822",
@@ -6431,7 +6427,7 @@
       "away_team_id": "172",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "3d06cb54194152",
@@ -6457,7 +6453,7 @@
       "away_team_id": "108",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "88cbc10c781f36",
@@ -6484,7 +6480,7 @@
       "away_team_id": "57",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "dd52d284d12bae",
@@ -6510,7 +6506,7 @@
       "away_team_id": "2567",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "1f5fcc10a80070",
@@ -6536,7 +6532,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "16bacdea788ae3",
@@ -6562,7 +6558,7 @@
       "away_team_id": "84",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "e05634989d8797",
@@ -6586,7 +6582,7 @@
       "away_team_id": "2172",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "e8e9f47b8f98b3",
@@ -6614,7 +6610,7 @@
       "away_team_id": "16",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "872b4c32c0eee1",
@@ -6642,7 +6638,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "5054f8dc94bd7e",
@@ -6668,7 +6664,7 @@
       "away_team_id": "2641",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "76a8e1160df406",
@@ -6696,7 +6692,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "167b5e76111632",
@@ -6723,7 +6719,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "246aee77852ec5",
@@ -6752,7 +6748,7 @@
       "away_team_id": "27",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "305b161b470198",
@@ -6780,7 +6776,7 @@
       "away_team_id": "1",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "8b1df354195d0c",
@@ -6809,7 +6805,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "6a78957d8fc874",
@@ -6835,7 +6831,7 @@
       "away_team_id": "3",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "df78c5e1a681d6",
@@ -6862,7 +6858,7 @@
       "away_team_id": "21",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "8e8019c6e90b45",
@@ -6888,7 +6884,7 @@
       "away_team_id": "2060",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2060.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "272a62c1802cb3",
@@ -6912,7 +6908,7 @@
       "away_team_id": "213",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "1fc9f6cadfe982",
@@ -6936,7 +6932,7 @@
       "away_team_id": "178",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/178.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "ba187a8bd89b59",
@@ -6962,7 +6958,7 @@
       "away_team_id": "193",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "88c8a2e250d532",
@@ -6986,7 +6982,7 @@
       "away_team_id": "298",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/298.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "d6eed5736b7b35",
@@ -7012,7 +7008,7 @@
       "away_team_id": "159",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "71648f96087763",
@@ -7036,7 +7032,7 @@
       "away_team_id": "2779",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "da119d7da74c2a",
@@ -7060,7 +7056,7 @@
       "away_team_id": "285",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/285.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "f8cd0e66fe1411",
@@ -7084,7 +7080,7 @@
       "away_team_id": "2137",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2137.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "27fdece3b999f8",
@@ -7111,7 +7107,7 @@
       "away_team_id": "66",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.708Z"
+      "first_seen_utc": "2026-12-31T20:30:40.615Z"
     },
     {
       "id": "b2b979eadba491",
@@ -7139,7 +7135,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "e8aa39f9653668",
@@ -7165,7 +7161,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.959Z"
+      "first_seen_utc": "2026-12-31T20:30:40.513Z"
     },
     {
       "id": "5b894866445afd",
@@ -7193,7 +7189,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "65cd3724510155",
@@ -7223,7 +7219,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.407Z"
     },
     {
       "id": "50a27d606cbdb4",
@@ -7249,7 +7245,7 @@
       "away_team_id": "356",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "ebffaeff6d399a",
@@ -7275,7 +7271,7 @@
       "away_team_id": "2628",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "3e433ab9ff56fd",
@@ -7302,7 +7298,7 @@
       "away_team_id": "238",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "1eeb7a02637c63",
@@ -7328,7 +7324,7 @@
       "away_team_id": "158",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.900Z"
+      "first_seen_utc": "2026-12-31T20:30:40.992Z"
     },
     {
       "id": "be35bf2cd25c02",
@@ -7356,7 +7352,7 @@
       "away_team_id": "4",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "6c0e9d9447c73b",
@@ -7380,7 +7376,7 @@
       "away_team_id": "111",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.175Z"
+      "first_seen_utc": "2026-12-31T20:30:40.964Z"
     },
     {
       "id": "88f68e34c35868",
@@ -7407,7 +7403,7 @@
       "away_team_id": "17",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.408Z"
     },
     {
       "id": "8d4be1383c68e5",
@@ -7433,7 +7429,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.415Z"
+      "first_seen_utc": "2026-12-31T20:30:40.413Z"
     },
     {
       "id": "ea36809ad498da",
@@ -7461,7 +7457,7 @@
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.408Z"
     },
     {
       "id": "0d0e5879f7849a",
@@ -7489,7 +7485,7 @@
       "away_team_id": "11",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "f7138ba61a7a14",
@@ -7517,7 +7513,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.351Z"
+      "first_seen_utc": "2026-12-31T20:30:40.408Z"
     },
     {
       "id": "f2c479ae51b4de",
@@ -7545,7 +7541,7 @@
       "away_team_id": "22",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "e8135330e1990a",
@@ -7573,7 +7569,7 @@
       "away_team_id": "17",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "1df883f628c5fb",
@@ -7602,7 +7598,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.580Z"
+      "first_seen_utc": "2026-12-31T20:30:40.983Z"
     },
     {
       "id": "2f150f5473d7e0",
@@ -7653,7 +7649,7 @@
       "away_team_id": "5322",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.874Z"
+      "first_seen_utc": "2026-12-31T20:30:49.327Z"
     },
     {
       "id": "ade9eec7affcf4",
@@ -7680,7 +7676,7 @@
       "away_team_id": "3997",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.405Z"
+      "first_seen_utc": "2026-12-31T20:30:43.619Z"
     },
     {
       "id": "92e0bc55746507",
@@ -7704,7 +7700,7 @@
       "away_team_id": "17998",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.928Z"
+      "first_seen_utc": "2026-12-31T20:30:49.258Z"
     },
     {
       "id": "43fbaaf42fd61b",
@@ -7728,7 +7724,7 @@
       "away_team_id": "256",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.858Z"
+      "first_seen_utc": "2026-12-31T20:30:43.943Z"
     },
     {
       "id": "795df4946edeb3",
@@ -7755,7 +7751,7 @@
       "away_team_id": "243",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.980Z"
+      "first_seen_utc": "2026-12-31T20:30:43.598Z"
     },
     {
       "id": "69cf324d6da2f6",
@@ -7779,7 +7775,7 @@
       "away_team_id": "20179",
       "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/ad.svg",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.589Z"
+      "first_seen_utc": "2026-12-31T20:30:46.656Z"
     },
     {
       "id": "98ecfe250b0111",
@@ -7803,7 +7799,7 @@
       "away_team_id": "361",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.250Z"
+      "first_seen_utc": "2026-12-31T20:30:42.615Z"
     },
     {
       "id": "181d0c9a079fc0",
@@ -7829,7 +7825,7 @@
       "away_team_id": "113",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.405Z"
+      "first_seen_utc": "2026-12-31T20:30:43.619Z"
     },
     {
       "id": "fcca986811ea42",
@@ -7856,7 +7852,7 @@
       "away_team_id": "105",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.405Z"
+      "first_seen_utc": "2026-12-31T20:30:43.619Z"
     },
     {
       "id": "df9552675d0a61",
@@ -7882,7 +7878,7 @@
       "away_team_id": "167",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.654Z"
+      "first_seen_utc": "2026-12-31T20:30:43.561Z"
     },
     {
       "id": "f3c11d4b29df8d",
@@ -7906,7 +7902,7 @@
       "away_team_id": "17997",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17997.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:26.928Z"
+      "first_seen_utc": "2026-12-31T20:30:49.258Z"
     },
     {
       "id": "0579467d3aad52",
@@ -7930,7 +7926,7 @@
       "away_team_id": "263",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.858Z"
+      "first_seen_utc": "2026-12-31T20:30:43.943Z"
     },
     {
       "id": "37a4c71767ac5e",
@@ -7957,7 +7953,7 @@
       "away_team_id": "2922",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.980Z"
+      "first_seen_utc": "2026-12-31T20:30:43.598Z"
     },
     {
       "id": "e16be1266ee643",
@@ -7981,7 +7977,7 @@
       "away_team_id": "2737",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.589Z"
+      "first_seen_utc": "2026-12-31T20:30:46.656Z"
     },
     {
       "id": "0003267f29b2a1",
@@ -8005,7 +8001,7 @@
       "away_team_id": "21607",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.470Z"
+      "first_seen_utc": "2026-12-31T20:30:43.900Z"
     },
     {
       "id": "2b94cf44153b2a",
@@ -8031,7 +8027,7 @@
       "away_team_id": "180",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.654Z"
+      "first_seen_utc": "2026-12-31T20:30:43.561Z"
     },
     {
       "id": "fd1154b7c31b46",
@@ -8055,7 +8051,7 @@
       "away_team_id": "3236",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.654Z"
+      "first_seen_utc": "2026-12-31T20:30:43.561Z"
     },
     {
       "id": "2e3883e61c9894",
@@ -8079,7 +8075,7 @@
       "away_team_id": "367",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.250Z"
+      "first_seen_utc": "2026-12-31T20:30:42.615Z"
     },
     {
       "id": "de661d0efbbb89",
@@ -8105,7 +8101,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "572f7708ae30be",
@@ -8131,7 +8127,7 @@
       "away_team_id": "114",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.405Z"
+      "first_seen_utc": "2026-12-31T20:30:43.619Z"
     },
     {
       "id": "c9ef6231be39b0",
@@ -8157,7 +8153,7 @@
       "away_team_id": "3751",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.980Z"
+      "first_seen_utc": "2026-12-31T20:30:43.598Z"
     },
     {
       "id": "ae51ddc1d68bf5",
@@ -8184,7 +8180,7 @@
       "away_team_id": "93",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.980Z"
+      "first_seen_utc": "2026-12-31T20:30:43.598Z"
     },
     {
       "id": "8431767f0d603c",
@@ -8208,7 +8204,7 @@
       "away_team_id": "245",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.589Z"
+      "first_seen_utc": "2026-12-31T20:30:46.656Z"
     },
     {
       "id": "a4a930e08bbd0a",
@@ -8234,7 +8230,7 @@
       "away_team_id": "4438",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.589Z"
+      "first_seen_utc": "2026-12-31T20:30:46.656Z"
     },
     {
       "id": "838a08b4cbff3f",
@@ -8260,7 +8256,7 @@
       "away_team_id": "18",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "0cb0ca4e172d97",
@@ -8286,7 +8282,7 @@
       "away_team_id": "11",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "f2b6b1abab5a7e",
@@ -8312,7 +8308,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "e863cfa0159fd1",
@@ -8338,7 +8334,7 @@
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "77b730b0cd7ddb",
@@ -8364,7 +8360,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "4ff91cb2a48f4f",
@@ -8390,7 +8386,7 @@
       "away_team_id": "16",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "bf98cb4d751e6b",
@@ -8416,7 +8412,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "fea9562cf7ab95",
@@ -8442,7 +8438,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "bbc7304517d14f",
@@ -8468,7 +8464,7 @@
       "away_team_id": "238",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "2ae0c11bf10b9d",
@@ -8494,7 +8490,7 @@
       "away_team_id": "41",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.516Z"
+      "first_seen_utc": "2026-12-31T20:30:40.462Z"
     },
     {
       "id": "0b9def97c91347",
@@ -8520,7 +8516,7 @@
       "away_team_id": "25",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "b7fab2c8da819a",
@@ -8546,7 +8542,7 @@
       "away_team_id": "111",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.405Z"
+      "first_seen_utc": "2026-12-31T20:30:43.619Z"
     },
     {
       "id": "de55423d768cf8",
@@ -8572,7 +8568,7 @@
       "away_team_id": "160",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.654Z"
+      "first_seen_utc": "2026-12-31T20:30:43.561Z"
     },
     {
       "id": "3a5895acc6ed86",
@@ -8598,7 +8594,7 @@
       "away_team_id": "2579",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "70adcca807dc1c",
@@ -8624,7 +8620,7 @@
       "away_team_id": "150",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "3704a2c7778371",
@@ -8650,7 +8646,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.690Z"
+      "first_seen_utc": "2026-12-31T20:30:41.020Z"
     },
     {
       "id": "a82a7fcf2b6912",
@@ -8674,7 +8670,7 @@
       "away_team_id": "2529",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.265Z"
+      "first_seen_utc": "2026-12-31T20:30:40.998Z"
     },
     {
       "id": "b49bdc37d947fb",
@@ -8698,7 +8694,7 @@
       "away_team_id": "172",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.265Z"
+      "first_seen_utc": "2026-12-31T20:30:40.998Z"
     },
     {
       "id": "263160c60e311a",
@@ -8725,7 +8721,7 @@
       "away_team_id": "90",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:07.980Z"
+      "first_seen_utc": "2026-12-31T20:30:43.598Z"
     },
     {
       "id": "28b54a35ee342f",
@@ -8751,7 +8747,7 @@
       "away_team_id": "3788",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.590Z"
+      "first_seen_utc": "2026-12-31T20:30:46.656Z"
     },
     {
       "id": "616052b8bf4121",
@@ -8775,7 +8771,7 @@
       "away_team_id": "3822",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.470Z"
+      "first_seen_utc": "2026-12-31T20:30:43.900Z"
     },
     {
       "id": "25ec7d0c56291f",
@@ -8801,7 +8797,7 @@
       "away_team_id": "41",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "83bf053784c0bf",
@@ -8827,7 +8823,7 @@
       "away_team_id": "183",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "a3c6d0e0a5e2e5",
@@ -8853,7 +8849,7 @@
       "away_team_id": "142",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "a958d8772fc2bc",
@@ -8877,7 +8873,7 @@
       "away_team_id": "2779",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2779.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.265Z"
+      "first_seen_utc": "2026-12-31T20:30:40.998Z"
     },
     {
       "id": "e70e184136ec68",
@@ -8955,7 +8951,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "f86779dd320966",
@@ -8981,7 +8977,7 @@
       "away_team_id": "8",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "6196b6325ec123",
@@ -9007,7 +9003,7 @@
       "away_team_id": "21",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "1795807646f0a0",
@@ -9033,7 +9029,7 @@
       "away_team_id": "8",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "55aa1e44b3aa4c",
@@ -9059,7 +9055,7 @@
       "away_team_id": "2599",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.516Z"
+      "first_seen_utc": "2026-12-31T20:30:40.462Z"
     },
     {
       "id": "54cb8dc3256ca7",
@@ -9085,7 +9081,7 @@
       "away_team_id": "145",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "18fe63bd781a2a",
@@ -9109,7 +9105,7 @@
       "away_team_id": "7239",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:24.418Z"
+      "first_seen_utc": "2026-12-31T20:30:48.230Z"
     },
     {
       "id": "7b186dae845758",
@@ -9137,7 +9133,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "3770cd4cb33ca1",
@@ -9164,7 +9160,7 @@
       "away_team_id": "29",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "da5da7720efc0a",
@@ -9190,7 +9186,7 @@
       "away_team_id": "87",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "e0862967cc23ed",
@@ -9218,7 +9214,7 @@
       "away_team_id": "29",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.690Z"
+      "first_seen_utc": "2026-12-31T20:30:41.020Z"
     },
     {
       "id": "754d52708c71c7",
@@ -9271,7 +9267,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "b8fc63c9af86c4",
@@ -9299,7 +9295,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "a91e4efd576187",
@@ -9326,7 +9322,7 @@
       "away_team_id": "5",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "3d308d90ebd07f",
@@ -9354,7 +9350,7 @@
       "away_team_id": "24",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "1b8a9ca6b48653",
@@ -9382,7 +9378,7 @@
       "away_team_id": "3",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.690Z"
+      "first_seen_utc": "2026-12-31T20:30:41.020Z"
     },
     {
       "id": "70410403508cc4",
@@ -9406,7 +9402,7 @@
       "away_team_id": "285",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/285.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.265Z"
+      "first_seen_utc": "2026-12-31T20:30:40.998Z"
     },
     {
       "id": "1e91243baef621",
@@ -9434,7 +9430,7 @@
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.622Z"
+      "first_seen_utc": "2026-12-31T20:30:40.542Z"
     },
     {
       "id": "ee01fd70183bd7",
@@ -9460,7 +9456,7 @@
       "away_team_id": "277",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.016Z"
+      "first_seen_utc": "2026-12-31T20:30:41.038Z"
     },
     {
       "id": "84964cc8e45d03",
@@ -9490,7 +9486,7 @@
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.690Z"
+      "first_seen_utc": "2026-12-31T20:30:41.020Z"
     },
     {
       "id": "1d2a759b76fa99",
@@ -9518,7 +9514,7 @@
       "away_team_id": "22",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.690Z"
+      "first_seen_utc": "2026-12-31T20:30:41.020Z"
     },
     {
       "id": "cb1346a7b48331",
@@ -9544,7 +9540,7 @@
       "away_team_id": "7",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:55.998Z"
+      "first_seen_utc": "2026-12-31T20:30:40.625Z"
     },
     {
       "id": "ff2ace53259849",
@@ -9568,7 +9564,7 @@
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/ESPN-icon-tennis.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:03.233Z"
+      "first_seen_utc": "2026-12-31T20:30:41.696Z"
     },
     {
       "id": "96671b951dd416",
@@ -9592,7 +9588,7 @@
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/ESPN-icon-tennis.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:59.491Z"
+      "first_seen_utc": "2026-12-31T20:30:41.677Z"
     },
     {
       "id": "ea2bcb41009777",
@@ -9616,7 +9612,7 @@
       "away_team_id": null,
       "away_logo": "https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/ESPN-icon-tennis.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:03.233Z"
+      "first_seen_utc": "2026-12-31T20:30:41.696Z"
     },
     {
       "id": "728f1c57a066ee",
@@ -9665,7 +9661,7 @@
       "away_team_id": "131858",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.894Z"
+      "first_seen_utc": "2026-12-31T20:30:46.985Z"
     },
     {
       "id": "11b24d34998644",
@@ -9689,7 +9685,7 @@
       "away_team_id": "178",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.854Z"
+      "first_seen_utc": "2026-12-31T20:30:46.496Z"
     },
     {
       "id": "262069d45dc85a",
@@ -9713,7 +9709,7 @@
       "away_team_id": "3267",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.854Z"
+      "first_seen_utc": "2026-12-31T20:30:46.496Z"
     },
     {
       "id": "e95fe8d855c1c8",
@@ -9737,7 +9733,7 @@
       "away_team_id": "3266",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3266.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.854Z"
+      "first_seen_utc": "2026-12-31T20:30:46.496Z"
     },
     {
       "id": "984a43748d6cf1",
@@ -9763,7 +9759,7 @@
       "away_team_id": "111998",
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "97d5468cda9548",
@@ -9790,7 +9786,7 @@
       "away_team_id": "96",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.073Z"
+      "first_seen_utc": "2026-12-31T20:30:43.638Z"
     },
     {
       "id": "c67a06fb7cfd25",
@@ -9816,7 +9812,7 @@
       "away_team_id": "5404",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:18.894Z"
+      "first_seen_utc": "2026-12-31T20:30:46.985Z"
     },
     {
       "id": "787d1590042201",
@@ -9840,7 +9836,7 @@
       "away_team_id": "552",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:09.615Z"
+      "first_seen_utc": "2026-12-31T20:30:43.939Z"
     },
     {
       "id": "361ee2d4d63da8",
@@ -9864,7 +9860,7 @@
       "away_team_id": "2582",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "e5a6f8d6109c52",
@@ -9890,7 +9886,7 @@
       "away_team_id": "219",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "347fe2fa944d37",
@@ -9914,7 +9910,7 @@
       "away_team_id": "2029",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "14a37fb59548fa",
@@ -9940,7 +9936,7 @@
       "away_team_id": "108",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "fd638110cba550",
@@ -9964,7 +9960,7 @@
       "away_team_id": "2755",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "5020f4662f5ae5",
@@ -9990,7 +9986,7 @@
       "away_team_id": "2400",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "19fe1d412e92c5",
@@ -10017,7 +10013,7 @@
       "away_team_id": "4",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "d579ce60928155",
@@ -10043,7 +10039,7 @@
       "away_team_id": "1",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "9e188c72fa00aa",
@@ -10069,7 +10065,7 @@
       "away_team_id": "2029",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "a4359464eac41a",
@@ -10095,7 +10091,7 @@
       "away_team_id": "292",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "b5a3031f1df6d8",
@@ -10121,7 +10117,7 @@
       "away_team_id": "2545",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "c0c69630d8abce",
@@ -10147,7 +10143,7 @@
       "away_team_id": "112358",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/112358.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "d054a9e749c517",
@@ -10173,7 +10169,7 @@
       "away_team_id": "2385",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "93d3c4bd4a7b9a",
@@ -10199,7 +10195,7 @@
       "away_team_id": "161",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "9a96f427243773",
@@ -10225,7 +10221,7 @@
       "away_team_id": "2681",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "db23b7a18184ed",
@@ -10251,7 +10247,7 @@
       "away_team_id": "225",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "d8fcb786c0559c",
@@ -10277,7 +10273,7 @@
       "away_team_id": "43",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "23ead6b3893c1f",
@@ -10303,7 +10299,7 @@
       "away_team_id": "2534",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "2c9865e9f28a7d",
@@ -10329,7 +10325,7 @@
       "away_team_id": "2466",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "9ef024d9a9d37a",
@@ -10355,7 +10351,7 @@
       "away_team_id": "93",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "a8d56fd0fa6365",
@@ -10381,7 +10377,7 @@
       "away_team_id": "2443",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "ec3855b6877a23",
@@ -10407,7 +10403,7 @@
       "away_team_id": "166",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "c1f2eb3174d049",
@@ -10433,7 +10429,7 @@
       "away_team_id": "338",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "a8ffcde07b9a0b",
@@ -10459,7 +10455,7 @@
       "away_team_id": "55",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.190Z"
+      "first_seen_utc": "2026-12-31T20:30:41.085Z"
     },
     {
       "id": "237caad6059ba5",
@@ -10486,7 +10482,7 @@
       "away_team_id": "28",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.814Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "f2783c262c224c",
@@ -10513,7 +10509,7 @@
       "away_team_id": "4",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "3ff26b21edc72d",
@@ -10540,7 +10536,7 @@
       "away_team_id": "21",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "c3237013cc02e6",
@@ -10570,7 +10566,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "16af85668958d4",
@@ -10596,7 +10592,7 @@
       "away_team_id": "2582",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "bd1fa05d47584c",
@@ -10622,7 +10618,7 @@
       "away_team_id": "2277",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "5c37fdcc065e17",
@@ -10651,7 +10647,7 @@
       "away_team_id": "5",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "ec3039d30c4ba8",
@@ -10677,7 +10673,7 @@
       "away_team_id": "34",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.109Z"
+      "first_seen_utc": "2026-12-31T20:30:40.691Z"
     },
     {
       "id": "b423ddebd28953",
@@ -10701,7 +10697,7 @@
       "away_team_id": "2755",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "4ebae8c1b320e7",
@@ -10727,7 +10723,7 @@
       "away_team_id": "2400",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "5d74bb81f83484",
@@ -10755,7 +10751,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "4dd456c5975713",
@@ -10784,7 +10780,7 @@
       "away_team_id": "17",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "d31ab1aa3f91fe",
@@ -10812,7 +10808,7 @@
       "away_team_id": "37",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "b4ada1adaf414d",
@@ -10838,7 +10834,7 @@
       "away_team_id": "2617",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.613Z"
+      "first_seen_utc": "2026-12-31T20:30:40.520Z"
     },
     {
       "id": "a5e7aaeb538f1a",
@@ -10866,7 +10862,7 @@
       "away_team_id": "18",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.906Z"
+      "first_seen_utc": "2026-12-31T20:30:40.594Z"
     },
     {
       "id": "845598da7fc515",
@@ -10894,7 +10890,7 @@
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "84acdd17a1ca64",
@@ -10922,7 +10918,7 @@
       "away_team_id": "11",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.815Z"
+      "first_seen_utc": "2026-12-31T20:30:41.077Z"
     },
     {
       "id": "a4a572fb3a50ee",
@@ -10948,7 +10944,7 @@
       "away_team_id": "4007",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.727Z"
+      "first_seen_utc": "2026-12-31T20:30:43.670Z"
     },
     {
       "id": "5db967c1370970",
@@ -10974,7 +10970,7 @@
       "away_team_id": "104",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.727Z"
+      "first_seen_utc": "2026-12-31T20:30:43.670Z"
     },
     {
       "id": "af2c82e7b16e96",
@@ -10998,7 +10994,7 @@
       "away_team_id": "7085",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7085.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:28.593Z"
+      "first_seen_utc": "2026-12-31T20:30:49.846Z"
     },
     {
       "id": "05644f9d3e6b96",
@@ -11022,7 +11018,7 @@
       "away_team_id": "337",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.665Z"
+      "first_seen_utc": "2026-12-31T20:30:42.662Z"
     },
     {
       "id": "502573d67572ca",
@@ -11046,7 +11042,7 @@
       "away_team_id": "349",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.665Z"
+      "first_seen_utc": "2026-12-31T20:30:42.662Z"
     },
     {
       "id": "75ed3f75b9ed21",
@@ -11070,7 +11066,7 @@
       "away_team_id": "362",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.665Z"
+      "first_seen_utc": "2026-12-31T20:30:42.662Z"
     },
     {
       "id": "db4f14ccd8ca19",
@@ -11094,7 +11090,7 @@
       "away_team_id": "306",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.665Z"
+      "first_seen_utc": "2026-12-31T20:30:42.662Z"
     },
     {
       "id": "99e09971dac6c7",
@@ -11120,7 +11116,7 @@
       "away_team_id": "109",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.727Z"
+      "first_seen_utc": "2026-12-31T20:30:43.671Z"
     },
     {
       "id": "30e664664795ac",
@@ -11144,7 +11140,7 @@
       "away_team_id": "364",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.665Z"
+      "first_seen_utc": "2026-12-31T20:30:42.662Z"
     },
     {
       "id": "0a3b012cf3df56",
@@ -11170,7 +11166,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "7aa110f8639f83",
@@ -11196,7 +11192,7 @@
       "away_team_id": "197",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "005afe2dd8018c",
@@ -11222,7 +11218,7 @@
       "away_team_id": "264",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "fbd3a051cbdd78",
@@ -11248,7 +11244,7 @@
       "away_team_id": "1",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "46c736e702d179",
@@ -11275,7 +11271,7 @@
       "away_team_id": "28",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "5e4c81a119b18d",
@@ -11302,7 +11298,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "b132fee008fdb0",
@@ -11331,7 +11327,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "81b8917a1d882e",
@@ -11357,7 +11353,7 @@
       "away_team_id": "99",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "ae5e224e522e50",
@@ -11383,7 +11379,7 @@
       "away_team_id": "150",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "7a2a44ac0f01a3",
@@ -11409,7 +11405,7 @@
       "away_team_id": "2390",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "65149bf3d3a286",
@@ -11435,7 +11431,7 @@
       "away_team_id": "145",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "15cc1a90bbe7ee",
@@ -11461,7 +11457,7 @@
       "away_team_id": "130",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "ad6deb9594cbf9",
@@ -11487,7 +11483,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.310Z"
+      "first_seen_utc": "2026-12-31T20:30:41.124Z"
     },
     {
       "id": "1be5dce0265012",
@@ -11513,7 +11509,7 @@
       "away_team_id": "120",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.310Z"
+      "first_seen_utc": "2026-12-31T20:30:41.124Z"
     },
     {
       "id": "b0bf2dba67d341",
@@ -11542,7 +11538,7 @@
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "6c3c5e6320c3fc",
@@ -11570,7 +11566,7 @@
       "away_team_id": "13",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "722dc9008dab18",
@@ -11596,7 +11592,7 @@
       "away_team_id": "349",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.591Z"
+      "first_seen_utc": "2026-12-31T20:30:41.097Z"
     },
     {
       "id": "568f0cff9c3db3",
@@ -11623,7 +11619,7 @@
       "away_team_id": "29",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "e95c67c3ba0296",
@@ -11650,7 +11646,7 @@
       "away_team_id": "2",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "5764347d4c4c0a",
@@ -11678,7 +11674,7 @@
       "away_team_id": "6",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "fa3b187b44010a",
@@ -11706,7 +11702,7 @@
       "away_team_id": "15",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "480a4f31b7ac1a",
@@ -11733,7 +11729,7 @@
       "away_team_id": "16",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "5a4b6334d8cbff",
@@ -11759,7 +11755,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "ffd0fad20ba82f",
@@ -11785,7 +11781,7 @@
       "away_team_id": "164",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.310Z"
+      "first_seen_utc": "2026-12-31T20:30:41.124Z"
     },
     {
       "id": "c338ddbe27ec63",
@@ -11811,7 +11807,7 @@
       "away_team_id": "213",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.310Z"
+      "first_seen_utc": "2026-12-31T20:30:41.124Z"
     },
     {
       "id": "676dea9fd01983",
@@ -11838,7 +11834,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "f0252cced516a3",
@@ -11864,7 +11860,7 @@
       "away_team_id": "248",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "91455fbdfcc7f6",
@@ -11890,7 +11886,7 @@
       "away_team_id": "2509",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "f1cbfcacffb937",
@@ -11916,7 +11912,7 @@
       "away_team_id": "251",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "31bfc24cf9d40c",
@@ -11942,7 +11938,7 @@
       "away_team_id": "245",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.794Z"
+      "first_seen_utc": "2026-12-31T20:30:40.604Z"
     },
     {
       "id": "81feff896f1e86",
@@ -11970,7 +11966,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "446961232df45a",
@@ -11997,7 +11993,7 @@
       "away_team_id": "12",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "aed26f66f9c2ca",
@@ -12026,7 +12022,7 @@
       "away_team_id": "20",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "bcab4a66741c80",
@@ -12052,7 +12048,7 @@
       "away_team_id": "21",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "9db66860f71d52",
@@ -12078,7 +12074,7 @@
       "away_team_id": "8",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.123Z"
+      "first_seen_utc": "2026-12-31T20:30:40.686Z"
     },
     {
       "id": "b9cbb38e1f5a17",
@@ -12104,7 +12100,7 @@
       "away_team_id": "158",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.310Z"
+      "first_seen_utc": "2026-12-31T20:30:41.124Z"
     },
     {
       "id": "c5e24a8f644b41",
@@ -12132,7 +12128,7 @@
       "away_team_id": "30",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.971Z"
+      "first_seen_utc": "2026-12-31T20:30:41.239Z"
     },
     {
       "id": "fc5b8cc7de0074",
@@ -12158,7 +12154,7 @@
       "away_team_id": "239",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.876Z"
+      "first_seen_utc": "2026-12-31T20:30:43.701Z"
     },
     {
       "id": "7a1f630c5e9f2e",
@@ -12184,7 +12180,7 @@
       "away_team_id": "107",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.876Z"
+      "first_seen_utc": "2026-12-31T20:30:43.701Z"
     },
     {
       "id": "e6a76b91e13859",
@@ -12210,7 +12206,7 @@
       "away_team_id": "115",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.877Z"
+      "first_seen_utc": "2026-12-31T20:30:43.701Z"
     },
     {
       "id": "32928bc6677a0e",
@@ -12236,7 +12232,7 @@
       "away_team_id": "2572",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.877Z"
+      "first_seen_utc": "2026-12-31T20:30:43.701Z"
     },
     {
       "id": "34a02241fc6766",
@@ -12260,7 +12256,7 @@
       "away_team_id": "363",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.757Z"
+      "first_seen_utc": "2026-12-31T20:30:42.697Z"
     },
     {
       "id": "d49f133c307a57",
@@ -12284,7 +12280,7 @@
       "away_team_id": "367",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.757Z"
+      "first_seen_utc": "2026-12-31T20:30:42.697Z"
     },
     {
       "id": "528528000b8aa6",
@@ -12308,7 +12304,7 @@
       "away_team_id": "388",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.757Z"
+      "first_seen_utc": "2026-12-31T20:30:42.697Z"
     },
     {
       "id": "1cdeeaf667590c",
@@ -12334,7 +12330,7 @@
       "away_team_id": "110",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:08.877Z"
+      "first_seen_utc": "2026-12-31T20:30:43.701Z"
     },
     {
       "id": "b0552703014664",
@@ -12358,7 +12354,7 @@
       "away_team_id": "382",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:01:06.757Z"
+      "first_seen_utc": "2026-12-31T20:30:42.697Z"
     },
     {
       "id": "725735b492e2d5",
@@ -12384,7 +12380,7 @@
       "away_team_id": "305",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "220d1fc815b792",
@@ -12410,7 +12406,7 @@
       "away_team_id": "344",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "2db2fa3b49772e",
@@ -12436,7 +12432,7 @@
       "away_team_id": "46",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "3df21bce184154",
@@ -12462,7 +12458,7 @@
       "away_team_id": "2633",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "73d5ef315766fb",
@@ -12490,7 +12486,7 @@
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.413Z"
+      "first_seen_utc": "2026-12-31T20:30:40.763Z"
     },
     {
       "id": "bd9b45c04afe3d",
@@ -12518,7 +12514,7 @@
       "away_team_id": "25",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.413Z"
+      "first_seen_utc": "2026-12-31T20:30:40.763Z"
     },
     {
       "id": "38df326ee78c90",
@@ -12544,7 +12540,7 @@
       "away_team_id": "254",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.514Z"
+      "first_seen_utc": "2026-12-31T20:30:41.219Z"
     },
     {
       "id": "ffe4c8d86084df",
@@ -12570,7 +12566,7 @@
       "away_team_id": "1",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.025Z"
+      "first_seen_utc": "2026-12-31T20:30:41.308Z"
     },
     {
       "id": "8992849cf726f2",
@@ -12598,7 +12594,7 @@
       "away_team_id": "22",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.413Z"
+      "first_seen_utc": "2026-12-31T20:30:40.763Z"
     },
     {
       "id": "772283c8bc1b20",
@@ -12624,7 +12620,7 @@
       "away_team_id": "11",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.413Z"
+      "first_seen_utc": "2026-12-31T20:30:40.763Z"
     },
     {
       "id": "066050451fe299",
@@ -12650,7 +12646,7 @@
       "away_team_id": "239",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "8d9cc556a6179e",
@@ -12676,7 +12672,7 @@
       "away_team_id": "277",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.514Z"
+      "first_seen_utc": "2026-12-31T20:30:41.219Z"
     },
     {
       "id": "4b184953ec06f7",
@@ -12702,7 +12698,7 @@
       "away_team_id": "66",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.514Z"
+      "first_seen_utc": "2026-12-31T20:30:41.219Z"
     },
     {
       "id": "dbd99c108d659f",
@@ -12728,7 +12724,7 @@
       "away_team_id": "258",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "6dce015241ad24",
@@ -12754,7 +12750,7 @@
       "away_team_id": "201",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "8ac84aedb47177",
@@ -12780,7 +12776,7 @@
       "away_team_id": "2116",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "ed11dc2d01bd24",
@@ -12807,7 +12803,7 @@
       "away_team_id": "14",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.025Z"
+      "first_seen_utc": "2026-12-31T20:30:41.308Z"
     },
     {
       "id": "f496be5f9b6dfe",
@@ -12833,7 +12829,7 @@
       "away_team_id": "18",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:57.413Z"
+      "first_seen_utc": "2026-12-31T20:30:40.763Z"
     },
     {
       "id": "edc56dea73de65",
@@ -12857,7 +12853,7 @@
       "away_team_id": "68",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "03e314b25b95c1",
@@ -12885,7 +12881,7 @@
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.025Z"
+      "first_seen_utc": "2026-12-31T20:30:41.308Z"
     },
     {
       "id": "4c58c8ac8499a0",
@@ -12913,7 +12909,7 @@
       "away_team_id": "9",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:58.025Z"
+      "first_seen_utc": "2026-12-31T20:30:41.308Z"
     },
     {
       "id": "6f59d41d77a2c5",
@@ -12939,7 +12935,7 @@
       "away_team_id": "84",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "0b0815fa0a399f",
@@ -12965,7 +12961,7 @@
       "away_team_id": "2305",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
       "source": "espn",
-      "first_seen_utc": "2026-12-31T20:00:56.934Z"
+      "first_seen_utc": "2026-12-31T20:30:40.661Z"
     },
     {
       "id": "90d9699306907d",
