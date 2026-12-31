@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:01:07.948Z",
-  "total_upcoming": 571,
+  "generated_at": "2026-12-31T05:31:00.836Z",
+  "total_upcoming": 572,
   "events": [
     {
       "id": "1a4d7f1d2e1c29",
@@ -12168,6 +12168,27 @@
       "away_team": "Tennessee Volunteers",
       "away_team_id": "2633",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png"
+    },
+    {
+      "id": "1ac2c3152cca0e",
+      "sport": "mma",
+      "league": "AEW Dynamite",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/aew-dynamite.svg?v=cb025fab",
+      "start_time_utc": "2027-01-07T00:00:00.000Z",
+      "name": "AEW vs AEW",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png"
     },
     {
       "id": "73d5ef315766fb",
