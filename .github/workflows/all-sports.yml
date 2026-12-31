@@ -1,0 +1,602 @@
+name: All Sports Upcoming Schedule
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: all-sports-feed
+  cancel-in-progress: true
+
+jobs:
+  update-schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      # ---------------------------------------------------------------------
+      # STEP 0 — Load sources.json from PRIVATE repo via SOURCES_PAT
+      # ---------------------------------------------------------------------
+      - name: Load sources from private repo
+        env:
+          SOURCES_PAT: ${{ secrets.SOURCES_PAT }}
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const SOURCES_REPO = 'YOUR_USERNAME/sports-sources';   // ← CHANGE THIS
+          const SOURCES_PATH = 'sources.json';
+
+          (async () => {
+            try {
+              const r = await fetch(`https://api.github.com/repos/${SOURCES_REPO}/contents/${SOURCES_PATH}`, {
+                headers: {
+                  'Authorization': `Bearer ${process.env.SOURCES_PAT}`,
+                  'Accept': 'application/vnd.github.raw+json',
+                  'X-GitHub-Api-Version': '2022-11-28'
+                }
+              });
+              if (!r.ok) throw new Error('HTTP ' + r.status);
+              const text = await r.text();
+              fs.writeFileSync('sources.json', text);
+              const cfg = JSON.parse(text);
+              console.log('✅ sources.json loaded');
+              console.log(`   ESPN leagues: ${cfg.espn?.leagues?.length || 0}`);
+              console.log(`   SportScore sports: ${cfg.sportscore?.sports?.length || 0}`);
+            } catch (e) {
+              console.error('❌ Could not load sources.json: ' + e.message);
+              process.exit(1);
+            }
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 1 — ESPN fetch
+      # ---------------------------------------------------------------------
+      - name: Fetch Upcoming Games (ESPN)
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          const cfg = JSON.parse(fs.readFileSync('sources.json','utf8'));
+          const BASE = cfg.espn.baseUrl;
+          const LEAGUES = cfg.espn.leagues;
+
+          function stableId(parts) {
+            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
+          }
+          function parseAgeCategory(name) {
+            const s = String(name || '');
+            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'U' + u[1];
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
+            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
+            return 'senior';
+          }
+          function parseLeagueTier(leagueName) {
+            const s = String(leagueName || '');
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
+            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
+            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
+            return 'senior';
+          }
+          const STATUS_MAP = {
+            STATUS_SCHEDULED: 'SCHEDULED',
+            STATUS_IN_PROGRESS: 'LIVE',
+            STATUS_FINAL: 'FINISHED',
+            STATUS_FULL_TIME: 'FINISHED',
+            STATUS_POSTPONED: 'POSTPONED',
+            STATUS_CANCELED: 'CANCELLED',
+            STATUS_CANCELLED: 'CANCELLED',
+            STATUS_DELAYED: 'POSTPONED',
+            STATUS_SUSPENDED: 'POSTPONED',
+            STATUS_RAIN_DELAY: 'POSTPONED',
+          };
+          function mapStatus(raw) {
+            if (!raw) return null;
+            return STATUS_MAP[String(raw).toUpperCase()] || null;
+          }
+
+          async function getUpcoming(sport, league) {
+            let allEvents = [];
+            const today = new Date();
+
+            for (let i = 0; i < 7; i++) {
+              const d = new Date(today);
+              d.setDate(d.getDate() + i);
+              const dateStr = d.toISOString().split('T')[0].replace(/-/g, '');
+              const url = `${BASE}/${sport}/${league}/scoreboard?dates=${dateStr}`;
+
+              try {
+                const res = await fetch(url);
+                if (!res.ok) continue;
+                const data = await res.json();
+                const events = data.events || [];
+                const now = new Date();
+
+                for (const ev of events) {
+                  const raceComp = sport === 'racing' ? (ev.competitions || []).find(c => c.type?.abbreviation === 'Race') : null;
+                  if (sport === 'racing' && !raceComp) continue;
+                  const when = raceComp ? raceComp.date : ev.date;
+                  const stateRaw = raceComp ? raceComp.status?.type?.name : ev.status?.type?.name;
+                  const stateObj = raceComp ? raceComp.status?.type?.state : ev.status?.type?.state;
+                  if (stateObj === 'post') continue;
+                  if (stateObj !== 'in' && new Date(when) <= now) continue;
+
+                  const comp = ev.competitions?.[0] || {};
+                  const home = comp.competitors?.find(c => c.homeAway === 'home');
+                  const away = comp.competitors?.find(c => c.homeAway === 'away');
+                  const leagueName = data.leagues?.[0]?.name || league;
+                  const leagueLogo = data.leagues?.[0]?.logos?.[0]?.href || null;
+
+                  const broadcasts = (comp.broadcasts || []).flatMap(b => b.names || []);
+                  const geoBroadcasts = (comp.geoBroadcasts || []).flatMap(b => b.media?.shortName ? [b.media.shortName] : []);
+                  const allBroadcasts = Array.from(new Set([...broadcasts, ...geoBroadcasts]));
+
+                  const homeName = home?.team?.displayName || null;
+                  const awayName = away?.team?.displayName || null;
+                  const homeId = home?.team?.id || null;
+                  const awayId = away?.team?.id || null;
+
+                  const isSolo = !homeName || !awayName || homeName === awayName;
+                  const idKey = isSolo
+                    ? ['espn-solo', ev.id || ev.uid || ev.name, when]
+                    : ['espn-dual', homeId || homeName, awayId || awayName, when];
+
+                  const rawStatus = mapStatus(stateRaw) ||
+                    (stateObj === 'in' ? 'LIVE' : new Date(when) <= now ? 'LIVE' : 'SCHEDULED');
+
+                  allEvents.push({
+                    id: stableId(idKey),
+                    sport,
+                    league: leagueName,
+                    league_tier: parseLeagueTier(leagueName),
+                    league_logo: leagueLogo,
+                    league_logo_source: leagueLogo,
+                    start_time_utc: when,
+                    name: ev.name,
+                    short_name: ev.shortName,
+                    venue: ev.circuit?.fullName || comp.venue?.fullName || null,
+                    status: rawStatus,
+                    age_category: parseAgeCategory(homeName) !== 'senior'
+                      ? parseAgeCategory(homeName)
+                      : parseAgeCategory(awayName) !== 'senior'
+                        ? parseAgeCategory(awayName)
+                        : parseAgeCategory(ev.name),
+                    has_video: allBroadcasts.length > 0,
+                    broadcasts: allBroadcasts,
+                    home_team: isSolo ? null : homeName,
+                    home_team_id: isSolo ? null : homeId,
+                    home_logo: home?.team?.logo || (isSolo ? leagueLogo : null),
+                    away_team: isSolo ? null : awayName,
+                    away_team_id: isSolo ? null : awayId,
+                    away_logo: away?.team?.logo || (isSolo ? leagueLogo : null),
+                    source: 'espn',
+                    first_seen_utc: new Date().toISOString(),
+                  });
+                }
+              } catch (e) { /* ignore */ }
+            }
+            return allEvents;
+          }
+
+          (async () => {
+            let allUpcoming = [];
+            for (let i = 0; i < LEAGUES.length; i += 5) {
+              const chunk = LEAGUES.slice(i, i + 5);
+              const results = await Promise.all(chunk.map(([sport, league]) => getUpcoming(sport, league)));
+              results.forEach((events, index) => {
+                const [sport, league] = chunk[index];
+                if (events.length > 0) {
+                  console.log(`✅ ${sport}/${league}: ${events.length}`);
+                  allUpcoming.push(...events);
+                }
+              });
+            }
+
+            const uniqueEvents = Array.from(new Map(allUpcoming.map(item => [item.id, item])).values());
+            uniqueEvents.sort((a, b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+
+            fs.mkdirSync('api', { recursive: true });
+            fs.writeFileSync('api/schedule.json', JSON.stringify({
+              generated_at: new Date().toISOString(),
+              total_upcoming: uniqueEvents.length,
+              events: uniqueEvents
+            }, null, 2));
+            console.log(`🎉 Saved ${uniqueEvents.length} upcoming ESPN events.`);
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 1.5 — Preserve recently finished
+      # ---------------------------------------------------------------------
+      - name: Preserve Recently Finished Events (24h)
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          if (!fs.existsSync('api/schedule.json')) process.exit(0);
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+
+          if (!fs.existsSync('api/_prev_schedule.json')) {
+            console.log('No previous snapshot — first run.');
+            process.exit(0);
+          }
+
+          const prev = JSON.parse(fs.readFileSync('api/_prev_schedule.json','utf8'));
+          const now = Date.now();
+          const CUTOFF = 24 * 60 * 60 * 1000;
+          const ACTIVE_SOURCES = new Set(['espn', 'sportscore']);
+
+          const currentIds = new Set((data.events || []).map(e => e.id));
+          let preserved = 0;
+
+          for (const old of (prev.events || [])) {
+            if (!ACTIVE_SOURCES.has(old.source)) continue;
+            if (currentIds.has(old.id)) continue;
+            const endGuess = new Date(old.start_time_utc).getTime() + (old.duration_min || 180) * 60000;
+            if (now - endGuess > CUTOFF) continue;
+            if (old.status === 'LIVE') {
+              data.events.push({ ...old, status: 'LIVE', _preserved: true });
+              preserved++;
+            } else if (endGuess < now - 10 * 60 * 1000) {
+              data.events.push({ ...old, status: 'FINISHED', _preserved: true });
+              preserved++;
+            } else {
+              data.events.push({ ...old, status: old.status === 'SCHEDULED' ? 'LIVE' : old.status, _preserved: true });
+              preserved++;
+            }
+          }
+
+          data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+          data.total_upcoming = data.events.length;
+          fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+          console.log(`♻️  Preserved ${preserved} events.`);
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 2 — SportScore merge
+      # ---------------------------------------------------------------------
+      - name: Merge SportScore events
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          const cfg = JSON.parse(fs.readFileSync('sources.json','utf8'));
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const BASE = cfg.sportscore.baseUrl;
+          const SPORTS = cfg.sportscore.sports;
+
+          function stableId(parts) {
+            return crypto.createHash('sha1').update(parts.join('|')).digest('hex').slice(0, 14);
+          }
+          function parseAgeCategory(name) {
+            const s = String(name || '');
+            const u = s.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'U' + u[1];
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(s)) return 'reserves';
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
+            if (/\b(academy|youth)\b/i.test(s)) return 'youth';
+            return 'senior';
+          }
+          function parseLeagueTier(leagueName) {
+            const s = String(leagueName || '');
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(s)) return 'women';
+            if (/\bU\s*-?\s*\d{1,2}\b/i.test(s)) return 'youth';
+            if (/\b(reserves?|reserve|ii|b team|academy|youth)\b/i.test(s)) return 'reserves';
+            return 'senior';
+          }
+          function mapSportFromScore(s) {
+            s = String(s || '').toLowerCase();
+            if (s.includes('cricket')) return 'cricket';
+            if (s.includes('football') || s.includes('soccer')) return 'football';
+            if (s.includes('basket')) return 'basketball';
+            if (s.includes('tennis')) return 'tennis';
+            return s || 'other';
+          }
+          function mapStatusFromScore(st) {
+            const s = String(st || '').toLowerCase();
+            if (s.includes('live') || s.includes('inplay') || s.includes('in progress')) return 'LIVE';
+            if (s.includes('finish') || s.includes('ended') || s === 'ft') return 'FINISHED';
+            if (s.includes('post')) return 'POSTPONED';
+            if (s.includes('cancel')) return 'CANCELLED';
+            return 'SCHEDULED';
+          }
+
+          (async () => {
+            let added = 0;
+
+            for (const cfgSport of SPORTS) {
+              const url = `${BASE}/matches/?sport=${encodeURIComponent(cfgSport.sport)}&limit=${cfgSport.limit || 100}`;
+              let body;
+              try {
+                const r = await fetch(url, {
+                  headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36',
+                    'Accept': 'application/json'
+                  }
+                });
+                if (!r.ok) { console.warn(`${cfgSport.sport}: HTTP ${r.status}`); continue; }
+                body = await r.json();
+              } catch (e) {
+                console.warn(`${cfgSport.sport}: fetch failed — ${e.message}`);
+                continue;
+              }
+
+              // DEBUG: print JSON shape once so we can adapt fields
+              console.log(`[${cfgSport.sport}] sample:`, JSON.stringify(body).slice(0, 1500));
+
+              const list =
+                (Array.isArray(body) && body) ||
+                body.matches || body.events || body.data || body.items || body.results || [];
+
+              for (const m of list) {
+                const title = m.name || m.match || m.title ||
+                  `${m.home?.name || m.homeTeam || m.teamA || ''} vs ${m.away?.name || m.awayTeam || m.teamB || ''}`.trim();
+                if (!title) continue;
+
+                const startRaw = m.startTime || m.start_time || m.time || m.date || m.timestamp || m.start;
+                const start = typeof startRaw === 'number' ? startRaw : Date.parse(startRaw);
+                if (!start || isNaN(start)) continue;
+
+                const startIso = new Date(start).toISOString();
+                const sport = mapSportFromScore(m.sport || cfgSport.sport);
+                const leagueName = m.competition?.name || m.league || m.eventName || m.category || m.tournament || 'Other';
+
+                const teamA = m.home?.name || m.homeTeam || m.teamA || null;
+                const teamB = m.away?.name || m.awayTeam || m.teamB || null;
+
+                const tA = String(teamA || '').toLowerCase().replace(/[^a-z0-9]/g,'');
+                const tB = String(teamB || '').toLowerCase().replace(/[^a-z0-9]/g,'');
+                const isSolo = !tA || !tB || tA === tB;
+
+                if (!isSolo) {
+                  const pair = [tA, tB].sort().join('|');
+                  const dupe = data.events.find(e => {
+                    if (!e.home_team || !e.away_team) return false;
+                    const eA = String(e.home_team).toLowerCase().replace(/[^a-z0-9]/g,'');
+                    const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g,'');
+                    if (eA === eB) return false;
+                    return [eA, eB].sort().join('|') === pair &&
+                      Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
+                  });
+                  if (dupe) continue;
+                }
+
+                let duration_min = 180;
+                if (sport === 'cricket') {
+                  const s = `${title} ${leagueName}`.toLowerCase();
+                  if (/\btest\b/.test(s)) duration_min = 5 * 24 * 60;
+                  else if (/\bodi\b|\bone[\s-]?day\b/.test(s)) duration_min = 8 * 60;
+                  else duration_min = 4 * 60;
+                }
+
+                const status = mapStatusFromScore(m.status || m.state || m.matchStatus || '');
+
+                const leagueLogo =
+                  m.competition?.logo || m.leagueLogo || m.eventLogo || m.logo || null;
+                const teamALogo = m.home?.logo || m.homeLogo || m.home_logo || null;
+                const teamBLogo = m.away?.logo || m.awayLogo || m.away_logo || null;
+
+                data.events.push({
+                  id: stableId(isSolo
+                    ? ['sportscore-solo', title.replace(/\s+/g,' ').trim(), startIso]
+                    : ['sportscore-dual', tA, tB, startIso]),
+                  sport,
+                  league: leagueName,
+                  league_tier: parseLeagueTier(leagueName),
+                  league_logo: leagueLogo,
+                  league_logo_source: leagueLogo,
+                  start_time_utc: startIso,
+                  name: title,
+                  short_name: '',
+                  venue: m.venue || '',
+                  status,
+                  duration_min,
+                  age_category: parseAgeCategory(teamA) !== 'senior'
+                    ? parseAgeCategory(teamA)
+                    : parseAgeCategory(teamB) !== 'senior'
+                      ? parseAgeCategory(teamB)
+                      : parseAgeCategory(title),
+                  has_video: false,
+                  broadcasts: [],
+                  home_team: isSolo ? null : teamA,
+                  home_team_id: null,
+                  home_logo: teamALogo,
+                  away_team: isSolo ? null : teamB,
+                  away_team_id: null,
+                  away_logo: teamBLogo,
+                  source: 'sportscore',
+                  first_seen_utc: new Date().toISOString(),
+                });
+                added++;
+              }
+            }
+
+            data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
+            data.total_upcoming = data.events.length;
+            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+            console.log(`Added ${added} SportScore events.`);
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 3 — MASTER DEDUPE (ESPN > SportScore)
+      # ---------------------------------------------------------------------
+      - name: Master dedupe (kill all duplicates)
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          let events = data.events || [];
+          const before = events.length;
+
+          const PRIORITY = { espn: 30, sportscore: 20 };
+          const rank = e => PRIORITY[e.source] || 0;
+          const ts = e => new Date(e.start_time_utc).getTime();
+          const strip = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+          const norm = s => strip(s).replace(/[^a-z0-9]/g, '');
+          const sportKey = s => {
+            s = String(s || '').toLowerCase();
+            if (s === 'soccer') return 'football';
+            if (s === 'racing') return 'motorsport';
+            return s;
+          };
+
+          const TEAM_STOP = /\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|fk|sk|bk|club|de|of|the)\b/g;
+          const ABBREV = {
+            'sa': 'southafrica', 'eng': 'england', 'aus': 'australia', 'nz': 'newzealand',
+            'nzl': 'newzealand', 'ind': 'india', 'pak': 'pakistan', 'sl': 'srilanka',
+            'wi': 'westindies', 'ban': 'bangladesh', 'afg': 'afghanistan', 'zim': 'zimbabwe',
+            'ire': 'ireland', 'sco': 'scotland', 'wal': 'wales', 'ned': 'netherlands',
+            'ger': 'germany', 'fra': 'france', 'esp': 'spain', 'ita': 'italy', 'por': 'portugal',
+            'bra': 'brazil', 'arg': 'argentina', 'uru': 'uruguay', 'col': 'colombia',
+            'mex': 'mexico', 'usa': 'unitedstates', 'can': 'canada', 'jpn': 'japan',
+            'kor': 'southkorea', 'chn': 'china', 'rsa': 'southafrica', 'uae': 'unitedarabemirates',
+            'ksa': 'saudiarabia', 'crc': 'costarica', 'par': 'paraguay', 'ven': 'venezuela',
+            'ecu': 'ecuador', 'per': 'peru', 'chi': 'chile', 'bol': 'bolivia',
+            'psg': 'parissaintgermain', 'bvb': 'borussiadortmund', 'mufc': 'manchesterunited',
+            'lfc': 'liverpool', 'juve': 'juventus',
+          };
+          function normTeam(s) {
+            let t = strip(s);
+            if (!t.trim()) return '';
+            t = t.replace(/\b(u[\s-]?\d{1,2}|under[\s-]?\d{1,2}|women'?s?|ladies|womens|men'?s?|mens|reserves?|academy|youth|ii|b\s*team)\b/g, ' ');
+            t = t.replace(/[-_]\s*w\b/g, ' ');
+            t = t.replace(TEAM_STOP, ' ');
+            t = t.replace(/[^a-z0-9]/g, '');
+            return ABBREV[t] || t;
+          }
+          function teamEq(a, b) {
+            if (!a || !b) return false;
+            if (a === b) return true;
+            const [s, l] = a.length <= b.length ? [a, b] : [b, a];
+            return s.length >= 5 && s.length / l.length >= 0.6 && l.includes(s);
+          }
+          function ageTag(str) {
+            const x = String(str || '');
+            const u = x.match(/\bU\s*-?\s*(\d{1,2})\b/i);
+            if (u) return 'u' + u[1];
+            if (/\b(women'?s?|ladies|womens|women)\b|[-_]w\b/i.test(x)) return 'women';
+            if (/\b(reserves?|reserve|ii|b team)\b/i.test(x)) return 'reserves';
+            if (/\b(academy|youth)\b/i.test(x)) return 'youth';
+            return 'senior';
+          }
+          function ageOf(e) {
+            for (const v of [ageTag(e.home_team), ageTag(e.away_team), ageTag(e.name)]) {
+              if (v !== 'senior') return v;
+            }
+            return e.league_tier === 'women' ? 'women' : 'senior';
+          }
+          const hasTeams = e => !!(e.home_team && e.away_team && norm(e.home_team) !== norm(e.away_team));
+          const isPlaceholder = e =>
+            !hasTeams(e) || /^\s*(.{2,40}?)\s+vs\.?\s+\1\s*$/i.test(String(e.name || ''));
+
+          const LEAGUE_STOP = new Set(['the','of','de','la','el','and']);
+          const initials = name => strip(name).split(/[^a-z0-9]+/).filter(w => w && !LEAGUE_STOP.has(w)).map(w => w[0]).join('');
+          const canon = new Map();
+          for (const e of events) {
+            const L = String(e.league || '').trim();
+            if (!L || !/\s/.test(L)) continue;
+            const ini = initials(L);
+            if (ini.length < 2) continue;
+            const key = sportKey(e.sport) + ':' + ini;
+            const score = rank(e) * 1000 + L.length;
+            const cur = canon.get(key);
+            if (!cur || score > cur.score) canon.set(key, { name: L, score });
+          }
+          let relabeled = 0;
+          for (const e of events) {
+            const L = String(e.league || '').trim();
+            if (!L || /\s/.test(L) || L.length > 6) continue;
+            const hit = canon.get(sportKey(e.sport) + ':' + norm(L));
+            if (hit && hit.name !== e.league) { e.league = hit.name; relabeled++; }
+          }
+
+          const GENERIC_LEAGUE = new Set(['cricket','football','soccer','basketball','hockey','tennis','mma','boxing','other','motorsport','fight','baseball','golf','rugby','snooker','sailing']);
+          function leagueMatch(a, b) {
+            const na = norm(a), nb = norm(b);
+            if (!na || !nb || GENERIC_LEAGUE.has(na) || GENERIC_LEAGUE.has(nb)) return false;
+            if (na === nb) return true;
+            const [s, l] = na.length <= nb.length ? [na, nb] : [nb, na];
+            return s.length >= 5 && l.includes(s);
+          }
+
+          const score = e =>
+            (hasTeams(e) ? 1e6 : 0) + rank(e) * 1e3 + (e._preserved ? 0 : 500) +
+            Math.min(String(e.name || '').length, 400) / 1000;
+
+          function absorb(w, l) {
+            if (l.league && w.league && l.league.length > w.league.length && leagueMatch(l.league, w.league)) w.league = l.league;
+            if (!w.venue && l.venue) w.venue = l.venue;
+            if (!w.short_name && l.short_name) w.short_name = l.short_name;
+            const b = Array.from(new Set([...(w.broadcasts || []), ...(l.broadcasts || [])]));
+            w.broadcasts = b;
+            w.has_video = b.length > 0;
+            if (!w.league_logo_source && l.league_logo_source) w.league_logo_source = l.league_logo_source;
+            if (!w.duration_min && l.duration_min) w.duration_min = l.duration_min;
+            if (l.status === 'LIVE' && w.status !== 'LIVE') w.status = 'LIVE';
+          }
+
+          // Pass 0 — identical ids
+          const byId = new Map();
+          let idDrops = 0;
+          for (const e of events) {
+            const p = byId.get(e.id);
+            if (!p) { byId.set(e.id, e); continue; }
+            idDrops++;
+            if (score(e) > score(p)) { absorb(e, p); byId.set(e.id, e); }
+            else absorb(p, e);
+          }
+          events = Array.from(byId.values()).sort((a,b) => ts(a) - ts(b));
+
+          const P = events.map(e => ({
+            e, t: ts(e), sport: sportKey(e.sport), age: ageOf(e),
+            h: normTeam(e.home_team), a: normTeam(e.away_team), teams: hasTeams(e),
+          }));
+          const dropped = new Set();
+
+          // Pass 1 — same match
+          const WIDE = 12 * 60 * 60 * 1000;
+          const ONE_H = 60 * 60 * 1000;
+          let pairDrops = 0;
+          for (let i = 0; i < P.length; i++) {
+            if (dropped.has(i) || !P[i].teams) continue;
+            for (let j = i + 1; j < P.length && P[j].t - P[i].t <= WIDE; j++) {
+              if (dropped.has(j) || !P[j].teams) continue;
+              if (P[i].sport !== P[j].sport || P[i].age !== P[j].age) continue;
+              const same = (teamEq(P[i].h, P[j].h) && teamEq(P[i].a, P[j].a)) ||
+                           (teamEq(P[i].h, P[j].a) && teamEq(P[i].a, P[j].h));
+              if (!same) continue;
+              const ei = P[i].e, ej = P[j].e;
+              const bothFreshEspn = ei.source === 'espn' && ej.source === 'espn' && !ei._preserved && !ej._preserved;
+              if (bothFreshEspn && Math.abs(P[j].t - P[i].t) >= ONE_H) continue;
+              const [w, l] = score(ei) >= score(ej) ? [i, j] : [j, i];
+              absorb(P[w].e, P[l].e);
+              dropped.add(l);
+              pairDrops++;
+              console.log(`🔁 Same match: kept "${P[w].e.name}" (${P[w].e.source}), dropped "${P[l].e.name}" (${P[l].e.source})`);
+              if (l === i) break;
+            }
+          }
+
+          // Pass 2 — placeholder / solo
+          const GEN_WORDS = new Set(['vs','live','cup','league','championship','championships','grand','prix','match','final','finals','round','series','tour','the','open','stream','sports','game','games','day','week','quarter','semi']);
+          const tok = s => new Set(strip(s).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !GEN_WORDS.has(w)));
+          const overlap = (a, b) => { for (const w of a) if (b.has(w)) return true; return false; };
+          const TWELVE_H = 12 * 60 * 60 * 1000;
+          const cands = P.map((p, i) => i).filter(i => !dropped.has(i) && P[i].e.source !== 'espn' && isPlaceholder(P[i].e)).sort((a, b) => rank(P[a].e) - rank(P[b].e));
+          let soloDrops = 0;
+          for (const i of cands) {
+            const s = P[i].e;
+            const sTok = tok(s.name);
+            for (let j = 0; j < P.length; j++) {
+              if (j === i || dropped.has(j)) continue;
+              if (P[j].sport !== P[i].sport) continue;
+              if (Math.abs(P[j].t - P[i].
