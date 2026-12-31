@@ -1,31 +1,7 @@
 {
-  "generated_at": "2026-12-31T01:00:52.834Z",
-  "total_upcoming": 578,
+  "generated_at": "2026-12-31T01:31:17.758Z",
+  "total_upcoming": 577,
   "events": [
-    {
-      "id": "592a1f37679b7d",
-      "sport": "football",
-      "league": "NCAA - Football",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=2f851bab",
-      "start_time_utc": "2026-12-29T22:30Z",
-      "name": "Oklahoma State Cowboys at Clemson Tigers",
-      "short_name": "OKST VS CLEM",
-      "venue": "Camping World Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN",
-        "ERADM"
-      ],
-      "home_team": "Clemson Tigers",
-      "home_team_id": "228",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-      "away_team": "Oklahoma State Cowboys",
-      "away_team_id": "197",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png"
-    },
     {
       "id": "7585ac9a7b91d1",
       "sport": "basketball",
