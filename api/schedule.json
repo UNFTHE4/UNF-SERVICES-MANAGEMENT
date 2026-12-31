@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:05:52.211Z",
-  "total_upcoming": 576,
+  "generated_at": "2026-12-31T15:30:57.035Z",
+  "total_upcoming": 577,
   "events": [
     {
       "id": "14eab05760e9c0",
@@ -1934,7 +1934,7 @@
       "name": "Al Hazem at Al Kholood",
       "short_name": "HAZ @ KHO",
       "venue": "Al-Hazm Club Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -3393,6 +3393,32 @@
       "away_team": "Wolves",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/3/image"
+    },
+    {
+      "id": "b54152ff599c08",
+      "sport": "football",
+      "league": "Darts Live - WM",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/darts-live-wm.svg?v=f438ae7b",
+      "start_time_utc": "2027-01-01T12:45:00.000Z",
+      "name": "Darts",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SPORT 1 DE AQ",
+        "NOVA SPORT CZ AQ",
+        "PDC.TV [FHD]",
+        "SD STREAM"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png"
     },
     {
       "id": "3f27080d5d9efb",
@@ -8924,7 +8950,7 @@
       "name": "Mcgill Martlets at Boston University Terriers",
       "short_name": "MCG @ BU",
       "venue": "Walter Brown Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
