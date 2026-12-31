@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:25:54.638Z",
+  "generated_at": "2026-12-31T18:30:49.419Z",
   "total_upcoming": 501,
   "events": [
     {
@@ -1899,16 +1899,16 @@
       "name": "vs",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/ea3dc231c5b640b286b5c609b415f8e1.png",
+      "home_logo": "https://img.thesports.com/football/team/956f099b924b01f67e8ef01a839530d0.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/a98bd615308472b65dc82bcc3a2d54fb.png"
+      "away_logo": "https://img.thesports.com/football/team/fb424377a502c0ba91d1563d0fd95c46.png"
     },
     {
       "id": "a6ed613a1df36e",
