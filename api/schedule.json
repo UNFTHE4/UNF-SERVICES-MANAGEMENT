@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-31T07:31:07.380Z",
-  "total_upcoming": 568,
+  "generated_at": "2026-12-31T08:00:53.260Z",
+  "total_upcoming": 567,
   "events": [
-    {
-      "id": "06050852028adf",
-      "sport": "football",
-      "league": "Hype Dubai",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/hype-dubai.svg?v=ef315656",
-      "start_time_utc": "2026-12-30T05:00:00.000Z",
-      "name": "YEREVAN vs ARMENIA",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "YEREVAN",
-      "home_team_id": null,
-      "home_logo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "away_team": "ARMENIA",
-      "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/lipis/flag-icons/ac7e0eb3259eb62aa6100c435607e2fe03896a97/flags/1x1/am.svg"
-    },
     {
       "id": "e37c54b2a425c8",
       "sport": "cricket",
@@ -1891,12 +1870,15 @@
       "name": "Melbourne City FC at Central Coast Mariners FC",
       "short_name": "MBC @ CCM",
       "venue": "Central Coast Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
         "ESPN+",
-        "TNT SPORTS - AQ"
+        "TNT SPORTS - AQ",
+        "TNT SPORTS EN AQ",
+        "SPORTDIGITAL DE AQ",
+        "SD STREAM"
       ],
       "home_team": "Central Coast Mariners FC",
       "home_team_id": "5325",
