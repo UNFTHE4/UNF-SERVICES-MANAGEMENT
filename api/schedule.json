@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:00:54.939Z",
+  "generated_at": "2026-12-31T21:28:18.554Z",
   "total_upcoming": 500,
   "events": [
     {
@@ -2045,29 +2045,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
     },
     {
-      "id": "946d5b71d2d6c8",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Texas Longhorns at Georgia Lady Bulldogs",
-      "short_name": "TEX @ UGA",
-      "venue": "Stegeman Coliseum",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Georgia Lady Bulldogs",
-      "home_team_id": "61",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-      "away_team": "Texas Longhorns",
-      "away_team_id": "251",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
-    },
-    {
       "id": "bd15c0d94e5bd7",
       "sport": "hockey",
       "league": "National Hockey League",
@@ -2154,8 +2131,7 @@
       "has_video": true,
       "broadcasts": [
         "ESPN+",
-        "CBJNHL",
-        "MNMT"
+        "CBJNHL"
       ],
       "home_team": "Columbus Blue Jackets",
       "home_team_id": "29",
@@ -2163,6 +2139,29 @@
       "away_team": "Washington Capitals",
       "away_team_id": "23",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+    },
+    {
+      "id": "946d5b71d2d6c8",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
+      "start_time_utc": "2026-12-31T19:00Z",
+      "name": "Texas Longhorns at Georgia Lady Bulldogs",
+      "short_name": "TEX @ UGA",
+      "venue": "Stegeman Coliseum",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home_team": "Georgia Lady Bulldogs",
+      "home_team_id": "61",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+      "away_team": "Texas Longhorns",
+      "away_team_id": "251",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
     },
     {
       "id": "b6dc13e6c1efd4",
