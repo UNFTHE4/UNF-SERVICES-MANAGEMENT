@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:00:55.089Z",
+  "generated_at": "2026-12-31T13:30:53.727Z",
   "total_upcoming": 575,
   "events": [
     {
@@ -7,7 +7,7 @@
       "sport": "cricket",
       "league": "D3 Trophy T20 2026",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=1ec78a63",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
       "start_time_utc": "2026-12-30T12:00:00.000Z",
       "name": "D3 Trophy T20",
       "short_name": "",
@@ -1789,32 +1789,6 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/3412/image"
     },
     {
-      "id": "90a582c11c1838",
-      "sport": "cricket",
-      "league": "D3 Trophy T20 2026",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=1ec78a63",
-      "start_time_utc": "2026-12-31T06:30:00.000Z",
-      "name": "D3 Trophy T20",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "T SPORTS HD",
-        "T SPORTS FHD",
-        "T SPORTS - AQ",
-        "T SPORTS"
-      ],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
-    },
-    {
       "id": "a764bd3b39f0b4",
       "sport": "soccer",
       "league": "Australian A-League Men",
@@ -1904,6 +1878,32 @@
       "away_logo": "https://img.sofascore.com/api/v1/team/3035/image"
     },
     {
+      "id": "1a1af4eb0e78f4",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
+      "start_time_utc": "2026-12-31T12:00:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS FHD",
+        "T SPORTS - AQ",
+        "T SPORTS"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
+    },
+    {
       "id": "57f8fd57d27db0",
       "sport": "soccer",
       "league": "Saudi Pro League",
@@ -1913,7 +1913,7 @@
       "name": "Al Fayha at Al Ettifaq",
       "short_name": "FAY @ ETT",
       "venue": "Prince Mohammed Bin Fahd Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
