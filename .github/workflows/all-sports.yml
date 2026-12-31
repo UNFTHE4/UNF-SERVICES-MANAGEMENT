@@ -599,4 +599,256 @@ jobs:
             for (let j = 0; j < P.length; j++) {
               if (j === i || dropped.has(j)) continue;
               if (P[j].sport !== P[i].sport) continue;
-              if (Math.abs(P[j].t - P[i].
+              if (Math.abs(P[j].t - P[i].t) >= TWELVE_H) continue;
+              const o = P[j].e;
+              const oReal = P[j].teams && !isPlaceholder(o);
+              const qualifies = oReal || rank(o) > rank(s) ||
+                (rank(o) === rank(s) && norm(o.name) === norm(s.name) && String(o.id) < String(s.id));
+              if (!qualifies) continue;
+              const linked = leagueMatch(o.league, s.league) || (!oReal && overlap(sTok, tok(o.name)));
+              if (!linked) continue;
+              absorb(o, s);
+              dropped.add(i);
+              soloDrops++;
+              console.log(`🗑  Placeholder "${s.name}" (${s.league}) dropped — covered by "${o.name}"`);
+              break;
+            }
+          }
+
+          events = P.filter((p, i) => !dropped.has(i)).map(p => p.e);
+          events.sort((a, b) => ts(a) - ts(b));
+          data.events = events;
+          data.total_upcoming = events.length;
+          fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+          console.log(`🧹 Master dedupe: ${before} → ${events.length} | id:${idDrops} match:${pairDrops} placeholder:${soloDrops} | leagues relabeled:${relabeled}`);
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 4 — XML logos
+      # ---------------------------------------------------------------------
+      - name: Connect Official Logos from all-sports.xml
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const XML_URL = 'https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/refs/heads/main/api/all-sports.xml';
+
+          function normalize(s) {
+            return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+              .replace(/\b(fc|afc|cf|sc|cd|ca|ac|as|us|sv|vfb|vfl|fsv|tsg|sd|ud|rcd|rc|club|deportivo|stade|de|of|the|united|city|town)\b/g, ' ')
+              .replace(/\b(u[\s-]?\d{1,2}|under[\s-]?\d{1,2}|women|womens|men|mens|emerging|academy|reserves?)\b/g, ' ')
+              .replace(/\s+a(?:\s+|$)/g, ' ')
+              .replace(/[^a-z0-9]/g, '');
+          }
+
+          (async () => {
+            let xml = '';
+            try {
+              const r = await fetch(XML_URL);
+              if (r.ok) xml = await r.text();
+            } catch (e) { console.warn('XML fetch failed: ' + e.message); }
+            if (!xml) return;
+
+            const teamMap = {};
+            const re = /<team\s+[^>]*><name>([^<]+)<\/name><logo>([^<]+)<\/logo><\/team>/g;
+            let m;
+            while ((m = re.exec(xml)) !== null) {
+              const name = m[1].replace(/&amp;/g, '&').replace(/&apos;/g, "'");
+              const logo = m[2].trim();
+              if (logo) teamMap[normalize(name)] = logo;
+            }
+
+            let updated = 0;
+            for (const e of (data.events || [])) {
+              if (e.home_team) {
+                const hKey = normalize(e.home_team);
+                if (teamMap[hKey]) { e.home_logo = teamMap[hKey]; updated++; }
+              }
+              if (e.away_team) {
+                const aKey = normalize(e.away_team);
+                if (teamMap[aKey]) { e.away_logo = teamMap[aKey]; updated++; }
+              }
+              if (e.league) {
+                const lKey = normalize(e.league);
+                if (teamMap[lKey]) { e.league_logo = teamMap[lKey]; e.league_logo_source = teamMap[lKey]; updated++; }
+              }
+            }
+
+            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+            console.log(`✅ Synced official team logos: ${updated} updates.`);
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 5 — Cover images (center logo, no inception)
+      # ---------------------------------------------------------------------
+      - name: Generate league cover images
+        run: |
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const SOLO_SPORTS = new Set(['racing','mma','boxing','golf','tennis','cricket','rugby','lacrosse','sailing','snooker','fight']);
+          const REPO = 'https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main';
+          const DEFAULT_LOGO = 'https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3c6.png';
+
+          const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+
+          function hashStr(s) {
+            let h = 2166136261;
+            for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+            return (h >>> 0);
+          }
+          function escapeXml(s) {
+            return String(s || '').replace(/[<>&"']/g, c => ({ '<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;' }[c]));
+          }
+          function isCoverUrl(u) { return /\/api\/covers\/[^/]+\.svg/i.test(String(u || '')); }
+
+          async function toDataUri(url) {
+            if (!url) return null;
+            const cleanUrl = String(url).trim().replace(/^http:\/\//, 'https://');
+            if (isCoverUrl(cleanUrl)) return null;
+            for (let attempt = 0; attempt < 2; attempt++) {
+              try {
+                const r = await fetch(cleanUrl, {
+                  headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36',
+                    'Accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
+                    'Referer': 'https://www.espn.com/'
+                  }
+                });
+                if (!r.ok) continue;
+                const ct = (r.headers.get('content-type') || '').toLowerCase();
+                if (!ct.startsWith('image/')) continue;
+                const buf = Buffer.from(await r.arrayBuffer());
+                if (buf.length < 64) continue;
+                return `data:${ct};base64,${buf.toString('base64')}`;
+              } catch (e) {}
+            }
+            return null;
+          }
+          function initialsOf(name) {
+            const words = String(name || '').split(/\s+/).filter(w => w.length > 1);
+            if (!words.length) return '?';
+            return words.slice(0, 2).map(w => w[0].toUpperCase()).join('');
+          }
+
+          async function buildPosterSvg(name, logoUrl, solo) {
+            const hash = hashStr(name);
+            const hue = hash % 360;
+            const hue2 = (hue + 35 + ((hash >> 8) % 30)) % 360;
+            const sat = 55 + (hash % 20);
+            const light = 22 + ((hash >> 4) % 14);
+
+            let bgDefs, bgRects;
+            if (solo) {
+              bgDefs = `<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue},${sat}%,${light + 8}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue},${sat}%,${light - 6}%)"/>
+              </linearGradient>`;
+              bgRects = `<rect width="1080" height="1350" fill="url(#bg)"/>`;
+            } else {
+              bgDefs = `<linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue},${sat}%,${light + 6}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue},${sat}%,${light - 6}%)"/>
+              </linearGradient>
+              <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="hsl(${hue2},${sat}%,${light + 6}%)"/>
+                <stop offset="100%" stop-color="hsl(${hue2},${sat}%,${light - 6}%)"/>
+              </linearGradient>`;
+              bgRects = `<rect width="540" height="1350" fill="url(#bgL)"/>
+                <rect x="540" width="540" height="1350" fill="url(#bgR)"/>`;
+            }
+
+            const embedded = await toDataUri(logoUrl);
+            console.log(`  ${embedded ? '✅' : '❌'} ${name} → ${logoUrl || 'none'}`);
+            const logoSize = 220;
+            const logoX = (1080 - logoSize) / 2;
+            const logoY = (1350 - logoSize) / 2;
+            const logoTag = embedded
+              ? `<image href="${embedded}" x="${logoX}" y="${logoY}" width="${logoSize}" height="${logoSize}" preserveAspectRatio="xMidYMid meet"/>`
+              : `<text x="540" y="715" text-anchor="middle" font-size="120" font-weight="900" fill="hsl(${hue},${sat}%,${Math.max(28, light)}%)" letter-spacing="-4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">${escapeXml(initialsOf(name))}</text>`;
+
+            return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+              <defs>${bgDefs}
+                <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(255,255,255,0.30)"/>
+                  <stop offset="55%" stop-color="rgba(255,255,255,0.06)"/>
+                  <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+                </radialGradient>
+                <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+                  <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+                  <feOffset dy="8" result="o"/>
+                  <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+                  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              ${bgRects}
+              <circle cx="540" cy="675" r="260" fill="url(#glow)"/>
+              <circle cx="540" cy="675" r="190" fill="rgba(255,255,255,0.95)" filter="url(#sh)"/>
+              <circle cx="540" cy="675" r="190" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+              ${logoTag}
+            </svg>`;
+          }
+
+          (async () => {
+            fs.mkdirSync('api/covers', { recursive: true });
+            const meta = {};
+            for (const e of (data.events || [])) {
+              if (!e.league) continue;
+              const candidate = (e.league_logo_source && !isCoverUrl(e.league_logo_source) ? e.league_logo_source : null)
+                || (e.league_logo && !isCoverUrl(e.league_logo) ? e.league_logo : null);
+              if (!meta[e.league]) meta[e.league] = { logo: candidate ? String(candidate).replace(/^http:\/\//,'https://') : null, solo: SOLO_SPORTS.has(e.sport) };
+              else if (!meta[e.league].logo && candidate) meta[e.league].logo = String(candidate).replace(/^http:\/\//,'https://');
+            }
+            console.log(`Building ${Object.keys(meta).length} covers...`);
+            const map = {};
+            for (const [name, m] of Object.entries(meta)) {
+              const svg = await buildPosterSvg(name, m.logo, m.solo);
+              const file = `api/covers/${slug(name)}.svg`;
+              fs.writeFileSync(file, svg);
+              const v = crypto.createHash('md5').update(svg).digest('hex').slice(0, 8);
+              map[name] = `${REPO}/${file}?v=${v}`;
+            }
+            for (const e of (data.events || [])) {
+              if (e.league && map[e.league]) e.league_logo = map[e.league];
+            }
+            let filled = 0;
+            for (const e of (data.events || [])) {
+              if (!e.league_logo) { e.league_logo = DEFAULT_LOGO; filled++; }
+              if (!e.home_logo) e.home_logo = e.league_logo;
+              if (!e.away_logo) e.away_logo = e.league_logo;
+            }
+            fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+            console.log(`✅ Wrote ${Object.keys(map).length} covers. Filled ${filled} missing posters.`);
+          })();
+          JS
+
+      # ---------------------------------------------------------------------
+      # STEP 6 — Save snapshot, strip internal fields, commit
+      # ---------------------------------------------------------------------
+      - name: Save snapshot + Clean public file + Commit
+        run: |
+          cp api/schedule.json api/_prev_schedule.json || true
+
+          node --input-type=commonjs - <<'JS'
+          const fs = require('fs');
+          const data = JSON.parse(fs.readFileSync('api/schedule.json','utf8'));
+          const INTERNAL_FIELDS = ['source', 'first_seen_utc', 'duration_min', '_preserved', 'league_logo_source'];
+          for (const e of (data.events || [])) {
+            for (const f of INTERNAL_FIELDS) delete e[f];
+          }
+          fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
+          console.log('🧼 Stripped internal fields from public api/schedule.json');
+          JS
+
+          git config user.name "GitHub Action"
+          git config user.email "action@github.com"
+          git add api/schedule.json api/covers api/team_aliases.json api/_prev_schedule.json
+          git diff --staged --quiet || (
+            git commit -m "auto: schedule + covers (ESPN + SportScore)" &&
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              echo "retry $i"; sleep 5
+            done
+          )
