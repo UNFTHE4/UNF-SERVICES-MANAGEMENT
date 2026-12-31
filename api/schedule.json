@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:30:56.023Z",
+  "generated_at": "2026-12-31T17:01:09.777Z",
   "total_upcoming": 571,
   "events": [
     {
@@ -1817,7 +1817,7 @@
       "name": "Florida Gators at Nebraska Cornhuskers",
       "short_name": "FLA VS NEB",
       "venue": "Raymond James Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1841,7 +1841,7 @@
       "name": "Louisville Cardinals at Boston College Eagles",
       "short_name": "LOU @ BC",
       "venue": "Conte Forum",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1864,7 +1864,7 @@
       "name": "Al Taawoun at Al Ittihad",
       "short_name": "TAA @ ITT",
       "venue": "Prince Abdullah Al-Faisal Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
