@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:01:09.777Z",
-  "total_upcoming": 571,
+  "generated_at": "2026-12-31T17:30:49.088Z",
+  "total_upcoming": 572,
   "events": [
     {
       "id": "5b8f1d2b074ad8",
@@ -1744,7 +1744,7 @@
       "sport": "cricket",
       "league": "D3 Trophy T20 2026",
       "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=1ec78a63",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
       "start_time_utc": "2026-12-31T12:00:00.000Z",
       "name": "D3 Trophy T20",
       "short_name": "",
@@ -3125,6 +3125,31 @@
       "away_team": "Sydney Sixers",
       "away_team_id": null,
       "away_logo": "https://img.sofascore.com/api/v1/team/187764/image"
+    },
+    {
+      "id": "476fca43b7d465",
+      "sport": "cricket",
+      "league": "D3 Trophy T20 2026",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/d3-trophy-t20-2026.svg?v=c6b065ae",
+      "start_time_utc": "2027-01-01T07:45:00.000Z",
+      "name": "D3 Trophy T20",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "T SPORTS HD",
+        "T SPORTS FHD",
+        "T SPORTS - AQ"
+      ],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10"
     },
     {
       "id": "fe8ff1c6cbd01b",
