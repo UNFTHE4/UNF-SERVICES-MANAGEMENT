@@ -35,6 +35,9 @@ jobs:
 
           (async () => {
             try {
+              console.log(`🔍 Fetching ${SOURCES_REPO}/${SOURCES_PATH}`);
+              console.log(`   Token present: ${process.env.SOURCES_PAT ? 'YES (' + process.env.SOURCES_PAT.slice(0, 8) + '...)' : 'NO'}`);
+
               const r = await fetch(`https://api.github.com/repos/${SOURCES_REPO}/contents/${SOURCES_PATH}`, {
                 headers: {
                   'Authorization': `Bearer ${process.env.SOURCES_PAT}`,
@@ -42,7 +45,12 @@ jobs:
                   'X-GitHub-Api-Version': '2022-11-28'
                 }
               });
-              if (!r.ok) throw new Error('HTTP ' + r.status);
+
+              if (!r.ok) {
+                const errBody = await r.text();
+                throw new Error(`HTTP ${r.status} — ${errBody.slice(0, 500)}`);
+              }
+
               const text = await r.text();
               fs.writeFileSync('sources.json', text);
               const cfg = JSON.parse(text);
@@ -329,7 +337,6 @@ jobs:
                 continue;
               }
 
-              // DEBUG: print JSON shape once so we can adapt fields
               console.log(`[${cfgSport.sport}] sample:`, JSON.stringify(body).slice(0, 1500));
 
               const list =
@@ -544,7 +551,6 @@ jobs:
             if (l.status === 'LIVE' && w.status !== 'LIVE') w.status = 'LIVE';
           }
 
-          // Pass 0 — identical ids
           const byId = new Map();
           let idDrops = 0;
           for (const e of events) {
@@ -562,7 +568,6 @@ jobs:
           }));
           const dropped = new Set();
 
-          // Pass 1 — same match
           const WIDE = 12 * 60 * 60 * 1000;
           const ONE_H = 60 * 60 * 1000;
           let pairDrops = 0;
@@ -586,7 +591,6 @@ jobs:
             }
           }
 
-          // Pass 2 — placeholder / solo
           const GEN_WORDS = new Set(['vs','live','cup','league','championship','championships','grand','prix','match','final','finals','round','series','tour','the','open','stream','sports','game','games','day','week','quarter','semi']);
           const tok = s => new Set(strip(s).split(/[^a-z0-9]+/).filter(w => w.length >= 3 && !GEN_WORDS.has(w)));
           const overlap = (a, b) => { for (const w of a) if (b.has(w)) return true; return false; };
