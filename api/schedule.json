@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-31T02:01:07.030Z",
-  "total_upcoming": 574,
+  "generated_at": "2026-12-31T02:31:00.911Z",
+  "total_upcoming": 573,
   "events": [
-    {
-      "id": "050d7c32535a9d",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=b4b38e2c",
-      "start_time_utc": "2026-12-29T23:30Z",
-      "name": "Oregon Ducks at Ohio State Buckeyes",
-      "short_name": "ORE @ OSU",
-      "venue": "Schottenstein Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "B1G+"
-      ],
-      "home_team": "Ohio State Buckeyes",
-      "home_team_id": "194",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-      "away_team": "Oregon Ducks",
-      "away_team_id": "2483",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png"
-    },
     {
       "id": "1094c8073f3bfa",
       "sport": "basketball",
