@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:30:49.419Z",
+  "generated_at": "2026-12-31T19:00:58.455Z",
   "total_upcoming": 501,
   "events": [
     {
@@ -1977,6 +1977,27 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png"
     },
     {
+      "id": "4a2eac3a2d56ff",
+      "sport": "soccer",
+      "league": "Saudi Pro League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/saudi-pro-league.svg?v=ee2e0eac",
+      "start_time_utc": "2026-12-31T17:00Z",
+      "name": "Al Taawoun at Al Ittihad",
+      "short_name": "TAA @ ITT",
+      "venue": "Prince Abdullah Al-Faisal Stadium",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": "Al Ittihad",
+      "home_team_id": "2276",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+      "away_team": "Al Taawoun",
+      "away_team_id": "18459",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
+    },
+    {
       "id": "6d83f41c0cb349",
       "sport": "basketball",
       "league": "NCAA Women's Basketball",
@@ -1998,27 +2019,6 @@
       "away_team": "Louisville Cardinals",
       "away_team_id": "97",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
-    },
-    {
-      "id": "4a2eac3a2d56ff",
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/saudi-pro-league.svg?v=ee2e0eac",
-      "start_time_utc": "2026-12-31T17:00Z",
-      "name": "Al Taawoun at Al Ittihad",
-      "short_name": "TAA @ ITT",
-      "venue": "Prince Abdullah Al-Faisal Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Al Ittihad",
-      "home_team_id": "2276",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "away_team": "Al Taawoun",
-      "away_team_id": "18459",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
     },
     {
       "id": "554e3cd562378a",
@@ -2054,7 +2054,7 @@
       "name": "SMU Mustangs at UCLA Bruins",
       "short_name": "SMU VS UCLA",
       "venue": "Sun Bowl",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2077,7 +2077,7 @@
       "name": "Texas Longhorns at Georgia Lady Bulldogs",
       "short_name": "TEX @ UGA",
       "venue": "Stegeman Coliseum",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2100,7 +2100,7 @@
       "name": "Virginia Tech Hokies at Pittsburgh Panthers",
       "short_name": "VT @ PITT",
       "venue": "Petersen Events Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2123,7 +2123,7 @@
       "name": "Pittsburgh Penguins at Ottawa Senators",
       "short_name": "PIT @ OTT",
       "venue": "Canadian Tire Centre",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2146,7 +2146,7 @@
       "name": "Carolina Hurricanes at Detroit Red Wings",
       "short_name": "CAR @ DET",
       "venue": "Little Caesars Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2171,7 +2171,7 @@
       "name": "Montreal Canadiens at Tampa Bay Lightning",
       "short_name": "MTL @ TB",
       "venue": "Benchmark International Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2195,7 +2195,7 @@
       "name": "Washington Capitals at Columbus Blue Jackets",
       "short_name": "WSH @ CBJ",
       "venue": "Nationwide Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
