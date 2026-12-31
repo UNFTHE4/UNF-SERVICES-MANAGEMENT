@@ -30,7 +30,7 @@ jobs:
         run: |
           node --input-type=commonjs - <<'JS'
           const fs = require('fs');
-          const SOURCES_REPO = 'YOUR_USERNAME/sports-sources';   // ← CHANGE THIS
+          const SOURCES_REPO = 'UNFTHE4/AV';
           const SOURCES_PATH = 'sources.json';
 
           (async () => {
