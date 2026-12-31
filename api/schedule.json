@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:30:50.628Z",
+  "generated_at": "2026-12-31T06:58:49.528Z",
   "total_upcoming": 568,
   "events": [
     {
@@ -4912,7 +4912,7 @@
       "name": "Brisbane International presented by ANZ",
       "short_name": "Brisbane International presented by ANZ",
       "venue": null,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -12262,7 +12262,7 @@
       "name": "DYNAMITE",
       "short_name": "",
       "venue": "",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
