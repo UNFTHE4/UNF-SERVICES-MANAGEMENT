@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-31T21:30:52.401Z",
-  "total_upcoming": 500,
+  "generated_at": "2026-12-31T22:00:52.407Z",
+  "total_upcoming": 499,
   "events": [
-    {
-      "id": "88a4a2768467e9",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=4d82fbdc",
-      "start_time_utc": "2026-12-30T19:00Z",
-      "name": "New Haven Chargers at Nebraska Cornhuskers",
-      "short_name": "NHVN @ NEB",
-      "venue": "Pinnacle Bank Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home_team": "Nebraska Cornhuskers",
-      "home_team_id": "158",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-      "away_team": "New Haven Chargers",
-      "away_team_id": "2441",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png"
-    },
     {
       "id": "87468a79d8c19a",
       "sport": "soccer",
@@ -2260,29 +2237,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
     },
     {
-      "id": "59bfb0048c6fc8",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T20:00Z",
-      "name": "Kentucky Wildcats at Florida Gators",
-      "short_name": "UK @ FLA",
-      "venue": "Tower Hill Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Florida Gators",
-      "home_team_id": "57",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-      "away_team": "Kentucky Wildcats",
-      "away_team_id": "96",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
-    },
-    {
       "id": "53280b5637d518",
       "sport": "hockey",
       "league": "National Hockey League",
@@ -2308,6 +2262,29 @@
       "away_team": "St. Louis Blues",
       "away_team_id": "19",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png"
+    },
+    {
+      "id": "59bfb0048c6fc8",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
+      "start_time_utc": "2026-12-31T20:00Z",
+      "name": "Kentucky Wildcats at Florida Gators",
+      "short_name": "UK @ FLA",
+      "venue": "Tower Hill Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SECN+"
+      ],
+      "home_team": "Florida Gators",
+      "home_team_id": "57",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+      "away_team": "Kentucky Wildcats",
+      "away_team_id": "96",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
     },
     {
       "id": "6345703ac4ad32",
@@ -2366,7 +2343,7 @@
       "name": "California Golden Bears at Notre Dame Fighting Irish",
       "short_name": "CAL @ ND",
       "venue": "Purcell Pavilion",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2389,7 +2366,7 @@
       "name": "UConn Huskies at Xavier Musketeers",
       "short_name": "CONN @ XAV",
       "venue": "Cintas Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
