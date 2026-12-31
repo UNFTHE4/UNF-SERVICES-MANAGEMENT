@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:30:54.154Z",
+  "generated_at": "2026-12-31T20:01:32.624Z",
   "total_upcoming": 500,
   "events": [
     {
@@ -2197,7 +2197,7 @@
       "name": "Milwaukee Bucks at Atlanta Hawks",
       "short_name": "MIL @ ATL",
       "venue": "State Farm Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2222,7 +2222,7 @@
       "name": "LA Clippers at Cleveland Cavaliers",
       "short_name": "LAC @ CLE",
       "venue": "Rocket Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2247,7 +2247,7 @@
       "name": "Orlando Magic at Indiana Pacers",
       "short_name": "ORL @ IND",
       "venue": "Gainbridge Fieldhouse",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2270,7 +2270,7 @@
       "name": "Kentucky Wildcats at Florida Gators",
       "short_name": "UK @ FLA",
       "venue": "Tower Hill Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2293,7 +2293,7 @@
       "name": "St. Louis Blues at Vegas Golden Knights",
       "short_name": "STL @ VGK",
       "venue": "T-Mobile Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -6029,10 +6029,8 @@
       "venue": "Whittemore Center",
       "status": "SCHEDULED",
       "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
+      "has_video": false,
+      "broadcasts": [],
       "home_team": "New Hampshire Wildcats",
       "home_team_id": "160",
       "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",
