@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:00:59.483Z",
+  "generated_at": "2027-01-01T22:30:50.966Z",
   "total_upcoming": 570,
   "events": [
     {
@@ -5043,7 +5043,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN",
+        "ESPN2",
         "Disney+"
       ],
       "home_team": "Texas Longhorns",
@@ -5067,7 +5067,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN2"
+        "ESPNU"
       ],
       "home_team": "Virginia Cavaliers",
       "home_team_id": "258",
