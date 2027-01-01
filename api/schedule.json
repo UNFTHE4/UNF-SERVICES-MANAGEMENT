@@ -1,172 +1,7 @@
 {
-  "generated_at": "2027-01-01T21:31:04.205Z",
-  "total_upcoming": 577,
+  "generated_at": "2027-01-01T22:00:59.483Z",
+  "total_upcoming": 570,
   "events": [
-    {
-      "id": "9b09642f87a1f1",
-      "sport": "football",
-      "league": "NCAA - Football",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=38c1ef2e",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "SMU Mustangs at UCLA Bruins",
-      "short_name": "SMU VS UCLA",
-      "venue": "Sun Bowl",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "CBS"
-      ],
-      "home_team": "UCLA Bruins",
-      "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-      "away_team": "SMU Mustangs",
-      "away_team_id": "2567",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
-    },
-    {
-      "id": "bd15c0d94e5bd7",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Pittsburgh Penguins at Ottawa Senators",
-      "short_name": "PIT @ OTT",
-      "venue": "Canadian Tire Centre",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "Ottawa Senators",
-      "home_team_id": "14",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
-      "away_team": "Pittsburgh Penguins",
-      "away_team_id": "16",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png"
-    },
-    {
-      "id": "fa1f8b905c4633",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Carolina Hurricanes at Detroit Red Wings",
-      "short_name": "CAR @ DET",
-      "venue": "Little Caesars Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "CARNHL",
-        "DSN"
-      ],
-      "home_team": "Detroit Red Wings",
-      "home_team_id": "5",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
-      "away_team": "Carolina Hurricanes",
-      "away_team_id": "7",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
-    },
-    {
-      "id": "d6cd2d1e7608d4",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Montreal Canadiens at Tampa Bay Lightning",
-      "short_name": "MTL @ TB",
-      "venue": "Benchmark International Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "The Spot - MTN"
-      ],
-      "home_team": "Tampa Bay Lightning",
-      "home_team_id": "20",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
-      "away_team": "Montreal Canadiens",
-      "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-    },
-    {
-      "id": "4462d3642675a0",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Washington Capitals at Columbus Blue Jackets",
-      "short_name": "WSH @ CBJ",
-      "venue": "Nationwide Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "CBJNHL"
-      ],
-      "home_team": "Columbus Blue Jackets",
-      "home_team_id": "29",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-      "away_team": "Washington Capitals",
-      "away_team_id": "23",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
-    },
-    {
-      "id": "946d5b71d2d6c8",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Texas Longhorns at Georgia Lady Bulldogs",
-      "short_name": "TEX @ UGA",
-      "venue": "Stegeman Coliseum",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SECN+"
-      ],
-      "home_team": "Georgia Lady Bulldogs",
-      "home_team_id": "61",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-      "away_team": "Texas Longhorns",
-      "away_team_id": "251",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
-    },
-    {
-      "id": "b6dc13e6c1efd4",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T19:00Z",
-      "name": "Virginia Tech Hokies at Pittsburgh Panthers",
-      "short_name": "VT @ PITT",
-      "venue": "Petersen Events Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home_team": "Pittsburgh Panthers",
-      "home_team_id": "221",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-      "away_team": "Virginia Tech Hokies",
-      "away_team_id": "259",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png"
-    },
     {
       "id": "53280b5637d518",
       "sport": "hockey",
@@ -2925,7 +2760,7 @@
       "name": "San Antonio Spurs at Washington Wizards",
       "short_name": "SA @ WSH",
       "venue": "Capital One Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2950,7 +2785,7 @@
       "name": "Bentley Falcons at Union Dutchmen",
       "short_name": "BENT @ UNNY",
       "venue": "M&T Bank Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2973,7 +2808,7 @@
       "name": "St. Thomas Tommies at Providence Friars",
       "short_name": "STMN @ PROV",
       "venue": "Schneider Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -6627,7 +6462,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "Peacock"
+        "USA Net"
       ],
       "home_team": "Manchester City",
       "home_team_id": "382",
