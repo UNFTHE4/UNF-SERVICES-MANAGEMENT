@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:31:10.671Z",
+  "generated_at": "2027-01-01T17:00:53.208Z",
   "total_upcoming": 584,
   "events": [
     {
@@ -2791,7 +2791,7 @@
       "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
       "short_name": "IOWA VS ND",
       "venue": "AT&T Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2815,7 +2815,7 @@
       "name": "Michigan Wolverines at Purdue Boilermakers",
       "short_name": "MICH @ PUR",
       "venue": "Mackey Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2861,7 +2861,7 @@
       "name": "Sheffield United at Burnley",
       "short_name": "SHU @ BUR",
       "venue": "Turf Moor",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
