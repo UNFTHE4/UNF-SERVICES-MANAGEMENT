@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T06:01:42.325Z",
-  "total_upcoming": 600,
+  "generated_at": "2027-01-01T06:31:13.515Z",
+  "total_upcoming": 601,
   "events": [
     {
       "id": "0b5d2f98f141a7",
@@ -2292,6 +2292,27 @@
       "away_logo": "https://img.thesports.com/football/team/71fb93cad892f72b2ad3e47eaa858237.png"
     },
     {
+      "id": "585187ac39b6a5",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "start_time_utc": "2027-01-01T05:35:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://img.thesports.com/v2/team/4c77d72965a93e5703be9458090e1345.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
+    },
+    {
       "id": "9c6fc49da4b733",
       "sport": "football",
       "league": "Other",
@@ -2412,10 +2433,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "home_logo": "https://img.thesports.com/v2/team/217ebb29931a47e2b2f8e0a61f6bb98f.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
+      "away_logo": "https://img.thesports.com/v2/team/561b1094fc564704a2a5b5ae4fbb3cf1.png"
     },
     {
       "id": "fe8ff1c6cbd01b",
@@ -2694,7 +2715,7 @@
     },
     {
       "id": "158c66fc9fa3f8",
-      "sport": "football",
+      "sport": "basketball",
       "league": "Other",
       "league_tier": "senior",
       "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
@@ -2708,10 +2729,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/35c38c874c2301556cd561acb581dc39.png",
+      "home_logo": "https://img.thesports.com/basketball/team/54a6fe2b5b311d9359d31b8ceeb14ea8.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/a428af70f71a4ebf4d7e80e0a74ee01b.png"
+      "away_logo": "https://img.thesports.com/basketball/team/4ab5b8396cc4df3adae119a1d2091e03.png"
     },
     {
       "id": "1d65d4fe57abac",
@@ -2815,10 +2836,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "home_logo": "https://img.thesports.com/v2/team/db43f499b95f4846abd6a3b589c3caf3.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
+      "away_logo": "https://img.thesports.com/v2/team/275deef1678c4d8da464d13b79cfbdf9.png"
     },
     {
       "id": "3f27080d5d9efb",
