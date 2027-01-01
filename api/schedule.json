@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:31:07.287Z",
+  "generated_at": "2027-01-01T10:00:55.582Z",
   "total_upcoming": 599,
   "events": [
     {
@@ -22,27 +22,6 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
-    },
-    {
-      "id": "43433980fccd3a",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2026-12-31T07:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/9f30f8a8d3dfb0314f069032a6e63580.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/02a2769071ef27e235b29ed0605b2aca.png"
     },
     {
       "id": "a764bd3b39f0b4",
@@ -2523,6 +2502,27 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c"
+    },
+    {
+      "id": "ff78db67598880",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
+      "start_time_utc": "2027-01-01T09:40:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://img.thesports.com/v2/team/6f2f9a10866adfb6ffbc24af851e8dd4.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://img.thesports.com/v2/team/FklDw9cxor1fpExJdkbe8i9Art5V"
     },
     {
       "id": "6d541fa77509e6",
