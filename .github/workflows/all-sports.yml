@@ -344,9 +344,17 @@ jobs:
                 body.matches || body.events || body.data || body.items || body.results || [];
 
               for (const m of list) {
+                const teamA = m.home?.name || m.homeTeam || m.teamA || null;
+                const teamB = m.away?.name || m.awayTeam || m.teamB || null;
+
+                // Skip events with no team names at all
+                if (!teamA && !teamB) continue;
+
                 const title = m.name || m.match || m.title ||
-                  `${m.home?.name || m.homeTeam || m.teamA || ''} vs ${m.away?.name || m.awayTeam || m.teamB || ''}`.trim();
-                if (!title) continue;
+                  `${teamA || ''} vs ${teamB || ''}`.trim();
+
+                // Skip if title is just "vs" or empty
+                if (!title || /^\s*vs\s*$/i.test(title.trim())) continue;
 
                 const startRaw = m.startTime || m.start_time || m.time || m.date || m.timestamp || m.start;
                 const start = typeof startRaw === 'number' ? startRaw : Date.parse(startRaw);
@@ -355,9 +363,6 @@ jobs:
                 const startIso = new Date(start).toISOString();
                 const sport = mapSportFromScore(m.sport || cfgSport.sport);
                 const leagueName = m.competition?.name || m.league || m.eventName || m.category || m.tournament || 'Other';
-
-                const teamA = m.home?.name || m.homeTeam || m.teamA || null;
-                const teamB = m.away?.name || m.awayTeam || m.teamB || null;
 
                 const tA = String(teamA || '').toLowerCase().replace(/[^a-z0-9]/g,'');
                 const tB = String(teamB || '').toLowerCase().replace(/[^a-z0-9]/g,'');
