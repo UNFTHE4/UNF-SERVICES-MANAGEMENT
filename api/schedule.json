@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:01:00.998Z",
+  "generated_at": "2027-01-01T20:30:58.255Z",
   "total_upcoming": 578,
   "events": [
     {
@@ -4866,12 +4866,11 @@
       "name": "Memphis Tigers at Louisiana Tech Bulldogs",
       "short_name": "MEM VS LT",
       "venue": "Gerald J. Ford Stadium",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN",
-        "ABC"
+        "ESPN"
       ],
       "home_team": "Louisiana Tech Bulldogs",
       "home_team_id": "2348",
