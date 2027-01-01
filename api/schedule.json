@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:00:53.208Z",
-  "total_upcoming": 584,
+  "generated_at": "2027-01-01T17:31:18.754Z",
+  "total_upcoming": 583,
   "events": [
-    {
-      "id": "6b122354a1bc71",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "start_time_utc": "2026-12-31T14:30:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/91064db5bf0570cc5a2b3d23ffbb3c08.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/4058ffca517a2764a216c54cafc93365.png"
-    },
     {
       "id": "18ecf55d66dc49",
       "sport": "football",
