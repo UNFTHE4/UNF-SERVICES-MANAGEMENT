@@ -1,31 +1,7 @@
 {
-  "generated_at": "2027-01-01T20:30:58.255Z",
-  "total_upcoming": 578,
+  "generated_at": "2027-01-01T21:01:03.377Z",
+  "total_upcoming": 577,
   "events": [
-    {
-      "id": "554e3cd562378a",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=97c56773",
-      "start_time_utc": "2026-12-31T18:00Z",
-      "name": "San Antonio Spurs at Charlotte Hornets",
-      "short_name": "SA @ CHA",
-      "venue": "Spectrum Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA TV",
-        "DAZN SAS"
-      ],
-      "home_team": "Charlotte Hornets",
-      "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "away_team": "San Antonio Spurs",
-      "away_team_id": "24",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
-    },
     {
       "id": "9b09642f87a1f1",
       "sport": "football",
@@ -2826,7 +2802,7 @@
       "name": "BYU Cougars at Georgia Bulldogs",
       "short_name": "BYU VS UGA",
       "venue": "Mercedes-Benz Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2850,7 +2826,7 @@
       "name": "Westminster (UT) Griffins at Utah State Aggies",
       "short_name": "WUUT @ USU",
       "venue": "Dee Glen Smith Spectrum",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2873,7 +2849,7 @@
       "name": "New Jersey Devils at Anaheim Ducks",
       "short_name": "NJ @ ANA",
       "venue": "Honda Center",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -2900,7 +2876,7 @@
       "name": "Philadelphia Flyers at San Jose Sharks",
       "short_name": "PHI @ SJ",
       "venue": "SAP Center at San Jose",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -4893,7 +4869,7 @@
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
-        "ESPN"
+        "ESPN2"
       ],
       "home_team": "Oklahoma Sooners",
       "home_team_id": "201",
