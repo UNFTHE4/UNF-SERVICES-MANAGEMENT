@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:30:47.769Z",
-  "total_upcoming": 602,
+  "generated_at": "2027-01-01T12:00:57.721Z",
+  "total_upcoming": 600,
   "events": [
     {
       "id": "4f9dd6942b4fc3",
@@ -22,48 +22,6 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/657bb55705593b35728c9311213ea6a4.png"
-    },
-    {
-      "id": "4989fc7855087a",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2026-12-31T08:45:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/a416c453833944746179a6292d07aa67.jfif"
-    },
-    {
-      "id": "219acce1729807",
-      "sport": "tennis",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2026-12-31T09:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/v2/team/797c949e3b8712c039209e7430d551ed.png"
     },
     {
       "id": "c1f0206f27d7cf",
