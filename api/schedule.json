@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:00:55.219Z",
-  "total_upcoming": 603,
+  "generated_at": "2027-01-01T11:30:47.769Z",
+  "total_upcoming": 602,
   "events": [
     {
       "id": "4f9dd6942b4fc3",
@@ -22,27 +22,6 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/657bb55705593b35728c9311213ea6a4.png"
-    },
-    {
-      "id": "071862d2f259f9",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2026-12-31T08:30:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/f48896d213191673fd1c5b9d3fbfe379.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
     },
     {
       "id": "4989fc7855087a",
