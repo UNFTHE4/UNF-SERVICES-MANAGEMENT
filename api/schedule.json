@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:01:18.891Z",
-  "total_upcoming": 615,
+  "generated_at": "2027-01-01T01:31:02.828Z",
+  "total_upcoming": 616,
   "events": [
     {
       "id": "564a346591fd57",
@@ -2239,10 +2239,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/81d05cf71ab862a1e98df0da269e1fe8.png",
+      "home_logo": "https://img.thesports.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/ffd5d6edcab09542f389b91393492655.png"
+      "away_logo": "https://img.thesports.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png"
     },
     {
       "id": "ddd9080aeea13e",
@@ -2466,6 +2466,27 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc"
+    },
+    {
+      "id": "d1fdc3e2deb0a9",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "start_time_utc": "2027-01-01T02:40:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://img.thesports.com/v2/team/f1b40a523cfdeb295bae41ed3851d520.png"
     },
     {
       "id": "f0e9b12b684f46",
