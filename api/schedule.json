@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-01T06:31:13.515Z",
-  "total_upcoming": 601,
+  "generated_at": "2027-01-01T07:00:55.593Z",
+  "total_upcoming": 600,
   "events": [
-    {
-      "id": "0b5d2f98f141a7",
-      "sport": "basketball",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "start_time_utc": "2026-12-31T04:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "FINISHED",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/7bb42cd33a7942d5a04b8db6fec894b8.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/ec574123d1bc7251652a23ed17d2a3a6.png"
-    },
     {
       "id": "316e571bb1a4de",
       "sport": "football",
