@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:01:03.377Z",
+  "generated_at": "2027-01-01T21:31:04.205Z",
   "total_upcoming": 577,
   "events": [
     {
@@ -2697,29 +2697,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
     },
     {
-      "id": "a609a501e5cd93",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2027-01-01T19:00Z",
-      "name": "Iowa Hawkeyes at Michigan State Spartans",
-      "short_name": "IOWA @ MSU",
-      "venue": "Breslin Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "BTN"
-      ],
-      "home_team": "Michigan State Spartans",
-      "home_team_id": "127",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-      "away_team": "Iowa Hawkeyes",
-      "away_team_id": "2294",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
-    },
-    {
       "id": "b2943b5cf42a13",
       "sport": "hockey",
       "league": "National Hockey League",
@@ -2742,6 +2719,29 @@
       "away_team": "Florida Panthers",
       "away_team_id": "26",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+    },
+    {
+      "id": "a609a501e5cd93",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
+      "start_time_utc": "2027-01-01T19:00Z",
+      "name": "Iowa Hawkeyes at Michigan State Spartans",
+      "short_name": "IOWA @ MSU",
+      "venue": "Breslin Center",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "BTN"
+      ],
+      "home_team": "Michigan State Spartans",
+      "home_team_id": "127",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+      "away_team": "Iowa Hawkeyes",
+      "away_team_id": "2294",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
     },
     {
       "id": "24ad2d501a4a27",
