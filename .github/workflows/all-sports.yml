@@ -310,15 +310,28 @@ jobs:
           }
           function mapStatusFromScore(st) {
             const s = String(st || '').toLowerCase();
-            if (s.includes('live') || s.includes('inplay') || s.includes('in progress')) return 'LIVE';
-            if (s.includes('finish') || s.includes('ended') || s === 'ft') return 'FINISHED';
-            if (s.includes('post')) return 'POSTPONED';
+            if (s === 'live' || s.includes('live') || s.includes('inplay') || s.includes('in progress')) return 'LIVE';
+            if (s === 'finished' || s.includes('finish') || s.includes('ended') || s === 'ft') return 'FINISHED';
+            if (s.includes('postpon')) return 'POSTPONED';
             if (s.includes('cancel')) return 'CANCELLED';
             return 'SCHEDULED';
           }
 
+          // ESPN coverage check — same sport within 24h
+          const espnEvents = (data.events || []).filter(e => e.source === 'espn');
+          const sportKey = s => {
+            s = String(s || '').toLowerCase();
+            if (s === 'racing') return 'motorsport';
+            if (s === 'soccer') return 'football';
+            return s;
+          };
+          const espnCovers = (sport, startMs) => espnEvents.some(e =>
+            sportKey(e.sport) === sportKey(sport) &&
+            Math.abs(new Date(e.start_time_utc).getTime() - startMs) < 24 * 60 * 60 * 1000
+          );
+
           (async () => {
-            let added = 0;
+            let added = 0, skippedEspn = 0, skippedNoTeams = 0;
 
             for (const cfgSport of SPORTS) {
               const url = `${BASE}/matches/?sport=${encodeURIComponent(cfgSport.sport)}&limit=${cfgSport.limit || 100}`;
@@ -337,37 +350,39 @@ jobs:
                 continue;
               }
 
-              console.log(`[${cfgSport.sport}] sample:`, JSON.stringify(body).slice(0, 1500));
-
               const list =
                 (Array.isArray(body) && body) ||
                 body.matches || body.events || body.data || body.items || body.results || [];
 
               for (const m of list) {
-                const teamA = m.home?.name || m.homeTeam || m.teamA || null;
-                const teamB = m.away?.name || m.awayTeam || m.teamB || null;
+                // SportScore flat fields: home, away (plain strings), home_logo, away_logo
+                const teamA = m.home || m.homeTeam || m.teamA || null;
+                const teamB = m.away || m.awayTeam || m.teamB || null;
 
-                // Skip events with no team names at all
-                if (!teamA && !teamB) continue;
+                // Skip if no team names
+                if (!teamA && !teamB) { skippedNoTeams++; continue; }
 
-                const title = m.name || m.match || m.title ||
-                  `${teamA || ''} vs ${teamB || ''}`.trim();
+                const title = (teamA && teamB)
+                  ? `${teamA} vs ${teamB}`
+                  : (m.name || m.match || m.title || teamA || teamB || '').trim();
+                if (!title || /^\s*vs\s*$/i.test(title)) { skippedNoTeams++; continue; }
 
-                // Skip if title is just "vs" or empty
-                if (!title || /^\s*vs\s*$/i.test(title.trim())) continue;
+                const startRaw = m.time || m.startTime || m.start_time || m.date || m.timestamp || m.start;
+                const startMs = typeof startRaw === 'number' ? startRaw : Date.parse(startRaw);
+                if (!startMs || isNaN(startMs)) continue;
 
-                const startRaw = m.startTime || m.start_time || m.time || m.date || m.timestamp || m.start;
-                const start = typeof startRaw === 'number' ? startRaw : Date.parse(startRaw);
-                if (!start || isNaN(start)) continue;
-
-                const startIso = new Date(start).toISOString();
+                const startIso = new Date(startMs).toISOString();
                 const sport = mapSportFromScore(m.sport || cfgSport.sport);
-                const leagueName = m.competition?.name || m.league || m.eventName || m.category || m.tournament || 'Other';
+                const leagueName = m.competition || m.league || m.eventName || m.category || m.tournament || 'Other';
+
+                // ESPN already has this → skip
+                if (espnCovers(sport, startMs)) { skippedEspn++; continue; }
 
                 const tA = String(teamA || '').toLowerCase().replace(/[^a-z0-9]/g,'');
                 const tB = String(teamB || '').toLowerCase().replace(/[^a-z0-9]/g,'');
                 const isSolo = !tA || !tB || tA === tB;
 
+                // Instant kill exact dup
                 if (!isSolo) {
                   const pair = [tA, tB].sort().join('|');
                   const dupe = data.events.find(e => {
@@ -376,7 +391,7 @@ jobs:
                     const eB = String(e.away_team).toLowerCase().replace(/[^a-z0-9]/g,'');
                     if (eA === eB) return false;
                     return [eA, eB].sort().join('|') === pair &&
-                      Math.abs(new Date(e.start_time_utc).getTime() - start) < 3 * 60 * 60 * 1000;
+                      Math.abs(new Date(e.start_time_utc).getTime() - startMs) < 3 * 60 * 60 * 1000;
                   });
                   if (dupe) continue;
                 }
@@ -391,10 +406,9 @@ jobs:
 
                 const status = mapStatusFromScore(m.status || m.state || m.matchStatus || '');
 
-                const leagueLogo =
-                  m.competition?.logo || m.leagueLogo || m.eventLogo || m.logo || null;
-                const teamALogo = m.home?.logo || m.homeLogo || m.home_logo || null;
-                const teamBLogo = m.away?.logo || m.awayLogo || m.away_logo || null;
+                const leagueLogo = m.competition_logo || m.competition?.logo || m.leagueLogo || m.eventLogo || m.logo || null;
+                const teamALogo = m.home_logo || m.home?.logo || m.homeLogo || m.home_logo || null;
+                const teamBLogo = m.away_logo || m.away?.logo || m.awayLogo || m.away_logo || null;
 
                 data.events.push({
                   id: stableId(isSolo
@@ -434,7 +448,7 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} SportScore events.`);
+            console.log(`Added ${added} SportScore events. Skipped ${skippedEspn} (ESPN covers) + ${skippedNoTeams} (no teams).`);
           })();
           JS
 
