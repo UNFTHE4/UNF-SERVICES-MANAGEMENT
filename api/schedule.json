@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T02:01:28.451Z",
-  "total_upcoming": 620,
+  "generated_at": "2027-01-01T02:30:50.213Z",
+  "total_upcoming": 623,
   "events": [
     {
       "id": "776e47b80f7e2a",
@@ -2193,10 +2193,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/265478fdc99d6f591fe0983207627644.png",
+      "home_logo": "https://img.thesports.com/basketball/team/81d05cf71ab862a1e98df0da269e1fe8.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/5cee53ac1300273bea7214cd96a10147.png"
+      "away_logo": "https://img.thesports.com/basketball/team/ffd5d6edcab09542f389b91393492655.png"
     },
     {
       "id": "ddd9080aeea13e",
@@ -2416,10 +2416,31 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/8e3b6e6687fa4871b9c0f753a92b0139.png",
+      "home_logo": "https://img.thesports.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/3a7744751cdd47663b118911f3124dec.png"
+      "away_logo": "https://img.thesports.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png"
+    },
+    {
+      "id": "8969ce643124fa",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "start_time_utc": "2027-01-01T02:05:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://img.thesports.com/v2/team/9582453d69eb95a30366605679d88dc6.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://img.thesports.com/v2/team/09c3fdb8d6090de09ce59c37d399f068.png"
     },
     {
       "id": "f883c8694d51e0",
@@ -2500,10 +2521,10 @@
       "broadcasts": [],
       "home_team": null,
       "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "home_logo": "https://img.thesports.com/v2/team/bfe0f195fed1a9f83fb1a44f8e2d1420.png",
       "away_team": null,
       "away_team_id": null,
-      "away_logo": "https://img.thesports.com/v2/team/f1b40a523cfdeb295bae41ed3851d520.png"
+      "away_logo": "https://img.thesports.com/v2/team/63f3ec33d6d68a21c8efcd98ebbbdfad.png"
     },
     {
       "id": "932ac87c1115c8",
@@ -2590,6 +2611,27 @@
       "away_logo": "https://img.thesports.com/v2/team/dd73fef93b6c394ba9fcd99f053972a9.png"
     },
     {
+      "id": "e7af84caaaf5ff",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "start_time_utc": "2027-01-01T03:15:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://img.thesports.com/v2/team/47d0fc4fd5847f0bb10ff5ca8bb11ba4.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://img.thesports.com/v2/team/e1f01d14b28c57636153104161477e37.png"
+    },
+    {
       "id": "d6f5bad7879afc",
       "sport": "tennis",
       "league": "Other",
@@ -2609,6 +2651,27 @@
       "away_team": null,
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/e1f01d14b28c57636153104161477e37.png"
+    },
+    {
+      "id": "701b3c8a0ff227",
+      "sport": "tennis",
+      "league": "Other",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
+      "start_time_utc": "2027-01-01T03:50:00.000Z",
+      "name": "vs",
+      "short_name": "",
+      "venue": "",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": false,
+      "broadcasts": [],
+      "home_team": null,
+      "home_team_id": null,
+      "home_logo": "https://img.thesports.com/v2/team/35e1d3d0b61827cad7aa569e34cbb56f.png",
+      "away_team": null,
+      "away_team_id": null,
+      "away_logo": "https://img.thesports.com/v2/team/1bfad1df65dc6823cad2d2ae0c718b78.png"
     },
     {
       "id": "6074125777b9ce",
