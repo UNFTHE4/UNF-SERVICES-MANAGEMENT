@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-02T10:39:56.274Z",
-  "total_upcoming": 565,
+  "generated_at": "2027-01-02T11:01:13.303Z",
+  "total_upcoming": 562,
   "events": [
-    {
-      "id": "693df101f44b5f",
-      "sport": "tennis",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2027-01-01T07:40:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/v2/team/108d2c6764ffe64da042701c2f410b53.png"
-    },
     {
       "id": "6baa87b475fe88",
       "sport": "cricket",
@@ -64,50 +43,6 @@
       "away_team": "Walton",
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/561b1094fc564704a2a5b5ae4fbb3cf1.png"
-    },
-    {
-      "id": "fe8ff1c6cbd01b",
-      "sport": "soccer",
-      "league": "Australian A-League Men",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/australian-a-league-men.svg?v=5f04a886",
-      "start_time_utc": "2027-01-01T08:00Z",
-      "name": "Macarthur FC at Western Sydney Wanderers FC",
-      "short_name": "MAC @ WSW",
-      "venue": "CommBank Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "Western Sydney Wanderers FC",
-      "home_team_id": "13696",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png",
-      "away_team": "Macarthur FC",
-      "away_team_id": "19340",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png"
-    },
-    {
-      "id": "289bcd6d639566",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2027-01-01T08:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/9054259e823c101ccfe523cd527c2e5b.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/cfa3dbe7828b0928285c243375cbae24.png"
     },
     {
       "id": "fabdf6a52f9e1d",
@@ -3289,6 +3224,30 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
     },
     {
+      "id": "7d40c8c94014ce",
+      "sport": "football",
+      "league": "NCAA - Football",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=38c1ef2e",
+      "start_time_utc": "2027-01-02T21:00Z",
+      "name": "Texas Longhorns at Wake Forest Demon Deacons",
+      "short_name": "TEX VS WAKE",
+      "venue": "Rose Bowl",
+      "status": "SCHEDULED",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ABC",
+        "ERADM"
+      ],
+      "home_team": "Wake Forest Demon Deacons",
+      "home_team_id": "154",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+      "away_team": "Texas Longhorns",
+      "away_team_id": "251",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
+    },
+    {
       "id": "20ac003ffa05b1",
       "sport": "football",
       "league": "NCAA - Football",
@@ -3423,30 +3382,6 @@
       "away_team": "Vermont Catamounts",
       "away_team_id": "261",
       "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png"
-    },
-    {
-      "id": "7d40c8c94014ce",
-      "sport": "football",
-      "league": "NCAA - Football",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-football.svg?v=38c1ef2e",
-      "start_time_utc": "2027-01-02T21:00Z",
-      "name": "Texas Longhorns at Wake Forest Demon Deacons",
-      "short_name": "TEX VS WAKE",
-      "venue": "Rose Bowl",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ABC",
-        "ERADM"
-      ],
-      "home_team": "Wake Forest Demon Deacons",
-      "home_team_id": "154",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-      "away_team": "Texas Longhorns",
-      "away_team_id": "251",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png"
     },
     {
       "id": "755320c9d60e03",
