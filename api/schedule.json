@@ -1,53 +1,7 @@
 {
-  "generated_at": "2027-01-02T00:31:05.818Z",
-  "total_upcoming": 625,
+  "generated_at": "2027-01-02T01:00:54.839Z",
+  "total_upcoming": 623,
   "events": [
-    {
-      "id": "711d2971005a0b",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T22:00Z",
-      "name": "California Golden Bears at Notre Dame Fighting Irish",
-      "short_name": "CAL @ ND",
-      "venue": "Purcell Pavilion",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ACCNX"
-      ],
-      "home_team": "Notre Dame Fighting Irish",
-      "home_team_id": "87",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-      "away_team": "California Golden Bears",
-      "away_team_id": "25",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
-    },
-    {
-      "id": "1e694daf732f68",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2026-12-31T22:00Z",
-      "name": "UConn Huskies at Xavier Musketeers",
-      "short_name": "CONN @ XAV",
-      "venue": "Cintas Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "FS1"
-      ],
-      "home_team": "Xavier Musketeers",
-      "home_team_id": "2752",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
-      "away_team": "UConn Huskies",
-      "away_team_id": "41",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
-    },
     {
       "id": "85c7f15a6de8b0",
       "sport": "basketball",
