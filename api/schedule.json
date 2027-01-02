@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:00:56.035Z",
+  "generated_at": "2027-01-02T17:13:17.194Z",
   "total_upcoming": 534,
   "events": [
     {
@@ -1732,6 +1732,29 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
     },
     {
+      "id": "c67f5a89565065",
+      "sport": "soccer",
+      "league": "Spanish LALIGA 2",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga-2.svg?v=b5f7a5c0",
+      "start_time_utc": "2027-01-02T15:15Z",
+      "name": "CD Sabadell at Girona",
+      "short_name": "CDS @ GIR",
+      "venue": "Estadi Montilivi",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home_team": "Girona",
+      "home_team_id": "9812",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+      "away_team": "CD Sabadell",
+      "away_team_id": "11487",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png"
+    },
+    {
       "id": "9d75c798f791b1",
       "sport": "soccer",
       "league": "Spanish LALIGA",
@@ -1754,29 +1777,6 @@
       "away_team": "Valencia",
       "away_team_id": "94",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-    },
-    {
-      "id": "c67f5a89565065",
-      "sport": "soccer",
-      "league": "Spanish LALIGA 2",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/spanish-laliga-2.svg?v=b5f7a5c0",
-      "start_time_utc": "2027-01-02T15:15Z",
-      "name": "CD Sabadell at Girona",
-      "short_name": "CDS @ GIR",
-      "venue": "Estadi Montilivi",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "Girona",
-      "home_team_id": "9812",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
-      "away_team": "CD Sabadell",
-      "away_team_id": "11487",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png"
     },
     {
       "id": "fe3c129710b526",
