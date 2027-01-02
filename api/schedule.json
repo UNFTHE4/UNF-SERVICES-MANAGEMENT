@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:13:17.194Z",
+  "generated_at": "2027-01-02T17:30:48.746Z",
   "total_upcoming": 534,
   "events": [
     {
@@ -1946,7 +1946,7 @@
       "name": "Aston Villa at AFC Bournemouth",
       "short_name": "AVL @ BOU",
       "venue": "Vitality Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1971,7 +1971,7 @@
       "name": "Osasuna at Real Sociedad",
       "short_name": "OSA @ RSO",
       "venue": "Reale Arena",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1994,7 +1994,7 @@
       "name": "Burgos at Real Valladolid",
       "short_name": "BUR @ VLL",
       "venue": "Estadio José Zorrilla",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
