@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:30:48.380Z",
+  "generated_at": "2027-01-02T10:39:56.274Z",
   "total_upcoming": 565,
   "events": [
     {
@@ -4702,7 +4702,7 @@
       "name": "Bank of China Hong Kong Tennis Open",
       "short_name": "Bank of China Hong Kong Tennis Open",
       "venue": null,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
