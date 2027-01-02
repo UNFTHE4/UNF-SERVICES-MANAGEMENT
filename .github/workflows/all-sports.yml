@@ -317,6 +317,40 @@ jobs:
             return 'SCHEDULED';
           }
 
+          // Only keep SportScore cricket from recognized leagues.
+          // Add more names here if you want to allow another league.
+          const CRICKET_LEAGUE_ALLOW = /\b(
+            IPL|Indian\s*Premier\s*League|
+            BBL|Big\s*Bash|
+            PSL|Pakistan\s*Super\s*League|
+            SA20|
+            CPL|Caribbean\s*Premier\s*League|
+            ILT20|International\s*League\s*T20|
+            The\s*Hundred|
+            LPL|Lanka\s*Premier\s*League|
+            BPL|Bangladesh\s*Premier\s*League|
+            Super\s*Smash|
+            T20\s*Blast|Vitality\s*Blast|
+            MLC|Major\s*League\s*Cricket|
+            Abu\s*Dhabi\s*T10|T10\s*League|
+            D3\s*Trophy|
+            Vijay\s*Hazare|
+            Ranji\s*Trophy|
+            County\s*Championship|
+            Sheffield\s*Shield|
+            Syed\s*Mushtaq|
+            National\s*T20|
+            CSA\s*T20|
+            Bangladesh\s*Cricket\s*League|
+            Women'?s\s*Big\s*Bash|
+            Women'?s\s*Premier\s*League|
+            Women'?s\s*Super\s*Smash|
+            Women'?s\s*T20|
+            World\s*Cup|
+            Asia\s*Cup|
+            Champions\s*Trophy
+          )\b/ix;
+
           // ESPN coverage check — same sport within 24h
           const espnEvents = (data.events || []).filter(e => e.source === 'espn');
           const sportKey = s => {
@@ -331,7 +365,7 @@ jobs:
           );
 
           (async () => {
-            let added = 0, skippedEspn = 0, skippedNoTeams = 0;
+            let added = 0, skippedEspn = 0, skippedNoTeams = 0, skippedCricketLeague = 0;
 
             for (const cfgSport of SPORTS) {
               const url = `${BASE}/matches/?sport=${encodeURIComponent(cfgSport.sport)}&limit=${cfgSport.limit || 100}`;
@@ -374,6 +408,16 @@ jobs:
                 const startIso = new Date(startMs).toISOString();
                 const sport = mapSportFromScore(m.sport || cfgSport.sport);
                 const leagueName = m.competition || m.league || m.eventName || m.category || m.tournament || 'Other';
+
+                // Cricket filter — only popular competitions OR names in allowlist
+                if (sport === 'cricket') {
+                  const isPopular = m.competition_popular === true;
+                  const allowHit = CRICKET_LEAGUE_ALLOW.test(`${title} ${leagueName}`);
+                  if (!isPopular && !allowHit) {
+                    skippedCricketLeague++;
+                    continue;
+                  }
+                }
 
                 // ESPN already has this → skip
                 if (espnCovers(sport, startMs)) { skippedEspn++; continue; }
@@ -448,10 +492,10 @@ jobs:
             data.events.sort((a,b) => new Date(a.start_time_utc) - new Date(b.start_time_utc));
             data.total_upcoming = data.events.length;
             fs.writeFileSync('api/schedule.json', JSON.stringify(data, null, 2));
-            console.log(`Added ${added} SportScore events. Skipped ${skippedEspn} (ESPN covers) + ${skippedNoTeams} (no teams).`);
+            console.log(`Added ${added} SportScore events. Skipped ${skippedEspn} (ESPN) + ${skippedNoTeams} (no teams) + ${skippedCricketLeague} (cricket league not allowed).`);
           })();
           JS
-
+          
       # ---------------------------------------------------------------------
       # STEP 3 — MASTER DEDUPE (ESPN > SportScore)
       # ---------------------------------------------------------------------
