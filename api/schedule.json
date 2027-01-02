@@ -1,55 +1,7 @@
 {
-  "generated_at": "2027-01-02T01:30:58.095Z",
-  "total_upcoming": 623,
+  "generated_at": "2027-01-02T02:01:15.510Z",
+  "total_upcoming": 621,
   "events": [
-    {
-      "id": "85c7f15a6de8b0",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=97c56773",
-      "start_time_utc": "2026-12-31T23:00Z",
-      "name": "Brooklyn Nets at Sacramento Kings",
-      "short_name": "BKN @ SAC",
-      "venue": "Golden 1 Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA League Pass",
-        "DAZN (YES)"
-      ],
-      "home_team": "Sacramento Kings",
-      "home_team_id": "23",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-      "away_team": "Brooklyn Nets",
-      "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
-    },
-    {
-      "id": "e07b7b7c3c2cb2",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2026-12-31T23:00Z",
-      "name": "Colorado Avalanche at Utah Mammoth",
-      "short_name": "COL @ UTA",
-      "venue": "Rice-Eccles Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "TNT",
-        "truTV"
-      ],
-      "home_team": "Utah Mammoth",
-      "home_team_id": "129764",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/utah.png",
-      "away_team": "Colorado Avalanche",
-      "away_team_id": "17",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
-    },
     {
       "id": "28bfae934991d5",
       "sport": "basketball",
