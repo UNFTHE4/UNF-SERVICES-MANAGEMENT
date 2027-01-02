@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T15:30:52.584Z",
-  "total_upcoming": 540,
+  "generated_at": "2027-01-02T16:01:03.472Z",
+  "total_upcoming": 538,
   "events": [
     {
       "id": "2a12ab428a8264",
@@ -43,48 +43,6 @@
       "away_team": "Blue Star",
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/275deef1678c4d8da464d13b79cfbdf9.png"
-    },
-    {
-      "id": "3f27080d5d9efb",
-      "sport": "soccer",
-      "league": "Saudi Pro League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/saudi-pro-league.svg?v=ee2e0eac",
-      "start_time_utc": "2027-01-01T12:50Z",
-      "name": "Al Fateh at Abha",
-      "short_name": "FAT @ ABH",
-      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": "Abha",
-      "home_team_id": "21833",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-      "away_team": "Al Fateh",
-      "away_team_id": "13033",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png"
-    },
-    {
-      "id": "81568f222dd1df",
-      "sport": "basketball",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2027-01-01T13:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/53f53e320d43490385785c9e6dbc34ec.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/1bb7b7b10c673f3d4663e3eb68a83255.png"
     },
     {
       "id": "c89f596f42b9dc",
@@ -1935,7 +1893,7 @@
       "name": "Marseille at Brest",
       "short_name": "OLM @ BRE",
       "venue": "Stade Francis-Le Blé",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
