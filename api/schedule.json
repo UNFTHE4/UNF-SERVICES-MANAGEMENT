@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:01:43.457Z",
+  "generated_at": "2027-01-02T18:30:49.726Z",
   "total_upcoming": 523,
   "events": [
     {
@@ -1712,7 +1712,6 @@
       "has_video": true,
       "broadcasts": [
         "NBC",
-        "Peacock",
         "Universo"
       ],
       "home_team": "AFC Bournemouth",
@@ -1765,6 +1764,99 @@
       "away_team": "Burgos",
       "away_team_id": "12597",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png"
+    },
+    {
+      "id": "3e4cc27841f2b1",
+      "sport": "basketball",
+      "league": "National Basketball Association",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=97c56773",
+      "start_time_utc": "2027-01-02T18:00Z",
+      "name": "Cleveland Cavaliers at Charlotte Hornets",
+      "short_name": "CLE @ CHA",
+      "venue": "Spectrum Center",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "NBA League Pass"
+      ],
+      "home_team": "Charlotte Hornets",
+      "home_team_id": "30",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+      "away_team": "Cleveland Cavaliers",
+      "away_team_id": "5",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+    },
+    {
+      "id": "b262a7a7ca4a57",
+      "sport": "basketball",
+      "league": "NCAA Men's Basketball",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=4d82fbdc",
+      "start_time_utc": "2027-01-02T18:00Z",
+      "name": "Georgia Bulldogs at Ole Miss Rebels",
+      "short_name": "UGA @ MISS",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "SEC Network"
+      ],
+      "home_team": "Ole Miss Rebels",
+      "home_team_id": "145",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+      "away_team": "Georgia Bulldogs",
+      "away_team_id": "61",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png"
+    },
+    {
+      "id": "a72273559625fa",
+      "sport": "basketball",
+      "league": "NCAA Women's Basketball",
+      "league_tier": "women",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
+      "start_time_utc": "2027-01-02T18:00Z",
+      "name": "Arizona State Sun Devils at UCF Knights",
+      "short_name": "ASU @ UCF",
+      "venue": "Addition Financial Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ESPN+"
+      ],
+      "home_team": "UCF Knights",
+      "home_team_id": "2116",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+      "away_team": "Arizona State Sun Devils",
+      "away_team_id": "9",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+    },
+    {
+      "id": "65bcad785b3ccd",
+      "sport": "hockey",
+      "league": "National Hockey League",
+      "league_tier": "senior",
+      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
+      "start_time_utc": "2027-01-02T18:00Z",
+      "name": "Montreal Canadiens at Florida Panthers",
+      "short_name": "MTL @ FLA",
+      "venue": "Amerant Bank Arena",
+      "status": "LIVE",
+      "age_category": "senior",
+      "has_video": true,
+      "broadcasts": [
+        "ESPN+",
+        "Scripps Sports"
+      ],
+      "home_team": "Florida Panthers",
+      "home_team_id": "26",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
+      "away_team": "Montreal Canadiens",
+      "away_team_id": "10",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
     },
     {
       "id": "f27074ccb5ad08",
@@ -1893,99 +1985,6 @@
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png"
     },
     {
-      "id": "3e4cc27841f2b1",
-      "sport": "basketball",
-      "league": "National Basketball Association",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-basketball-association.svg?v=97c56773",
-      "start_time_utc": "2027-01-02T18:00Z",
-      "name": "Cleveland Cavaliers at Charlotte Hornets",
-      "short_name": "CLE @ CHA",
-      "venue": "Spectrum Center",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "NBA League Pass"
-      ],
-      "home_team": "Charlotte Hornets",
-      "home_team_id": "30",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "away_team": "Cleveland Cavaliers",
-      "away_team_id": "5",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
-    },
-    {
-      "id": "b262a7a7ca4a57",
-      "sport": "basketball",
-      "league": "NCAA Men's Basketball",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-men-s-basketball.svg?v=4d82fbdc",
-      "start_time_utc": "2027-01-02T18:00Z",
-      "name": "Georgia Bulldogs at Ole Miss Rebels",
-      "short_name": "UGA @ MISS",
-      "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "SEC Network"
-      ],
-      "home_team": "Ole Miss Rebels",
-      "home_team_id": "145",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-      "away_team": "Georgia Bulldogs",
-      "away_team_id": "61",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png"
-    },
-    {
-      "id": "a72273559625fa",
-      "sport": "basketball",
-      "league": "NCAA Women's Basketball",
-      "league_tier": "women",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/ncaa-women-s-basketball.svg?v=9af18c40",
-      "start_time_utc": "2027-01-02T18:00Z",
-      "name": "Arizona State Sun Devils at UCF Knights",
-      "short_name": "ASU @ UCF",
-      "venue": "Addition Financial Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+"
-      ],
-      "home_team": "UCF Knights",
-      "home_team_id": "2116",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-      "away_team": "Arizona State Sun Devils",
-      "away_team_id": "9",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
-    },
-    {
-      "id": "65bcad785b3ccd",
-      "sport": "hockey",
-      "league": "National Hockey League",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/national-hockey-league.svg?v=d5992fa4",
-      "start_time_utc": "2027-01-02T18:00Z",
-      "name": "Montreal Canadiens at Florida Panthers",
-      "short_name": "MTL @ FLA",
-      "venue": "Amerant Bank Arena",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": true,
-      "broadcasts": [
-        "ESPN+",
-        "Scripps Sports"
-      ],
-      "home_team": "Florida Panthers",
-      "home_team_id": "26",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
-      "away_team": "Montreal Canadiens",
-      "away_team_id": "10",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/mtl.png"
-    },
-    {
       "id": "30e15b1881b503",
       "sport": "basketball",
       "league": "NCAA Men's Basketball",
@@ -1995,7 +1994,7 @@
       "name": "West Virginia Mountaineers at Kansas Jayhawks",
       "short_name": "WVU @ KU",
       "venue": "Allen Fieldhouse",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -6811,7 +6810,7 @@
       "name": "Orlando Pirates at Mamelodi Sundowns",
       "short_name": "ORL @ MSU",
       "venue": "Loftus Versfeld Stadium",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
