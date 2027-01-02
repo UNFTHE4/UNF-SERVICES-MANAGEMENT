@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T11:01:13.303Z",
-  "total_upcoming": 562,
+  "generated_at": "2027-01-02T11:30:51.491Z",
+  "total_upcoming": 560,
   "events": [
     {
       "id": "6baa87b475fe88",
@@ -45,27 +45,6 @@
       "away_logo": "https://img.thesports.com/v2/team/561b1094fc564704a2a5b5ae4fbb3cf1.png"
     },
     {
-      "id": "fabdf6a52f9e1d",
-      "sport": "basketball",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2027-01-01T08:05:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/cee19ecfd84956bf744d0807e1817889.png"
-    },
-    {
       "id": "0b5e134695d955",
       "sport": "cricket",
       "league": "Other",
@@ -106,27 +85,6 @@
       "away_team": "Hobart Hurricanes",
       "away_team_id": null,
       "away_logo": "https://img.thesports.com/v2/team/248b42f583fe3c55bd28d67d5e681a74.png"
-    },
-    {
-      "id": "39a1c292de0615",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=b73d582c",
-      "start_time_utc": "2027-01-01T08:30:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/12e6ba7289daa80f8a03241dc298a06c.png"
     },
     {
       "id": "7763dd9bfdeaee",
@@ -1951,7 +1909,7 @@
       "name": "Genoa at Cagliari",
       "short_name": "GEN @ CAG",
       "venue": "Unipol Domus",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
