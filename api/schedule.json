@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-02T13:31:19.250Z",
-  "total_upcoming": 548,
+  "generated_at": "2027-01-02T14:00:55.531Z",
+  "total_upcoming": 547,
   "events": [
-    {
-      "id": "42f01ce2a0d618",
-      "sport": "football",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "start_time_utc": "2027-01-01T11:00:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/football/team/8f9ab60f8688a845c9091913b5907e8e.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/football/team/4ca98c767eba14a3674db160efdeb98d.png"
-    },
     {
       "id": "004c7ebf97e795",
       "sport": "basketball",
@@ -1791,7 +1770,7 @@
       "name": "Lazio at Fiorentina",
       "short_name": "LAZ @ FIO",
       "venue": "Stadio Artemio Franchi",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1814,7 +1793,7 @@
       "name": "Venezia at Torino",
       "short_name": "VEN @ TOR",
       "venue": "Stadio Olimpico Grande Torino",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
@@ -1837,7 +1816,7 @@
       "name": "Al Shabab at Al Diriyah",
       "short_name": "SHA @ DIR",
       "venue": "Al-Awwal Park",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "age_category": "senior",
       "has_video": false,
       "broadcasts": [],
@@ -3907,7 +3886,7 @@
       "name": "Iowa State Cyclones at LSU Tigers",
       "short_name": "ISU VS LSU",
       "venue": "Simmons Bank Liberty Stadium",
-      "status": "LIVE",
+      "status": "SCHEDULED",
       "age_category": "senior",
       "has_video": true,
       "broadcasts": [
