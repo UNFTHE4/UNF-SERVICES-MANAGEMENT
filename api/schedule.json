@@ -1,28 +1,7 @@
 {
-  "generated_at": "2027-01-02T14:00:55.531Z",
-  "total_upcoming": 547,
+  "generated_at": "2027-01-02T14:31:17.177Z",
+  "total_upcoming": 546,
   "events": [
-    {
-      "id": "004c7ebf97e795",
-      "sport": "basketball",
-      "league": "Other",
-      "league_tier": "senior",
-      "league_logo": "https://raw.githubusercontent.com/UNFTHE4/UNF-SERVICES-MANAGEMENT/main/api/covers/other.svg?v=169bf4dc",
-      "start_time_utc": "2027-01-01T11:30:00.000Z",
-      "name": "vs",
-      "short_name": "",
-      "venue": "",
-      "status": "LIVE",
-      "age_category": "senior",
-      "has_video": false,
-      "broadcasts": [],
-      "home_team": null,
-      "home_team_id": null,
-      "home_logo": "https://img.thesports.com/basketball/team/72f4b5ba888537eb2e2cff018ecd71ba.png",
-      "away_team": null,
-      "away_team_id": null,
-      "away_logo": "https://img.thesports.com/basketball/team/8279ae0ffd8f54e98d9b54fd8c2fc1e6.png"
-    },
     {
       "id": "44fef69b4f33ee",
       "sport": "football",
